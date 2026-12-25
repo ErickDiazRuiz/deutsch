@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"; CODE="${1:-1}"
 BT=$(ls -d "$ANDROID_HOME"/build-tools/3[4-9]* | grep -v rc | sort -V | tail -1)
-JAR=$(ls -d "$ANDROID_HOME"/platforms/android-3[4-9]*/android.jar | sort -V | tail -1)
+JAR=$(ls -d "$ANDROID_HOME"/platforms/android-3[4-9]/android.jar | sort -V | tail -1) # solo versiones finales
 echo "Herramientas: $BT · Plataforma: $JAR"
 rm -rf b; mkdir -p b/gen b/classes
 "$BT/aapt2" compile --dir res -o b/res.zip
