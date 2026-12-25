@@ -2,8 +2,10 @@ package de.erickdiaz.meindeutsch;
 
 import android.Manifest;
 import android.app.Activity;
+import android.appwidget.AppWidgetManager;
 import android.content.ClipData;
 import android.content.ClipboardManager;
+import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
@@ -24,6 +26,7 @@ import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.widget.Toast;
 import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
@@ -33,6 +36,7 @@ import org.json.JSONObject;
 /** Contenedor: el curso es la web; aquí solo vive lo que el navegador embebido no ofrece. */
 public class MainActivity extends Activity {
   static final String BASE = "https://erickdiazruiz.github.io/deutsch/";
+  private static final String PIN = "de.erickdiaz.meindeutsch.PONER_WIDGET";
   private static final int MIC = 1, NOTIF = 2, PICK = 3, SAVE = 4;
   private WebView web;
   private TextToSpeech tts;
@@ -96,6 +100,7 @@ public class MainActivity extends Activity {
 
   @Override protected void onNewIntent(Intent i) {
     super.onNewIntent(i);
+    if (PIN.equals(i.getAction())) { pin(); return; }
     String r = i.getStringExtra("ruta");
     if ((r != null && !r.isEmpty()) || i.getData() != null) web.loadUrl(target(i));
   }
@@ -105,6 +110,12 @@ public class MainActivity extends Activity {
   @Override protected void onPause() { super.onPause(); if (tts != null) tts.stop(); }
   @Override protected void onStop() { super.onStop(); Widget.refresh(this); }
   @Override protected void onDestroy() { if (tts != null) tts.shutdown(); if (rec != null) rec.destroy(); web.destroy(); super.onDestroy(); }
+
+  private void pin() {
+    AppWidgetManager m = getSystemService(AppWidgetManager.class);
+    if (m.isRequestPinAppWidgetSupported()) m.requestPinAppWidget(new ComponentName(this, Widget.class), null, null);
+    else Toast.makeText(this, "Mantén pulsada la pantalla de inicio y elige Widgets", Toast.LENGTH_LONG).show();
+  }
 
   private void speak(String t, float rate) {
     tts.setLanguage(Locale.GERMANY);
@@ -173,6 +184,7 @@ public class MainActivity extends Activity {
       Data.prefs(MainActivity.this).edit().putString("resumen", json).apply();
       Widget.refresh(MainActivity.this);
     }
+    @JavascriptInterface public void pinWidget() { runOnUiThread(MainActivity.this::pin); }
     @JavascriptInterface public String reminder() {
       SharedPreferences p = Data.prefs(MainActivity.this);
       return "{\"on\":" + p.getBoolean("aviso", false) + ",\"time\":\"" + p.getString("hora", "19:00") + "\"}";

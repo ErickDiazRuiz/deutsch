@@ -6,6 +6,19 @@ adb logcat -c; adb shell am start -W -n $A/.MainActivity; sleep 35; adb exec-out
 adb shell am start -W -n $A/.MainActivity --es ruta ajustes; sleep 8; adb exec-out screencap -p > cap/2-ajustes.png
 adb shell input keyevent KEYCODE_BACK; sleep 2; adb shell am start -W -n $A/.MainActivity --es ruta gram/satz2; sleep 6; adb exec-out screencap -p > cap/3-gramatica.png
 adb shell am start -W -a android.intent.action.VIEW -d "meindeutsch://vincular/AAAAAAAAAAAAAAAAAAAAAA.BBBBBBBBBBBBBBBB.CCCCCCCCCCCCCCCCCCCCCCCC"; sleep 6; adb exec-out screencap -p > cap/4-vincular.png
+adb shell am start -W -n $A/.MainActivity -a $A.PONER_WIDGET; sleep 5; adb exec-out screencap -p > cap/6-poner.png
+tocar() { adb shell uiautomator dump /sdcard/u.xml >/dev/null; adb pull /sdcard/u.xml cap/u.xml >/dev/null; python3 - "$@" <<'PY'
+import re,sys
+x=open('cap/u.xml').read()
+for t in sys.argv[1:]:
+    m=re.search(r'(?:text|content-desc)="'+t+r'"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',x)
+    if m: a=list(map(int,m.groups()));print((a[0]+a[2])//2,(a[1]+a[3])//2);break
+PY
+}
+XY=$(tocar "Add to home screen" "Add automatically" "Add"); echo "botón: $XY"; [ -n "$XY" ] && adb shell input tap $XY; sleep 5
+adb shell input keyevent KEYCODE_HOME; sleep 4; adb exec-out screencap -p > cap/7-widget.png
+XY=$(tocar "Otra palabra"); [ -n "$XY" ] && adb shell input tap $XY; sleep 3; adb exec-out screencap -p > cap/8-otra.png
+XY=$(tocar "Practicar"); [ -n "$XY" ] && adb shell input tap $XY; sleep 8; adb exec-out screencap -p > cap/9-practicar.png
 adb root; sleep 4
 adb shell cat /data/data/$A/shared_prefs/datos.xml | head -c 900 > cap/resumen.txt
 adb shell appwidget grantbind --package $A --user 0
