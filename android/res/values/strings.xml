@@ -1,0 +1,7 @@
+<resources>
+  <string name="app">Mein Deutsch</string>
+  <string name="widget_desc">Racha, palabra del día y tarjetas pendientes</string>
+  <color name="oro">#d8b46e</color>
+  <color name="fondo">#0d121b</color>
+  <style name="App" parent="android:Theme.Material.NoActionBar"><item name="android:windowBackground">@color/fondo</item><item name="android:statusBarColor">@color/fondo</item><item name="android:navigationBarColor">@color/fondo</item><item name="android:colorAccent">#8fa9d8</item></style>
+</resources>
