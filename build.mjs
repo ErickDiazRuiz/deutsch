@@ -1,7 +1,7 @@
 // Genera data.js a partir de content/*.txt.  Uso: node build.mjs
 import fs from 'fs';
 const units=[];let u;const err=[];
-for(const f of fs.readdirSync('content').filter(f=>/^[1-6]-/.test(f)).sort())fs.readFileSync('content/'+f,'utf8').split('\n').forEach((l,n)=>{
+for(const f of fs.readdirSync('content').filter(f=>/^[1-68]-/.test(f)).sort())fs.readFileSync('content/'+f,'utf8').split('\n').forEach((l,n)=>{
  if(!l.trim())return;const k=l[0],p=l.slice(2).split('|').map(s=>s.trim()),bad=m=>err.push(`${f}:${n+1} ${m}: ${l}`);
  if(l[1]!==' ')return bad('formato');
  const blank=q=>(q.match(/___/g)||[]).length===1;
@@ -21,15 +21,26 @@ let d,gi,wi;const QT={'negación':'Verneinung','können, cortés':'können, höf
 const usedQ=new Set();const qde=q=>q.replace(/\(([^)]*)\)/g,(m,x)=>{if(QT[x]){usedQ.add(x);return'('+QT[x]+')'}return m});
 fs.readFileSync('content/de.txt','utf8').split('\n').forEach((l,n)=>{if(!l.trim())return;const bad=m=>err.push(`de.txt:${n+1} ${m}: ${l.slice(0,90)}`),x=l.slice(2),p=x.split('|').map(s=>s.trim());
  if(l[0]==='U'){d=units.find(u=>u.id===p[0]);if(!d||p.length!==5)return bad('U');d.t=[p[1],p[2]];d.s=[p[3],p[4]];gi=wi=0;d.ok=0}
- else if(l[0]==='#'){if(p.length!==4)bad('#');[['grammar',0],['choice',1],['gap',2],['order',3]].forEach(([k,i])=>{if(p[i].length!==d[k].length||/[^SVADPNKXGW]/.test(p[i]))bad('etiquetas '+k)});d.tag={grammar:p[0],choice:p[1],gap:p[2],order:p[3]};d.ok++}
+ else if(l[0]==='#'){if(p[0]==='*'){d.tag=Object.fromEntries(['grammar','choice','gap','order'].map(k=>[k,'W'.repeat(d[k].length)]));d.ok++;return}if(p.length!==4)bad('#');[['grammar',0],['choice',1],['gap',2],['order',3]].forEach(([k,i])=>{if(p[i].length!==d[k].length||/[^SVADPNKXGW]/.test(p[i]))bad('etiquetas '+k)});d.tag={grammar:p[0],choice:p[1],gap:p[2],order:p[3]};d.ok++}
  else if(l[0]==='G'){const g=d.grammar[gi++];if(!g||p.length!==2)return bad('G');const T=(g.h.match(/<table>.*<\/table>/)||[''])[0];if(!!T!==p[1].includes('{T}'))bad('tabla');g.t=[g.t,p[0]];g.h=[g.h,p[1].replace('{T}',T)]}
  else if(l[0]==='C'){if(p.length!==d.choice.length)bad('C '+p.length);d.choice.forEach((c,i)=>{c[3]=[c[3],p[i]];c[4]=qde(c[0])});d.ok++}
  else if(l[0]==='F'){if(p.length!==d.gap.length)bad('F '+p.length);d.gap.forEach((c,i)=>{c[2]=[c[2],p[i]];c[3]=qde(c[0])});d.ok++}
  else if(l[0]==='W'){const w=d.write[wi++];if(!w)return bad('W');w[1]=[w[1],x.trim()]}else bad('tipo')});
 units.forEach(u=>{if(u.ok!==3||u.grammar.some(g=>!Array.isArray(g.t))||u.write.some(w=>!Array.isArray(w[1])))err.push('sin traducir '+u.id);delete u.ok});
 Object.keys(QT).forEach(k=>usedQ.has(k)||err.push('sin uso '+k));
+// Temas de gramática por nivel: cada tarjeta y cada ejercicio pertenece a un solo tema
+const topics=[],own={},cown={},K3=['choice','gap','order'];
+const lines=fs.readFileSync('content/temas-gramatica.txt','utf8').split('\n').filter(l=>l.trim()&&l[0]!=='#').map(l=>l.split('|'));
+const U=id=>units.find(u=>u.id===id)||(err.push('unidad '+id),{grammar:[],choice:[],gap:[],order:[],tag:{}});
+const take=(o,k,t)=>{if(o[k])err.push(`${k} repetido en ${t} y ${o[k]}`);o[k]=t};
+for(const l of lines){if(l.length!==6||!/^(A1|A2|B1|B2)$/.test(l[1])){err.push('tema '+l);continue}const t={id:l[0],lvl:l[1],t:[l[2],l[3]],cards:[],ex:[]};topics.push(t);
+ for(const c of l[4].split(' ')){const[u,i]=c.split(':');for(const n of i==='*'?U(u).grammar.keys():i.split(',').map(Number)){if(!U(u).grammar[n])err.push('tarjeta '+c);take(cown,u+':'+n,t.id);t.cards.push([u,n])}}
+ for(const x of l[5].split(' ')){const m=x.match(/^(\w+)\.(\w+):(.*)$/);if(m)for(const n of m[3].split(',').map(Number)){if(!U(m[1])[m[2]][n])err.push('ejercicio '+x);take(own,`${m[1]}.${m[2]}.${n}`,t.id);t.ex.push([m[1],m[2],n])}}}
+lines.forEach((l,ti)=>{for(const x of l[5].split(' ')){const m=x.match(/^(\w+)\/(.+)$/);if(!m)continue;const u=U(m[1]);let n=0;for(const k of K3)u[k].forEach((_,i)=>{const id=`${m[1]}.${k}.${i}`;if(!own[id]&&(m[2]==='*'||m[2].includes(u.tag[k][i]))){own[id]=l[0];topics[ti].ex.push([m[1],k,i]);n++}});if(!n)err.push(`selector vacío ${l[0]} ${x}`)}});
+units.forEach(u=>{u.grammar.forEach((_,i)=>cown[u.id+':'+i]||err.push(`tarjeta sin tema ${u.id}:${i}`));K3.forEach(k=>u[k].forEach((_,i)=>own[`${u.id}.${k}.${i}`]||err.push(`ejercicio sin tema ${u.id}.${k}.${i} [${u.tag[k][i]}]`)))});
+topics.forEach(t=>t.ex.length<3&&console.log('pocos ejercicios:',t.id,t.ex.length));
 const ref=[];for(const l of fs.readFileSync('content/7-tablas.txt','utf8').split('\n'))if(l.startsWith('# '))ref.push({t:l.slice(2),r:[]});else if(l.trim())ref.at(-1).r.push(l.split('|'));
 ref.forEach(t=>t.r.forEach(r=>r.length!==t.r[0].length&&err.push('tabla '+r.join('|'))));
 if(err.length){console.error(err.join('\n'));process.exit(1)}
-fs.writeFileSync('data.js','// Generado por build.mjs; edita content/\nconst UNITS='+JSON.stringify(units)+';\nconst REF='+JSON.stringify(ref)+';\n');
+fs.writeFileSync('data.js','// Generado por build.mjs; edita content/\nconst UNITS='+JSON.stringify(units)+';\nconst TOPICS='+JSON.stringify(topics)+';\nconst REF='+JSON.stringify(ref)+';\n');
 const c=k=>units.reduce((a,x)=>a+x[k].length,0);console.log(units.length,'unidades',Object.fromEntries(['grammar','vocab','choice','gap','order','trans','listen','read','write','talk'].map(k=>[k,c(k)])),'lectura preguntas',units.reduce((a,x)=>a+x.read.reduce((b,r)=>b+r.q.length,0),0));

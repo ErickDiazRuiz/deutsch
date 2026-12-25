@@ -40,3 +40,5 @@ nav a{flex:1;text-align:center;text-decoration:none;font-size:.75rem;padding:10p
 .stick{position:sticky;top:54px;background:var(--bg);z-index:4}.pn{display:flex;justify-content:space-between;gap:8px;margin-top:22px}.pn .btn{font-size:.88rem}
 input[type=checkbox]{width:auto;margin:0 6px 0 0;accent-color:var(--b1)}
 .nb{white-space:nowrap;margin-right:10px}
+.lv4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:8px 0}.lv4 a{background:var(--card);border:1px solid var(--line);border-left-width:5px;border-radius:12px;padding:8px;text-align:center;text-decoration:none;color:var(--tx);display:flex;flex-direction:column}.lv4 a.a{border-left-color:var(--a2)}.lv4 a.v0{border-left-color:var(--v)}.lv4 a.b{border-left-color:var(--b1)}.lv4 a.p{border-left-color:var(--plus)}.lv4 a.on{background:#16212e}
+.tile.a{border-left:5px solid var(--a2)}.tile.v0{border-left:5px solid var(--v)}.tile.b{border-left:5px solid var(--b1)}.tile.p{border-left:5px solid var(--plus)}.tile.done b{color:var(--a2)}

@@ -1,0 +1,293 @@
+U n1|a|Presente|x
+G a|Terminaciones|Quita -en al infinitivo y añade la terminación. Si la raíz acaba en -t o -d, se mete una <b>e</b>: du arbeit<b>est</b>.<table><tr><th></th><th>lernen</th><th>arbeiten</th></tr><tr><th>ich</th><td>lern<b>e</b></td><td>arbeit<b>e</b></td></tr><tr><th>du</th><td>lern<b>st</b></td><td>arbeit<b>est</b></td></tr><tr><th>er, sie, es</th><td>lern<b>t</b></td><td>arbeit<b>et</b></td></tr><tr><th>wir</th><td>lern<b>en</b></td><td>arbeit<b>en</b></td></tr><tr><th>ihr</th><td>lern<b>t</b></td><td>arbeit<b>et</b></td></tr><tr><th>sie, Sie</th><td>lern<b>en</b></td><td>arbeit<b>en</b></td></tr></table>
+G a|sein, haben, werden|Los tres verbos más importantes. Apréndelos de memoria.<table><tr><th></th><th>sein</th><th>haben</th><th>werden</th></tr><tr><th>ich</th><td>bin</td><td>habe</td><td>werde</td></tr><tr><th>du</th><td>bist</td><td>hast</td><td>wirst</td></tr><tr><th>er, sie, es</th><td>ist</td><td>hat</td><td>wird</td></tr><tr><th>wir</th><td>sind</td><td>haben</td><td>werden</td></tr><tr><th>ihr</th><td>seid</td><td>habt</td><td>werdet</td></tr><tr><th>sie, Sie</th><td>sind</td><td>haben</td><td>werden</td></tr></table>
+G a|Verbos que cambian la vocal|Solo en <b>du</b> y <b>er/sie/es</b>: a→ä fahren: du f<b>ä</b>hrst · e→i sprechen: du spr<b>i</b>chst · e→ie sehen: du s<b>ie</b>hst. Igual: schlafen, waschen, essen, geben, nehmen (du nimmst), lesen.
+C ___ du aus Peru?|Kommst|Kommt|Kommen|du: -st.
+C Wir ___ in Frankfurt.|wohnen|wohnt|wohne|wir: -en.
+C Er ___ gern Zeitung.|liest|lest|lese|lesen: e→ie.
+C Ihr ___ sehr nett.|seid|sind|bist|sein con ihr: seid.
+F Mein Bruder ___ als Ingenieur. (arbeiten)|arbeitet|raíz en -t
+F Du ___ sehr gut Deutsch. (sprechen)|sprichst|e→i
+F Ich ___ heute keinen Hunger. (haben)|habe|1.ª persona
+F ___ Sie Frau Müller? (sein)|Sind|formal
+F Das Kind ___ acht Stunden. (schlafen)|schläft|a→ä
+O ¿Cómo te llamas?|Wie heißt du
+O Ella viene de España.|Sie kommt aus Spanien
+U n2|a|Género|x
+G a|Pistas para el género|Aprende cada sustantivo con su artículo. Algunas pistas: <b>die</b>: -ung, -heit, -keit, -schaft, -ion, -tät. <b>der</b>: días, meses, estaciones, -ling, -ismus y casi todas las personas en -er. <b>das</b>: -chen, -lein, -ment, -um y los infinitivos usados como sustantivo (das Essen).
+G a|Formar el plural|El artículo plural es siempre <b>die</b>.<table><tr><th>-e / ⸚e</th><td>der Tag → die Tage, der Stuhl → die Stühle</td></tr><tr><th>-(e)n</th><td>die Frau → die Frauen</td></tr><tr><th>-er / ⸚er</th><td>das Kind → die Kinder, das Haus → die Häuser</td></tr><tr><th>-s</th><td>das Auto → die Autos</td></tr><tr><th>- / ⸚</th><td>der Lehrer → die Lehrer, der Apfel → die Äpfel</td></tr></table>
+G a|Palabras compuestas|Manda la <b>última</b> palabra: die Küche + <b>der</b> Tisch = <b>der</b> Küchentisch.
+C ___ Zeitung liegt hier.|Die|Der|Das|-ung: femenino.
+C ___ Mädchen spielt.|Das|Die|Der|-chen: neutro.
+C ___ Frühling ist schön.|Der|Die|Das|Estaciones: masculino.
+C Die ___ sind groß. (das Haus)|Häuser|Hause|Hausen|Plural con ⸚er.
+F ___ Wohnung ist hell. (der, die oder das?)|Die|-ung
+F Ich habe zwei ___. (das Kind)|Kinder|-er
+F Die ___ sind teuer. (das Auto)|Autos|-s
+F Wir kaufen fünf ___. (der Apfel)|Äpfel|Umlaut
+F Das ist ___ Küchentisch. (ein oder eine?)|ein|der Tisch
+O Los libros están sobre la mesa.|Die Bücher liegen auf dem Tisch
+O La casa tiene cinco habitaciones.|Das Haus hat fünf Zimmer
+U n3|a|Pronombres|x
+G a|Pronombres personales|<table><tr><th>Nom</th><td>ich</td><td>du</td><td>er</td><td>sie</td><td>es</td><td>wir</td><td>ihr</td><td>sie/Sie</td></tr><tr><th>Akk</th><td>mich</td><td>dich</td><td>ihn</td><td>sie</td><td>es</td><td>uns</td><td>euch</td><td>sie/Sie</td></tr><tr><th>Dat</th><td>mir</td><td>dir</td><td>ihm</td><td>ihr</td><td>ihm</td><td>uns</td><td>euch</td><td>ihnen/Ihnen</td></tr></table>Las cosas también son er, sie o es, según su artículo: Der Kaffee ist heiß. <b>Er</b> schmeckt gut.
+G a|Posesivos|ich <b>mein</b> · du <b>dein</b> · er/es <b>sein</b> · sie <b>ihr</b> · wir <b>unser</b> · ihr <b>euer</b> · sie <b>ihr</b> · Sie <b>Ihr</b>. Terminan como ein/kein: mein Vater, mein<b>e</b> Mutter, mein<b>en</b> Vater (Akk). euer pierde una e: eu<b>re</b> Mutter.
+G a|sein o ihr|Depende de quién es el <b>dueño</b>: Tom und <b>sein</b> Auto, Anna und <b>ihr</b> Auto. En español «su» sirve para los dos; en alemán no.
+C Das ist Anna. Kennst du ___?|sie|ihr|ihn|Akkusativ femenino: sie.
+C Das ist Tom und das ist ___ Auto.|sein|ihr|seine|Dueño masculino: sein.
+C Maria besucht ___ Eltern.|ihre|ihren|ihr|Plural Akk: ihre.
+C Der Tee ist heiß. ___ schmeckt gut.|Er|Es|Sie|der Tee → er.
+F Wo ist mein Handy? Ich finde ___ nicht.|es|das Handy
+F Wir suchen ___ Schlüssel. (wir, Singular)|unseren|Akkusativ masculino
+F Ist das ___ Tasche, Herr Klein?|Ihre|formal
+F Kommt ihr mit ___ Auto? (ihr)|eurem|mit + Dativ
+F Ich liebe ___. (du)|dich|Akkusativ
+O Mi hermana vive en Lima.|Meine Schwester wohnt in Lima
+O ¿Dónde están tus llaves?|Wo sind deine Schlüssel
+U n4|a|Modales|x
+G a|Formas|ich y er/sie/es son <b>iguales</b> y sin terminación.<table><tr><th></th><th>können</th><th>müssen</th><th>wollen</th><th>dürfen</th><th>sollen</th><th>möchten</th></tr><tr><th>ich, er</th><td>kann</td><td>muss</td><td>will</td><td>darf</td><td>soll</td><td>möchte</td></tr><tr><th>du</th><td>kannst</td><td>musst</td><td>willst</td><td>darfst</td><td>sollst</td><td>möchtest</td></tr><tr><th>wir, sie</th><td>können</td><td>müssen</td><td>wollen</td><td>dürfen</td><td>sollen</td><td>möchten</td></tr><tr><th>ihr</th><td>könnt</td><td>müsst</td><td>wollt</td><td>dürft</td><td>sollt</td><td>möchtet</td></tr></table>
+E Ich|muss|heute|arbeiten
+G a|Qué significan|<b>können</b> poder, saber hacer · <b>müssen</b> tener que · <b>nicht müssen</b> no hace falta · <b>dürfen</b> tener permiso · <b>nicht dürfen</b> estar prohibido · <b>wollen</b> querer · <b>möchten</b> quisiera · <b>sollen</b> deber, porque otro lo dice.
+C Rauchen verboten! Hier ___ man nicht rauchen.|darf|muss|möchte|Prohibición: nicht dürfen.
+C Ich ___ Spanisch und Englisch sprechen.|kann|können|kannst|ich: sin terminación.
+C Der Arzt sagt, ich ___ mehr schlafen.|soll|sollen|sollst|Otro lo dice: sollen.
+C Anna ___ morgen nicht arbeiten, es ist Feiertag.|muss|musst|müssen|3.ª persona: muss.
+F Was ___ du trinken? (möchten)|möchtest|2.ª persona
+F Er ___ nicht kommen. (wollen)|will|sin terminación
+F ___ ich hier sitzen? (dürfen)|Darf|permiso
+F Ihr ___ leise sein. (müssen)|müsst|2.ª plural
+F Ich ___ keinen Fisch. (mögen)|mag|irregular
+O Quiero aprender alemán.|Ich will Deutsch lernen
+O ¿Puedes ayudarme?|Kannst du mir helfen
+U n5|a|Separables|x
+G a|Qué son|El prefijo lleva el acento y se va <b>al final</b>: <b>an, auf, aus, ab, ein, mit, vor, zu, zurück</b>…
+E Ich|stehe|um sieben Uhr|auf
+G a|¿Junto o separado?|Presente: separado. Con modal: junto. Perfekt: <b>ge</b> en medio. En Nebensatz: junto al final.
+E Ich|muss|um sieben Uhr|aufstehen
+E Ich|bin|um sieben Uhr|aufgestanden
+N Ich bin müde,|weil|ich früh|aufstehe
+G a|Los que nunca se separan|<b>be-, ge-, er-, ver-, zer-, ent-, emp-, miss-</b>: Ich <b>be</b>zahle. Ich <b>ver</b>stehe das. Su participio no lleva ge-: bezahlt, verstanden.
+C Der Film fängt um acht ___.|an|auf|ein|anfangen.
+C Ich möchte dich morgen ___.|anrufen|rufen an|anrufe|Con modal va junto.
+C Wann ___ der Zug ab?|fährt|abfährt|fahrt|abfahren: fährt … ab.
+C Ich ___ die Rechnung.|bezahle|zahle be|bezahlst|be- no se separa.
+F Es ist kalt. Ich ziehe eine Jacke ___.|an|anziehen
+F Wir ___ am Samstag im Supermarkt ein. (einkaufen)|kaufen|separado
+F Er ___ das Fenster auf. (aufmachen)|macht|separado
+F Wir gehen ins Kino. Kommst du ___?|mit|venir también
+F Ich verstehe dich nicht, weil du so leise ___. (sprechen)|sprichst|e→i
+O Ordeno mi habitación.|Ich räume mein Zimmer auf
+O El tren llega a las nueve.|Der Zug kommt um neun Uhr an
+U n6|a|Imperativo|x
+C ___ bitte das Fenster zu, Anna!|Mach|Machen|Machst|du: sin terminación.
+C ___ Sie bitte Platz!|Nehmen|Nimm|Nehmt|Formal: infinitivo + Sie.
+C Kinder, ___ eure Zimmer auf!|räumt|räum|räumst|ihr: -t.
+C ___ keine Angst, Leo!|Hab|Habt|Hast|haben, du: hab.
+F ___ mir bitte, Lukas! (helfen)|Hilf|e→i
+F ___ Sie hier, bitte. (warten)|Warten|formal
+F ___ nicht so schnell, Jana! (fahren)|Fahr|sin Umlaut
+F ___ ruhig, Tim! (sein)|Sei|irregular
+O Ven aquí, por favor.|Komm bitte her
+O Tome la segunda calle a la derecha.|Nehmen Sie die zweite Straße rechts
+U n7|a|Hora|x
+G a|Números|De 21 a 99 se dice <b>primero la unidad</b>: 21 = ein<b>und</b>zwanzig, 45 = fünf<b>und</b>vierzig. Ojo: sechzehn, siebzehn, dreißig, sechzig, siebzig.
+G a|La hora|Es ist acht Uhr. 8:15 <b>Viertel nach</b> acht · 7:45 <b>Viertel vor</b> acht · 7:30 <b>halb acht</b> (¡media hora <b>antes</b> de las ocho!). Oficial: sieben Uhr dreißig. «A las» = <b>um</b>.
+G a|La fecha|Hasta 19: <b>-te</b> (der erste, zweite, dritte, siebte, achte). Desde 20: <b>-ste</b>. Heute ist <b>der dritte</b> Mai. Ich komme <b>am dritten</b> Mai.
+G a|Con qué frecuencia|<b>immer</b> siempre · <b>meistens</b> casi siempre · <b>oft</b> a menudo · <b>manchmal</b> a veces · <b>selten</b> pocas veces · <b>nie</b> nunca.
+C 7:30 Uhr = ___|halb acht|halb sieben|acht halb|Media hora antes de las ocho.
+C 45 = ___|fünfundvierzig|vierzigfünf|vierundfünfzig|Primero la unidad.
+C Heute ist der ___ Mai. (3.)|dritte|dreite|drei|Irregular: dritte.
+C Ich habe ___ zehnten Juli Geburtstag.|am|im|um|Fecha: am.
+F 17 = ___|siebzehn|sin -en
+F Der Kurs beginnt ___ neun Uhr.|um|hora
+F 8:15 Uhr = Viertel ___ acht|nach|después
+F Mein Geburtstag ist am ___ März. (1.)|ersten|am … -en
+F Ich trinke ___ Kaffee, ich mag ihn überhaupt nicht. (0 %)|nie|frecuencia
+O Son las cinco y media.|Es ist halb sechs
+O ¿Qué hora es?|Wie spät ist es
+U n8|a|Demostrativos|x
+G a|dieser, welcher, jeder|Terminan como der/die/das: <b>dieser</b> Mann, <b>diese</b> Frau, <b>dieses</b> Kind, <b>diese</b> Leute. Akk m: dies<b>en</b>. Dat: dies<b>em</b>, dies<b>er</b>, dies<b>em</b>, dies<b>en</b>. Igual <b>welch-</b> (¿cuál?) y <b>jed-</b> (cada, solo singular; plural <b>alle</b>).
+G a|der, die, das para señalar|Al hablar, el artículo solo ya señala: Der Mantel ist schön. <b>Den</b> nehme ich! Suele ir en la posición 1.
+E Den|nehme|ich|
+C ___ Jacke gefällt dir?|Welche|Welcher|Welches|die Jacke.
+C Ich nehme ___ Pullover hier.|diesen|dieser|dieses|Akkusativ masculino.
+C ___ Tag lerne ich zehn Wörter.|Jeden|Jeder|Jedes|Tiempo en Akkusativ.
+C Mit ___ Bus fährst du?|welchem|welchen|welcher|mit + Dativ.
+F In ___ Restaurant esse ich gern. (dies-)|diesem|Dativ neutro
+F ___ Student bekommt ein Buch. (jed-)|Jeder|Nominativ masculino
+F ___ Film möchtest du sehen? (welch-)|Welchen|Akkusativ masculino
+F Der Mantel ist schön, ___ nehme ich! (der oder den?)|den|Akkusativ
+F Kennst du ___ Frau? (dies-)|diese|femenino
+O Este libro es interesante.|Dieses Buch ist interessant
+O ¿Qué color te gusta?|Welche Farbe gefällt dir
+U n9|b|Orden B1|x
+G b|Los pronombres van delante|En el centro de la frase, los pronombres van justo tras el verbo y el <b>Akkusativ antes del Dativ</b>. Los sustantivos, después.
+E Ich|habe|es ihm gestern|gegeben
+E Ich|habe|ihm gestern das Buch|gegeben
+G b|Si la subordinada va primero|Toda la subordinada ocupa la posición 1. Después de la coma viene <b>el verbo</b>.
+E Wenn du Zeit hast,|kannst|du mich|anrufen
+E Weil ich müde bin,|gehe|ich früh ins Bett|
+G b|Dos verbos al final|En la subordinada, el conjugado va el <b>último</b>.
+N Sie sagt,|dass|sie morgen arbeiten|muss
+N Ich glaube,|dass|er gestern angerufen|hat
+G b|Destacar algo|Puedes poner en la posición 1 lo que quieras destacar. El verbo sigue en la 2.
+E Den Film|habe|ich schon|gesehen
+C Ich habe ___ gestern gegeben.|es ihm|ihm es|ihm sie es|Pronombres: Akk antes de Dat.
+C Wenn es regnet, ___ zu Hause.|bleiben wir|wir bleiben|bleibt wir|Tras la coma, el verbo.
+C Sie sagt, dass sie morgen ___.|arbeiten muss|muss arbeiten|arbeiten müssen|El conjugado, el último.
+C Den Brief ___ gestern geschrieben.|habe ich|ich habe|ich hat|Posición 1 ocupada: inversión.
+F Obwohl er krank ist, ___ er. (arbeiten)|arbeitet|tras la coma
+F Ich glaube, dass er das Auto verkauft ___. (haben)|hat|el último
+F Hier ist der Stift. Kannst du ___ mir geben? (Pronomen)|ihn|der Stift, Akk
+F Weil ich früh aufstehen ___, gehe ich jetzt. (müssen)|muss|el último
+F Das Buch ___ ich schon gelesen. (haben)|habe|posición 2
+O Como tengo que trabajar, no puedo ir.|Weil ich arbeiten muss kann ich nicht kommen/Ich kann nicht kommen weil ich arbeiten muss
+O Se lo regalé ayer a ella (el libro).|Ich habe es ihr gestern geschenkt/Gestern habe ich es ihr geschenkt
+U n10|p|Orden B2|x
+G p|Detrás del paréntesis (Nachfeld)|Tras el último verbo solo suelen ir comparaciones con <b>als/wie</b>, subordinadas y zu-Infinitiv largos.
+E Sie|hat|mehr|gearbeitet als ich
+G p|Doble infinitivo|En Perfekt, los modales y <b>lassen</b> (también sehen, hören) no usan participio, sino infinitivo.
+E Ich|habe|gestern|arbeiten müssen
+G p|La excepción del Nebensatz|Con doble infinitivo, <b>haben</b> va <b>delante</b> de los infinitivos, no al final. Al hablar se evita con el Präteritum: weil er arbeiten musste.
+N Er kam nicht,|weil|er|hat arbeiten müssen
+G p|Enlazar ideas|La posición 1 suele recoger lo ya dicho: <b>Das</b> habe ich schon erwähnt. <b>Damit</b> beginnt das Problem. <b>Dabei</b> gibt es drei Schritte. Lo nuevo va hacia el final.
+C Sie hat schneller gearbeitet ___.|als ich|wie ich|als mich|Komparativ + als, Nominativ.
+C Ich habe gestern lange ___.|arbeiten müssen|arbeiten gemusst|gearbeitet müssen|Doble infinitivo.
+C Er ist traurig, weil er nicht ___.|hat kommen können|kommen können hat|hat kommen gekonnt|haben va delante.
+C Wir haben das Auto ___.|reparieren lassen|repariert lassen|reparieren gelassen|lassen: doble infinitivo.
+F Er hat gestern nicht kommen ___. (können)|können|infinitivo
+F Ich weiß, dass sie den Termin ___ absagen müssen. (haben)|hat|delante
+F Er ist nicht so alt, ___ ich dachte.|wie|so … wie
+F Ich habe mir die Haare schneiden ___. (lassen)|lassen|infinitivo
+O He tenido que esperar mucho.|Ich habe lange warten müssen
+O Ha llegado antes de lo que yo pensaba.|Er ist früher gekommen als ich dachte
+U n11|p|es|x
+G p|es obligatorio|Con el tiempo, la hora y expresiones fijas nunca desaparece: Es regnet. Heute regnet <b>es</b>. Wie geht <b>es</b> dir? <b>Es gibt</b> + Akkusativ. <b>Es handelt sich um</b> + Akkusativ.
+G p|es que anuncia una frase|<b>Es</b> ist wichtig, dass du kommst. Si la frase va primero, <b>es desaparece</b>: Dass du kommst, ist wichtig.
+E Dass du kommst,|ist|wichtig|
+G p|es que solo ocupa la posición 1|<b>Es</b> kamen viele Leute. Si otra cosa ocupa la posición 1, desaparece: Gestern kamen viele Leute. El verbo concuerda con el <b>sujeto real</b>.
+C ___ gibt hier kein Internet.|Es|Er|Sie|es gibt.
+C Es ___ viele Gäste gekommen.|sind|ist|hat|Sujeto real: viele Gäste.
+C Mir geht ___ gut.|es|er|sich|Expresión fija.
+C Dass du hier bist, ___ mich.|freut|es freut|freuen|Frase primero: sin es.
+F Heute regnet ___.|es|obligatorio
+F Es gibt ___ Park in der Nähe. (ein)|einen|Akkusativ
+F Es handelt ___ um einen Fehler.|sich|reflexivo
+F Ich finde ___ gut, dass du lernst.|es|anuncia la frase
+O Me alegra que vengas.|Es freut mich dass du kommst
+O Se trata de un malentendido.|Es handelt sich um ein Missverständnis
+U n12|p|Formar palabras|x
+G p|Lo que aportan los prefijos|<b>ver-</b> a menudo error o cambio (sich verlaufen = perderse) · <b>zer-</b> romper (zerbrechen) · <b>ent-</b> quitar (entfernen) · <b>miss-</b> mal (missverstehen) · <b>er-</b> resultado (erreichen) · <b>be-</b> pide Akkusativ (beantworten).
+G p|Prefijos con dos vidas|<b>durch, über, um, unter</b> pueden separarse o no. Sentido literal y acento en el prefijo: separable (Er fährt das Schild <b>um</b> = lo derriba). Sentido figurado o rodear: inseparable (Er <b>umfährt</b> die Baustelle = la rodea). übersetzen (traducir) no se separa.
+G p|Sufijos|Sustantivos femeninos: <b>-ung, -heit, -keit, -schaft</b>. Adjetivos: <b>-ig, -lich, -isch</b> · <b>-los</b> sin (arbeitslos) · <b>-bar</b> que se puede (essbar) · <b>-voll</b> lleno de. Contrario: <b>un-</b> (unmöglich).
+C Ich habe den Text ins Deutsche ___.|übersetzt|übergesetzt|geübersetzt|Inseparable: sin ge-.
+C Wir haben uns im Wald ___.|verlaufen|zerlaufen|entlaufen|ver- = error: perderse.
+C Das Glas ist auf den Boden gefallen und ___.|zerbrochen|entbrochen|missbrochen|zer- = romper.
+C Er hat keine Arbeit. Er ist arbeits___.|los|bar|voll|-los = sin.
+F frei → die Frei___|heit|sustantivo femenino
+F möglich → die Möglich___|keit|tras -lich
+F Man kann das Wasser trinken. Es ist trink___.|bar|se puede
+F Das geht nicht. Das ist ___möglich.|un|contrario
+O Traduzco el texto al español.|Ich übersetze den Text ins Spanische
+O Por desgracia te he malentendido.|Ich habe dich leider missverstanden/Leider habe ich dich missverstanden
+U makk|a|x|x
+C Ich habe ___ Bruder.|einen|ein|eine|Akkusativ masculino: -en.
+C ___ Hund schläft.|Der|Den|Dem|Sujeto: Nominativ.
+F Er isst ___ Apfel. (ein)|einen|masculino
+F ___ Kaffee ist kalt. (der oder den?)|Der|sujeto
+F Ich trinke ___ Kaffee schwarz. (der oder den?)|den|objeto
+F Wir haben ___ Katze. (ein-)|eine|femenino
+U mneg1|a|x|x
+C Das ist ___ richtig.|nicht|kein|keine|Antes de un adjetivo: nicht.
+C Wir haben ___ Kinder.|keine|nicht|kein|Plural sin artículo: keine.
+F Ich trinke ___ Alkohol. (nicht oder kein-?)|keinen|der Alkohol, Akk
+F Er kommt heute ___. (nicht oder kein-?)|nicht|niega el verbo
+F Sie hat ___ Auto. (nicht oder kein-?)|kein|das Auto
+F Das Zimmer ist ___ groß. (nicht oder kein-?)|nicht|adjetivo
+U mwar|a|x|x
+C Gestern ___ wir in Köln.|waren|hatten|sind|Pasado de sein.
+C Letzte Woche ___ ich keine Zeit.|hatte|war|habe|Pasado de haben.
+F Wir ___ das Museum nicht finden. (können, Präteritum)|konnten|sin Umlaut
+F Er ___ früher nach Hause gehen. (dürfen, Präteritum)|durfte|sin Umlaut
+F ___ du gestern krank? (sein, Präteritum)|Warst|2.ª persona
+F Ich ___ dich nicht stören. (wollen, Präteritum)|wollte|1.ª persona
+U mwechs|a|x|x
+C Die Kinder spielen ___ Garten.|im|in den|in die|Wo? Dativ.
+C Ich hänge das Bild an ___ Wand.|die|der|den|Wohin? Akkusativ.
+F Das Handy liegt auf ___ Tisch. (der)|dem|¿dónde?
+F Er geht in ___ Garten. (der)|den|¿hacia dónde?
+F Wir sitzen vor ___ Haus. (das)|dem|¿dónde?
+F Leg das Buch neben ___ Computer! (der)|den|¿hacia dónde?
+U mkomp|a|x|x
+C Mein Bruder ist älter ___ ich.|als|wie|so|Komparativ + als.
+C Heute ist es ___ als gestern.|kälter|kalt|am kältesten|Con als: Komparativ.
+F Das ist die ___ Straße der Stadt. (lang, Superlativ)|längste|con Umlaut
+F Sie arbeitet ___ als ich. (viel)|mehr|irregular
+U mrefl|a|x|x
+C Ich rasiere ___ jeden Morgen.|mich|mir|sich|ich → mich.
+C Ihr müsst ___ anmelden.|euch|uns|sich|ihr → euch.
+F Setzen Sie ___ bitte!|sich|formal
+F Wo treffen wir ___?|uns|wir
+U mhoef|a|x|x
+C ___ Sie mir bitte das Salz geben?|Könnten|Konnten|Hätten|Cortesía: könnten.
+C Ich ___ gern zwei Brötchen.|hätte|wäre|könnte|Ich hätte gern = quisiera.
+F Ihr ___ mehr Obst essen. (sollen, Ratschlag)|solltet|2.ª plural
+F ___ du kurz Zeit für mich? (haben, höflich)|Hättest|2.ª persona
+U mfolge|b|x|x
+C Er war krank. ___ ist er nicht gekommen.|Deshalb|Weil|Sodass|Consecuencia con inversión.
+C Es war so kalt, ___ der See gefroren ist.|dass|deshalb|weil|so … dass.
+F Ich habe kein Geld. Deshalb ___ ich nicht in Urlaub. (fahren)|fahre|inversión
+F Der Zug hatte Verspätung, sodass wir zu spät ___. (kommen, Präteritum)|kamen|verbo al final
+F Der Film war ___ langweilig, dass ich eingeschlafen bin.|so|… dass
+F Es regnet. Darum ___ ich einen Schirm mit. (nehmen)|nehme|inversión
+U mlassen|b|x|x
+C Wir ___ unsere Wohnung renovieren.|lassen|lasst|lässt|wir: lassen.
+C Meine Mutter ___ mich nicht allein reisen.|lässt|lassen|lasst|3.ª persona: lässt.
+F ___ du dir die Haare schneiden? (lassen)|Lässt|a→ä
+F Ich muss meinen Pass verlängern ___.|lassen|otro lo hace
+U mgen|b|x|x
+C Das ist das Auto ___ Nachbarin.|meiner|meine|meines|Genitiv femenino.
+C Am Ende ___ Jahres ziehe ich um.|des|dem|der|Genitiv neutro.
+F Die Farbe ___ Wand gefällt mir. (die)|der|femenino
+F Der Name ___ Kindes ist Emil. (das)|des|neutro
+F Das ist das Büro meines ___. (der Chef)|Chefs|-s
+F Die Fenster des ___ Hauses sind kaputt. (alt)|alten|adjetivo: -en
+U mzeit2|b|x|x
+C Ich arbeite hier ___ einem Jahr.|seit|während|innerhalb|Sigue ahora: seit + Dativ.
+C ___ der Öffnungszeiten erreichen Sie uns nicht.|Außerhalb|Seit|Ab|außerhalb + Genitiv.
+F Innerhalb ___ Monats bekommen Sie eine Antwort. (ein)|eines|Genitiv masculino
+F Nach ___ Kurs gehe ich essen. (der)|dem|Dativ
+U mfutur|b|x|x
+C Ich ___ dir morgen helfen, versprochen!|werde|werden|wird|Promesa, ich: werde.
+C Ihr ___ das schaffen!|werdet|werden|wirst|ihr: werdet.
+F Du ___ sehen, es klappt! (werden)|wirst|2.ª persona
+F Nächstes Jahr ___ sie in Köln studieren. (sie, Singular; werden)|wird|3.ª persona
+F Er geht nicht ans Telefon. Er ___ wohl schlafen. (werden)|wird|suposición
+U mndek|b|x|x
+C Ich kenne diesen ___ nicht.|Menschen|Mensch|Menschens|Akkusativ: -en.
+C Der ___ fragt nach dem Preis.|Kunde|Kunden|Kundes|Nominativ singular: sin -n.
+F Fragen Sie bitte den ___. (der Polizist)|Polizisten|Akkusativ
+F Das Auto gehört meinem ___. (der Nachbar)|Nachbarn|Dativ
+F Ich habe einen Termin mit ___ Weber. (Herr)|Herrn|Dativ
+F Wir warten auf den neuen ___. (der Kollege)|Kollegen|Akkusativ
+U mrefl2|b|x|x
+C Zieh ___ eine Jacke an!|dir|dich|sich|Hay objeto: Dativ.
+C Ich habe ___ gestern verletzt.|mich|mir|sich|Sin otro objeto: Akkusativ.
+F Ich wünsche ___ ein neues Fahrrad.|mir|hay objeto
+F Kannst du ___ keinen neuen Laptop leisten?|dir|sich etwas leisten
+U mein|b|x|x
+C Wem gehört der Schirm? – Das ist ___.|meiner|mein|meinen|Masculino Nominativ: meiner.
+F Ich brauche einen Stift. Hast du ___? (Singular)|einen|Akkusativ masculino
+U mpart|b|x|x
+C Ich esse gern ___ Eier.|gekochte|kochende|gekocht|Ya están cocidos: Partizip II.
+F Das frisch ___ Brot schmeckt gut. (backen, Partizip II)|gebackene|neutro con das
+F Die ___ Kinder stören niemanden. (spielen, Partizip I)|spielenden|plural con die
+U mmodsu|p|x|x
+C Das Licht ist aus. Sie ___ nicht zu Hause sein.|dürfte|will|möchte|Muy probable: dürfte.
+F Er ___ früher Boxer gewesen sein, sagt man. (sollen)|soll|rumor
+F Sie ___ mich nicht gesehen haben, behauptet sie. (wollen)|will|lo afirma ella
+U midiom|p|x|x
+C Ich drücke dir die ___ für die Prüfung!|Daumen|Hände|Finger|Desear suerte.
+C Das ist mir ___! Mach, was du willst.|Wurst|Brot|Milch|Me da igual.
+F Ich verstehe es gerade nicht. Ich stehe auf dem ___.|Schlauch|no caer en algo
+F Wir hatten Glück. Wir haben ___ gehabt.|Schwein|un animal
+F Das ist zu kompliziert. Ich verstehe nur ___.|Bahnhof|un lugar con trenes

@@ -18,7 +18,8 @@ const AREAS=[
  [['El mundo','Die Welt'],[['umwelt','🌱',['Medio ambiente y clima','Umwelt und Wetter'],['c5']],['stadt','🏙️',['Ciudad y campo','Stadt und Land'],['c11']],['kultur','🎭',['Cultura y noticias','Kultur und Nachrichten'],['c9','p3']],['gesellschaft','⚖️',['Sociedad y debate','Gesellschaft und Debatte'],['c10','p5']]]],
  [['Examen','Prüfung'],[['pruefung','🎓',['Goethe-Zertifikat B1','Goethe-Zertifikat B1'],['x1']]]]];
 const THEMES=AREAS.flatMap(a=>a[1]).map(([id,ic,t,us])=>({id,ic,t,units:us.map(i=>byId[i])})), themeById=Object.fromEntries(THEMES.map(t=>[t.id,t])), themeOf=u=>THEMES.find(t=>t.units.includes(u));
-const GR={S:['🧱',['Orden de la frase','Satzbau']],V:['⏳',['Verbos y tiempos','Verben und Zeiten']],A:['🔤',['Artículos, casos, pronombres','Artikel, Fälle, Pronomen']],G:['🚫',['Negación','Verneinung']],P:['📍',['Preposiciones','Präpositionen']],D:['🎨',['Adjetivos y comparar','Adjektive und Vergleiche']],N:['🔗',['Conectores y subordinadas','Konnektoren und Nebensätze']],K:['💭',['Konjunktiv y cortesía','Konjunktiv und Höflichkeit']],X:['⚙️',['Pasiva y participios','Passiv und Partizipien']],W:['💬',['Frases útiles','Redemittel']]};
+const GL={A1:['a',['Nivel A1 · Lo básico','Niveau A1 · Grundlagen'],['Aprende todos estos temas primero, en el orden que quieras.','Lerne zuerst alle diese Themen, die Reihenfolge ist egal.']],A2:['v0',['Nivel A2 · Base ampliada','Niveau A2 · Aufbau'],['Cuando domines A1. El orden dentro del nivel es libre.','Wenn du A1 kannst. Die Reihenfolge ist egal.']],B1:['b',['Nivel B1 · Intermedio','Niveau B1 · Mittelstufe'],['Tu nivel de curso actual.','Dein aktuelles Kursniveau.']],B2:['p',['Nivel B2 · Avanzado','Niveau B2 · Fortgeschritten'],['Para después de B1.','Für die Zeit nach B1.']]};
+const TOP=Object.fromEntries(TOPICS.map(t=>[t.id,t]));TOPICS.forEach(t=>t.cards.forEach(([u,i])=>byId[u].grammar[i].lv=t.lvl));
 
 /* Ejercicios. El tema de viajes conserva los identificadores de la primera versión */
 const pre=u=>u.id==='c1'?'':u.id+'.';
@@ -29,9 +30,9 @@ const reads=u=>u.read.flatMap(r=>r.q);
 const KINDS={choice:['Elegir','Auswählen'],gap:['Completar','Ergänzen'],order:['Ordenar','Ordnen'],trans:['Traducir','Übersetzen'],read:['Leer','Lesen']};
 const list=(u,k)=>k==='gap'?gaps(u):k==='read'?reads(u):u[k];
 const refs=u=>Object.keys(KINDS).flatMap(k=>list(u,k).map((_,i)=>({u,k,i,id:idOf(u,k,i)})));
-const tagOf=r=>r.k==='gap'&&r.i>=r.u.gap.length?(extras(r.u)[r.i-r.u.gap.length][5]||''):(r.u.tag[r.k]||'')[r.i];
 const allRefs=()=>UNITS.flatMap(refs);
-const grRefs=g=>allRefs().filter(r=>tagOf(r)===g).sort((a,b)=>ORD.indexOf(a.u.lvl)-ORD.indexOf(b.u.lvl));
+const topRefs=t=>[...t.ex.map(([u,k,i])=>({u:byId[u],k,i,id:idOf(byId[u],k,i)})),...S.extra.filter(x=>x[5]===t.id).flatMap(x=>{const u=byId[x[4]||'c1'],i=u.gap.length+extras(u).indexOf(x);return[{u,k:'gap',i,id:idOf(u,'gap',i)}]})];
+const lvRefs=l=>TOPICS.filter(t=>t.lvl===l).flatMap(topRefs);
 const themeRefs=t=>t.units.flatMap(refs);
 const isOk=id=>!!(S.done[id]&&S.done[id][0]);
 const score=x=>{const r=Array.isArray(x)?x:refs(x);return[r.filter(y=>isOk(y.id)).length,r.length]};
@@ -135,7 +136,7 @@ function practice(get,box,gen){let kind='',pend=true,shown=10,frozen;
 /* Gramática */
 function row([k,a,b,c,d]){const s=(x,z)=>`<span class="${x?z:'em'}">${x}</span>`;return k==='e'?`<div class="g4">${s(a,'')}${s(b,'vb')}${s(c,'')}${s(d,'vb')}</div>`:`<div class="g4">${s(a,'')}${s(b,'cn')}${s(c,'')}${s(d,'vb')}</div>`}
 const HD=k=>`<div class="g4 hd">${(k==='e'?[L('Posición 1','Position 1'),L('Verbo','Verb'),L('Centro','Mitte'),L('Final','Ende')]:[L('Principal','Hauptsatz'),L('Conector','Konnektor'),L('Centro','Mitte'),L('Verbo al final','Verb am Ende')]).map(x=>`<span>${x}</span>`).join('')}</div>`;
-const gcard=(x,open)=>{let last='';return`<details class="card ${cls(x.lvl)}" ${open?'open':''}><summary><span class="tag ${cls(x.lvl)}">${{a:'A2',b:'B1',p:'B2',x:'B1'}[x.lvl]}</span>${T(x.t)}</summary><div class="scroll"><div>${T(x.h)}</div></div>${x.ex.map(r=>{const h=r[0]!==last?HD(r[0]):'';last=r[0];return h+row(r)}).join('')}</details>`};
+const gcard=(x,open)=>{let last='';const c=GL[x.lv][0];return`<details class="card ${c}" ${open?'open':''}><summary><span class="tag ${c}">${x.lv}</span>${T(x.t)}</summary><div class="scroll"><div>${T(x.h)}</div></div>${x.ex.map(r=>{const h=r[0]!==last?HD(r[0]):'';last=r[0];return h+row(r)}).join('')}</details>`};
 const legend=()=>`<p class="s"><span class="v">${L('Dorado','Gold')}</span>: ${L('verbo','Verb')} · <span style="color:var(--plus)">${L('lila','Lila')}</span>: ${L('conector','Konnektor')}</p>`;
 function doubt(box,u){const w=el(`<div class="card"><p>${L('¿Tienes una duda?','Hast du eine Frage?')}</p><textarea rows="2"></textarea><button class="pri">${L('Preguntar a Gemini','Gemini fragen')}</button><div></div></div>`),a=w.querySelector('textarea'),b=w.querySelector('button'),o=w.lastElementChild;box.append(w);
  b.onclick=()=>a.value.trim()&&run(b,o,async()=>{const j=await ask(u,`Responde mi duda con claridad, mostrando la posición del verbo si es relevante: ${a.value}\nJSON: {"explicacion", "ejemplos":[{"de","es"}]}`);o.innerHTML=`<p>${esc(j.explicacion)}</p>${(j.ejemplos||[]).map(e=>`<p><b>${esc(e.de)}</b><br><span class="s">${esc(e.es)}</span></p>`).join('')}`})}
@@ -181,17 +182,21 @@ const rep=(m,w,fb)=>listenMic(m,t=>{mark(null,true);fb.innerHTML=`<p>${diff(w,t)
 function newRead(u,x){const g=el(`<div><button class="pri">＋ ${L('Lectura nueva con Gemini','Neuer Text mit Gemini')}</button><div></div></div>`),b=g.firstChild,o=g.lastChild;x.append(g);b.onclick=()=>run(b,o,async()=>{const r=await ask(u,'Escribe un texto original en alemán (100-130 palabras) del nivel y tema, con 4 afirmaciones en alemán para richtig/falsch. JSON: {"titulo","texto","preguntas":[{"frase","correcta": true/false}]}');o.innerHTML='';const c=el(`<div class="card ${cls(u.lvl)}"><h2>${esc(r.titulo)}</h2><p>${esc(r.texto)}</p><button>🔊 ${L('Escuchar','Anhören')}</button></div>`);c.querySelector('button').onclick=()=>say(r.texto);o.append(c);
  (r.preguntas||[]).forEach(q=>{const d=el(`<div class="card"><p>${esc(q.frase)}</p><button data-v="1">Richtig</button><button data-v="">Falsch</button><p class="fb"></p></div>`);d.querySelectorAll('button').forEach(b=>b.onclick=()=>{const ok=!!b.dataset.v===!!q.correcta;mark(null,true);d.querySelector('.fb').innerHTML=ok?`<span class="ok">✔ ${L('Correcto.','Richtig.')}</span>`:`<span class="no">✘ ${L('Vuelve a leer.','Lies noch einmal.')}</span>`});o.append(d)})})}
 
-R.gram=(g,mode)=>{if(!GR[g]){main.innerHTML=`<h1>${L('Gramática','Grammatik')}</h1>${legendLv()}<div class="grid">${Object.entries(GR).map(([k,[ic,n]])=>tile('gram/'+k,ic,T(n),'',score(grRefs(k)))).join('')}${tile('tablas','📋',L('Tablas de consulta','Nachschlagetabellen'),L('Verbos irregulares…','Unregelmäßige Verben …'))}</div>`;return}
- const[ic,n]=GR[g],cs=UNITS.flatMap(u=>u.grammar.filter((_,i)=>u.tag.grammar[i]===g)).sort((a,b)=>ORD.indexOf(a.lvl)-ORD.indexOf(b.lvl));
- main.innerHTML=`<h1>${ic} ${T(n)}</h1><div class="chips stick"><a class="${mode?'':'on'}" href="#/gram/${g}">📘 ${L('Explicación','Erklärung')}</a><a class="${mode?'on':''}" href="#/gram/${g}/uben">✏️ ${L('Ejercicios','Übungen')}</a></div><div id="x"></div>`;const x=$('#x'),u={lvl:'b',t:n,s:['','']};
- if(mode)practice(()=>grRefs(g),x,()=>{const b1=UNITS.filter(u=>u.lvl==='b'&&Object.values(u.tag).join('').includes(g)),q=(b1.length?b1:UNITS)[Math.random()*(b1.length||UNITS.length)|0];return[q,g,n[1]]});
- else{x.innerHTML=legend()+cs.map((c,i)=>gcard(c,!i)).join('')+`<a class="btn wide pri" href="#/gram/${g}/uben">✏️ ${L('Practicar','Üben')}</a>`;doubt(x,u)}};
+R.gram=(g,mode)=>{const LVS=Object.keys(GL);if(!GL[g]&&!TOP[g]){g=GL[cfg('glv')]?cfg('glv'):'A1'}
+ if(GL[g]){setCfg('glv',g);const[k,n,d]=GL[g],ts=TOPICS.filter(t=>t.lvl===g),nx=LVS[LVS.indexOf(g)+1],pc=l=>{const[a,b]=score(lvRefs(l));return Math.round(100*a/b)+' %'};
+  main.innerHTML=`<h1>${L('Gramática','Grammatik')}</h1><div class="lv4">${LVS.map(l=>`<a class="${GL[l][0]} ${l===g?'on':''}" href="#/gram/${l}"><b>${l}</b><span class="s">${pc(l)}</span></a>`).join('')}</div><h2>${T(n)}</h2><p class="s">${T(d)}</p><div id="x"></div>`;const x=$('#x');
+  if(mode)return practice(()=>lvRefs(g),x);
+  x.innerHTML=`<div class="grid">${ts.map(t=>{const[a,b]=score(topRefs(t));return`<a class="tile ${k} ${a===b?'done':''}" href="#/gram/${t.id}"><b>${a===b?'✔ ':''}${T(t.t)}</b><span class="s">${a} / ${b}</span>${bar(k,[a,b])}</a>`}).join('')}</div><a class="btn wide pri" href="#/gram/${g}/uben">✏️ ${L('Practicar todo el nivel','Das ganze Niveau üben')} ${g}</a><a class="btn wide" href="#/tablas">📋 ${L('Tablas de consulta','Nachschlagetabellen')}</a>${nx?`<a class="btn wide" href="#/gram/${nx}">${L('Siguiente nivel','Nächstes Niveau')}: ${nx} →</a>`:''}`;return}
+ const t=TOP[g],k=GL[t.lvl][0],same=TOPICS.filter(x=>x.lvl===t.lvl),i=same.indexOf(t),pv=same[i-1],nx=same[i+1],m=mode?'/uben':'';
+ main.innerHTML=`<p class="s"><span class="dot ${k}"></span>${T(GL[t.lvl][1])}</p><h1>${T(t.t)}</h1><div class="chips stick"><a class="${mode?'':'on'}" href="#/gram/${g}">📘 ${L('Explicación','Erklärung')}</a><a class="${mode?'on':''}" href="#/gram/${g}/uben">✏️ ${L('Ejercicios','Übungen')}</a></div><div id="x"></div><div class="pn">${pv?`<a class="btn" href="#/gram/${pv.id}${m}">← ${T(pv.t)}</a>`:'<span></span>'}${nx?`<a class="btn" href="#/gram/${nx.id}${m}">${T(nx.t)} →</a>`:''}</div>`;const x=$('#x');
+ if(mode)practice(()=>topRefs(t),x,()=>[byId[t.ex[0][0]],g,`${t.t[1]} (nivel ${t.lvl})`]);
+ else{x.innerHTML=legend()+t.cards.map(([u,i],n)=>gcard(byId[u].grammar[i],!n)).join('')+`<a class="btn wide pri" href="#/gram/${g}/uben">✏️ ${L('Practicar','Üben')}</a>`;doubt(x,{lvl:{A1:'a',A2:'a',B1:'b',B2:'p'}[t.lvl],t:t.t,s:['','']})}};
 R.tablas=()=>{main.innerHTML=`<h1>${L('Tablas','Tabellen')}</h1><input id="q" placeholder="${L('Buscar','Suchen')}: helfen, warten, weil…"><div id="g">${REF.map(t=>`<details class="card"><summary>${rt(t.t)}</summary><div class="scroll"><table>${t.r.map((r,i)=>`<tr>${r.map(c=>i?`<td>${rt(c)}</td>`:`<th>${rt(c)}</th>`).join('')}</tr>`).join('')}</table></div></details>`).join('')}</div>`;const g=$('#g');
  $('#q').oninput=e=>{const q=e.target.value.toLowerCase().trim();g.querySelectorAll('details').forEach(d=>{let hit=0;d.querySelectorAll('tr').forEach((r,i)=>{const ok=!q||!i||r.textContent.toLowerCase().includes(q);r.hidden=!ok;if(ok&&i)hit++});d.hidden=!hit;d.open=!!q&&!!hit})}};
 R.buscar=()=>{main.innerHTML=`<h1>${L('Buscar','Suchen')}</h1><input id="q" placeholder="${L('Palabra, gramática o situación','Wort, Grammatik oder Situation')}"><div id="o"></div>`;const o=$('#o'),q=$('#q');q.focus();
  q.oninput=()=>{const s=fold(q.value);if(s.length<2)return o.innerHTML='';const has=(...x)=>x.some(y=>fold(String(y).replace(/<[^>]*>/g,' ')).includes(s)),out=[];
   THEMES.forEach(t=>{if(has(...t.t,...t.units.flatMap(u=>[...u.t,...u.s])))out.push(`<a class="btn wide" href="#/tema/${t.id}">${t.ic} ${T(t.t)}</a>`)});
-  Object.entries(GR).forEach(([k,[ic,n]])=>{if(has(...n))out.push(`<a class="btn wide" href="#/gram/${k}">${ic} ${T(n)}</a>`)});
+  TOPICS.forEach(t=>{if(has(...t.t))out.push(`<a class="btn wide ${GL[t.lvl][0]}" href="#/gram/${t.id}">📘 ${t.lvl} · ${T(t.t)}</a>`)});
   UNITS.forEach(u=>u.grammar.forEach(g=>{if(has(...g.t,...g.h))out.push(gcard(g))}));
   allVocab().filter(({v})=>has(...v)).slice(0,30).forEach(({u,v})=>out.push(`<button data-w="${esc(v[0])}">${v[0]} <span class="mut">· ${v[1]}</span></button>`));
   UNITS.forEach(u=>u.talk.forEach((t,i)=>{if(has(t[0]))out.push(`<a class="btn wide" href="#/hablar/${u.id}/${i}">💬 ${t[0]}</a>`)}));
@@ -238,7 +243,7 @@ R.ajustes=()=>{main.innerHTML=`<h1>${L('Ajustes','Einstellungen')}</h1><div clas
 /* Marco: barra superior, menú inferior y rutas */
 const NAV=[['','🏠',['Inicio','Start']],['temas','🧭',['Temas','Themen']],['gram','📘',['Gramática','Grammatik']],['hablar','💬',['Hablar','Sprechen']],['escribir','📝',['Escribir','Schreiben']]];
 function frame(){document.documentElement.lang=lang;$('header').innerHTML=`<button id="bk" aria-label="${L('Atrás','Zurück')}">←</button><span></span><a href="#/buscar" aria-label="${L('Buscar','Suchen')}">🔍</a><button id="lg" aria-label="${L('Cambiar a alemán','Zu Spanisch wechseln')}"><b class="${lang==='de'?'on':''}">DE</b> | <b class="${lang==='es'?'on':''}">ES</b></button><a href="#/ajustes" aria-label="${L('Ajustes','Einstellungen')}">⚙️</a>`;
- $('#bk').hidden=!path;$('#bk').onclick=()=>{const p=path.split('/');go(p.length>1&&p[0]!=='tema'?p.slice(0,p[0]==='gram'&&p[2]?2:1).join('/'):p[0]==='tema'?'temas':'')};
+ $('#bk').hidden=!path;$('#bk').onclick=()=>{const p=path.split('/');go(p[0]==='tema'?'temas':p[0]==='gram'?(p[2]?'gram/'+p[1]:TOP[p[1]]?'gram/'+TOP[p[1]].lvl:''):p.length>1?p[0]:'')};
  $('#lg').onclick=()=>{const tx=$('#tx')?.value;lang=lang==='de'?'es':'de';setCfg('lang',lang);const y=scrollY;render();if(tx&&$('#tx'))$('#tx').value=tx;scrollTo(0,y)};
  const r=path.split('/')[0],cur=r==='tema'?'temas':r==='tablas'?'gram':r;$('nav').innerHTML=NAV.map(([k,ic,n])=>`<a class="${k===cur?'on':''}" href="#/${k}">${ic}<br>${T(n)}</a>`).join('')}
 function render(){path=location.hash.replace(/^#\/?/,'');const[r,...a]=path.split('/');if(!Object.hasOwn(R,r)){location.replace('#/');return}window.speechSynthesis?.cancel();frame();R[r](...a);const p=path.split('/');if(!(p[0]==='tema'&&render.last===p[1]))scrollTo(0,0);render.last=p[0]==='tema'?p[1]:''}

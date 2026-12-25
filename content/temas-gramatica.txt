@@ -1,0 +1,56 @@
+# id|nivel|ES|DE|tarjetas|ejercicios   (u/TAGS = lo que quede de esa etiqueta; u.tipo:i,j = explícito)
+praes|A1|Presente: conjugar verbos|Präsens: Verben konjugieren|n1:* a7:3|n1/* a1.gap:4,5 a7.gap:2
+satz1|A1|Orden de la frase: lo básico|Satzbau: die Grundlagen|a1:* c1:0,1|a1/SN c1/S
+genus|A1|Género y plural|Genus und Plural|n2:*|n2/*
+pron|A1|Pronombres y posesivos|Pronomen und Possessivartikel|n3:*|n3/*
+akk|A1|Nominativ y Akkusativ|Nominativ und Akkusativ|a2:0,1|a2.choice:0 a2.gap:1,3 v1/A makk/*
+neg1|A1|Negar: nicht y kein|Verneinung: nicht und kein|a2:3|a2/G v3/G mneg1/*
+modal|A1|Verbos modales|Modalverben|n4:*|n4/* a1.choice:4 a1.gap:2 a1.order:1 c1.choice:5 v3.gap:3
+trenn|A1|Verbos separables|Trennbare Verben|n5:*|n5/* a1/V v2/V
+imper|A1|Imperativo|Imperativ|a7:1|n6/* a7/V
+zeit1|A1|Números, hora y fecha|Zahlen, Uhrzeit und Datum|n7:*|n7/*
+dat|A2|Dativ y sus verbos|Dativ und Verben mit Dativ|a2:2|a2/A
+perf|A2|Perfekt|Perfekt|a3:0,1,2|a3.choice:0,1,2,4,5 a3.gap:0,1,3,4 a3.order:0,1 v3.gap:0 c1.gap:9
+war|A2|war, hatte, konnte|war, hatte, konnte|a3:3|a3/V mwar/*
+praep|A2|Preposiciones y tiempo|Präpositionen und Zeitangaben|a4:0,3,4|a4/P v2/P v3/P v4/P
+wechs|A2|¿Wo? o ¿wohin?|Wo oder wohin?|a4:1,2|a4.choice:0,1 a4.gap:2 a4.order:0 v3.choice:2 v3.gap:2 mwechs/*
+neben|A2|Subordinadas: dass, weil, wenn, als, ob|Nebensätze: dass, weil, wenn, als, ob|a5:*|a5/N
+adj|A2|Terminaciones del adjetivo|Adjektivendungen|a6:0,1,2|a6.choice:0,1,2 a6.gap:0,1,5 a6.order:0,2 v1/D v4/D
+komp|A2|Comparar|Vergleichen|a6:3|a6/D mkomp/*
+refl|A2|Verbos reflexivos|Reflexive Verben|a7:0|a7/A v2/A v4/A mrefl/*
+hoef|A2|Cortesía y consejos|Höflichkeit und Ratschläge|a7:2 v1:0|a7/K v1/K mhoef/*
+dies|A2|Este, cuál, cada|dieser, welcher, jeder|n8:*|n8/*
+alltag|A2|Frases del día a día|Redemittel für den Alltag|v1:1 v2:* v3:* v4:*|v1/W v2/W v3/W v4/W
+satz2|B1|Orden de la frase: nivel B1|Satzbau: Niveau B1|n9:* c1:2|n9/* c1.choice:9
+neg2|B1|Posición de nicht y negar con precisión|Stellung von nicht und genaue Verneinung|c9:0,1,4|c9/G
+grund|B1|Causa y contraste: weil, obwohl, wegen, trotz|Grund und Gegensatz: weil, obwohl, wegen, trotz|c1:3,4 c2:3|c1.choice:0,1,2,3 c1.gap:0,1,2,3 c1.order:1,2,3 c2/P
+folge|B1|Consecuencias: deshalb, sodass|Folgen: deshalb, sodass|c2:1|c2/N mfolge/*
+zu|B1|Infinitivo con zu, um … zu, damit|Infinitiv mit zu, um … zu, damit|c1:5,6 c5:2 c8:0|c1/NV c5/N c8/V v3/N
+lassen|B1|lassen|lassen|c2:0|c2/V c12/V mlassen/*
+gen|B1|Genitiv|Genitiv|c2:2|c2/AD mgen/*
+praet|B1|Präteritum|Präteritum|c3:0,1,2|c3/VN
+zeit2|B1|Tiempo con Dativ y Genitiv|Zeit mit Dativ und Genitiv|c3:3,4|c3/P mzeit2/*
+plusq|B1|Plusquamperfekt y conectores de tiempo|Plusquamperfekt und temporale Konnektoren|c7:0,1,2,3|c7/VNP
+futur|B1|Futur I|Futur I|c6:0|c6/V mfutur/*
+konj|B1|Konjunktiv II|Konjunktiv II|c4:0,1|c4/K
+vprep|B1|Verbos con preposición, darauf y worauf|Verben mit Präposition, darauf und worauf|c4:2,3|c4/P a7/P v5/P c8/P
+komp2|B1|Comparar delante del sustantivo|Vergleiche vor dem Nomen|c5:0,1|c5/D
+ndek|B1|n-Deklination|n-Deklination|c6:1|c6/A mndek/*
+rel|B1|Relativos|Relativsätze|c6:2,3 c11:3|c6/N c11/N
+zwei|B1|Conectores dobles y je … desto|Zweiteilige Konnektoren und je … desto|c8:2 c12:0|c8/N c12/N
+refl2|B1|Reflexivos: mich o mir|Reflexivpronomen: mich oder mir|c8:1|c8/A mrefl2/*
+adj2|B1|Adjetivos sin artículo y como sustantivos|Adjektive ohne Artikel und als Nomen|c9:2 c11:2|c9/D c11/D
+pass|B1|Pasiva|Passiv|c10:* v5:1|c10/X v5/X
+ein|B1|einer, keins, irgendein|einer, keins, irgendein|c11:0,1|c11/A mein/*
+part|B1|Participios como adjetivos|Partizipien als Adjektive|c12:1,2,3|c12/X mpart/*
+rede|B1|Frases útiles B1 y examen|Redemittel B1 und Prüfung|c5:3 c7:4 c9:3 c12:4 v5:0 x1:*|c12/W v5/WV x1/*
+satz3|B2|Orden de la frase: nivel B2|Satzbau: Niveau B2|n10:*|n10/*
+pass2|B2|Pasiva avanzada|Passiv für Fortgeschrittene|p1:*|p1/*
+konj2|B2|Konjunktiv II del pasado|Konjunktiv II der Vergangenheit|p2:*|p2/*
+indir|B2|Estilo indirecto (Konjunktiv I)|Indirekte Rede (Konjunktiv I)|p3:*|p3/*
+nomin|B2|Estilo nominal y participios|Nominalstil und Partizipien|p4:*|p4/*
+konn2|B2|Conectores precisos|Genaue Konnektoren|p5:*|p5/*
+modsu|B2|Suposiciones y rumores|Vermutungen und Gerüchte|p6:0,1|p6/V mmodsu/*
+es|B2|La palabra «es»|Das Wort «es»|n11:*|n11/*
+wort|B2|Formar palabras|Wortbildung|n12:*|n12/*
+idiom|B2|Giros frecuentes|Redewendungen|p6:2|p6/W midiom/*
