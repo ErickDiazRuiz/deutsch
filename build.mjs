@@ -41,6 +41,12 @@ units.forEach(u=>{u.grammar.forEach((_,i)=>cown[u.id+':'+i]||err.push(`tarjeta s
 topics.forEach(t=>t.ex.length<3&&console.log('pocos ejercicios:',t.id,t.ex.length));
 const ref=[];for(const l of fs.readFileSync('content/7-tablas.txt','utf8').split('\n'))if(l.startsWith('# '))ref.push({t:l.slice(2),r:[]});else if(l.trim())ref.at(-1).r.push(l.split('|'));
 ref.forEach(t=>t.r.forEach(r=>r.length!==t.r[0].length&&err.push('tabla '+r.join('|'))));
+// Verbos
+const verbs=[];for(const l of fs.readFileSync('content/9-verbos.txt','utf8').split('\n')){if(!l.trim()||l[0]==='#')continue;const p=l.split('|'),m=p[0].match(/^(?:([^·_]+)([·_]))?(.+)$/),v={b:m[3],sep:m[2]==='·'?m[1]:'',ins:m[2]==='_'?m[1]:'',es:p[1],ej:p.at(-1)};v.full=v.sep+v.ins+v.b;
+ if(p.length===8){const[du,er,ich]=p[2].split(',');Object.assign(v,{du,er,ich,pt:p[3],pp:p[4],k2:p[6],fl:p[5].split(',').filter(Boolean),ty:p[5].split(',').includes('m')?'mo':/e$/.test(p[3])?'mi':'st'})}
+ else if(p.length===4&&p[2][0]==='='){const[f,...fl]=p[2].slice(1).split(','),o=verbs.find(x=>x.full===f);if(!o){err.push('verbo base '+l);continue}Object.assign(v,{du:o.du,er:o.er,ich:o.ich,pt:o.pt,pp:o.pp,k2:o.k2,ty:o.ty,of:f,fl})}
+ else if(p.length===4)Object.assign(v,{fl:p[2].split(',').filter(Boolean),ty:'we'});else err.push('verbo '+l);
+ if(verbs.some(x=>x.full===v.full))err.push('verbo repetido '+v.full);v.id=v.full.replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss');for(const k in v)if(v[k]===''||v[k]===undefined)if(!['sep','ins'].includes(k))delete v[k];verbs.push(v)}
 if(err.length){console.error(err.join('\n'));process.exit(1)}
-fs.writeFileSync('data.js','// Generado por build.mjs; edita content/\nconst UNITS='+JSON.stringify(units)+';\nconst TOPICS='+JSON.stringify(topics)+';\nconst REF='+JSON.stringify(ref)+';\n');
+fs.writeFileSync('data.js','// Generado por build.mjs; edita content/\nconst UNITS='+JSON.stringify(units)+';\nconst TOPICS='+JSON.stringify(topics)+';\nconst VERBS='+JSON.stringify(verbs)+';\nconst REF='+JSON.stringify(ref)+';\n');
 const c=k=>units.reduce((a,x)=>a+x[k].length,0);console.log(units.length,'unidades',Object.fromEntries(['grammar','vocab','choice','gap','order','trans','listen','read','write','talk'].map(k=>[k,c(k)])),'lectura preguntas',units.reduce((a,x)=>a+x.read.reduce((b,r)=>b+r.q.length,0),0));

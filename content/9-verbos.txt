@@ -1,0 +1,196 @@
+# Débiles: infinitivo|español|marcas|ejemplo     Derivados: …|=base,marcas|…     Fuertes: inf|es|du,er[,ich]|Prät|Partizip|marcas|KonjII|ejemplo
+# i = imperativo sin uso real, 1 = solo es. · prefijo separable, _ prefijo inseparable. Marcas: s = sein, r = reflexivo, 3 = solo 3.ª persona, m = modal, f = muy frecuente
+sein|ser, estar|bist,ist,bin|war|gewesen|s,f|wäre|Wir waren gestern in Mannheim.
+haben|tener|hast,hat|hatte|gehabt|f|hätte|Ich hatte leider keine Zeit.
+werden|llegar a ser, volverse|wirst,wird|wurde|geworden|s,f|würde|Es wird langsam dunkel.
+können|poder, saber|kannst,kann,kann|konnte|gekonnt|m,f|könnte|Kannst du mir bitte helfen?
+müssen|tener que|musst,muss,muss|musste|gemusst|m,f|müsste|Ich musste lange warten.
+wollen|querer|willst,will,will|wollte|gewollt|m,f|wollte|Er will in Deutschland bleiben.
+sollen|deber|sollst,soll,soll|sollte|gesollt|m,f|sollte|Du solltest mehr schlafen.
+dürfen|tener permiso|darfst,darf,darf|durfte|gedurft|m,f|dürfte|Hier darf man nicht parken.
+mögen|gustar|magst,mag,mag|mochte|gemocht|m,f|möchte|Ich mag dieses Lied.
+wissen|saber (un dato)|weißt,weiß,weiß|wusste|gewusst|f|wüsste|Ich weiß es nicht.
+gehen|ir||ging|gegangen|s,f|ginge|Gestern sind wir ins Kino gegangen.
+kommen|venir||kam|gekommen|s,f|käme|Er kam zu spät zur Arbeit.
+fahren|ir en vehículo, conducir|fährst,fährt|fuhr|gefahren|s,f||Sie fährt mit dem Zug nach Köln.
+fliegen|volar||flog|geflogen|s||Im August fliegen wir nach Peru.
+laufen|correr, andar|läufst,läuft|lief|gelaufen|s||Er läuft jeden Morgen im Park.
+bleiben|quedarse||blieb|geblieben|s,f|bliebe|Am Sonntag bleibe ich zu Hause.
+stehen|estar de pie||stand|gestanden|f||Das Glas steht auf dem Tisch.
+liegen|estar tumbado, estar situado||lag|gelegen|i||Das Buch liegt neben dem Bett.
+sitzen|estar sentado||saß|gesessen|||Wir saßen lange im Garten.
+geben|dar|gibst,gibt|gab|gegeben|f|gäbe|Gib mir bitte den Schlüssel.
+nehmen|tomar|nimmst,nimmt|nahm|genommen|f|nähme|Ich nehme die U-Bahn.
+finden|encontrar, opinar||fand|gefunden|f|fände|Ich habe meinen Schlüssel gefunden.
+sehen|ver|siehst,sieht|sah|gesehen|f|sähe|Hast du den Film schon gesehen?
+sprechen|hablar|sprichst,spricht|sprach|gesprochen|f||Sie spricht drei Sprachen.
+lesen|leer|liest,liest|las|gelesen|f||Er liest jeden Abend ein Buch.
+schreiben|escribir||schrieb|geschrieben|f||Ich habe dir eine E-Mail geschrieben.
+essen|comer|isst,isst|aß|gegessen|f||Was hast du heute gegessen?
+trinken|beber||trank|getrunken|f||Morgens trinke ich Kaffee.
+schlafen|dormir|schläfst,schläft|schlief|geschlafen|f||Das Kind schläft schon.
+helfen|ayudar|hilfst,hilft|half|geholfen|f||Er hilft seiner Mutter in der Küche.
+treffen|encontrar, quedar con|triffst,trifft|traf|getroffen|f||Ich treffe heute meine Freunde.
+tragen|llevar|trägst,trägt|trug|getragen|||Sie trägt eine blaue Jacke.
+halten|sujetar, parar|hältst,hält|hielt|gehalten|||Der Bus hält vor der Schule.
+lassen|dejar, hacer que|lässt,lässt|ließ|gelassen|f|ließe|Ich lasse mein Fahrrad reparieren.
+bringen|traer, llevar||brachte|gebracht|f|brächte|Kannst du mir ein Glas Wasser bringen?
+denken|pensar||dachte|gedacht|f|dächte|Ich denke oft an meine Familie.
+kennen|conocer||kannte|gekannt|f,i||Kennst du diese Stadt?
+nennen|nombrar, llamar||nannte|genannt|||Nennen Sie bitte drei Beispiele.
+rennen|correr deprisa||rannte|gerannt|s||Er rannte zum Bahnhof.
+tun|hacer||tat|getan|f|täte|Das tut mir leid.
+beginnen|empezar||begann|begonnen|f||Der Kurs beginnt um neun Uhr.
+gewinnen|ganar||gewann|gewonnen|||Unsere Mannschaft hat gewonnen.
+verlieren|perder||verlor|verloren|||Ich habe meine Karte verloren.
+vergessen|olvidar|vergisst,vergisst|vergaß|vergessen|f||Vergiss den Termin nicht!
+heißen|llamarse, significar||hieß|geheißen|f,i||Wie heißt das auf Deutsch?
+rufen|llamar, gritar||rief|gerufen|||Er rief laut um Hilfe.
+singen|cantar||sang|gesungen|||Sie singt in einem Chor.
+schwimmen|nadar||schwamm|geschwommen|s||Im Sommer schwimme ich im See.
+springen|saltar||sprang|gesprungen|s||Das Kind springt ins Wasser.
+waschen|lavar|wäschst,wäscht|wusch|gewaschen|||Er wäscht seine Kleidung am Samstag.
+schneiden|cortar||schnitt|geschnitten|||Schneide bitte das Brot.
+schließen|cerrar||schloss|geschlossen|||Die Bank schließt um 16 Uhr.
+bieten|ofrecer||bot|geboten|||Die Firma bietet gute Arbeitszeiten.
+bitten|pedir||bat|gebeten|||Er bat mich um Hilfe.
+ziehen|tirar de||zog|gezogen|||Ziehen Sie bitte an der Tür.
+werfen|lanzar, tirar|wirfst,wirft|warf|geworfen|||Wirf das Papier in den Müll.
+brechen|romper|brichst,bricht|brach|gebrochen|||Er hat sich den Arm gebrochen.
+fallen|caer|fällst,fällt|fiel|gefallen|s,i||Das Glas ist auf den Boden gefallen.
+wachsen|crecer|wächst,wächst|wuchs|gewachsen|s,i||Die Stadt wächst sehr schnell.
+sterben|morir|stirbst,stirbt|starb|gestorben|s,i||Der Künstler starb 1890.
+steigen|subir||stieg|gestiegen|s||Die Preise sind gestiegen.
+leihen|prestar||lieh|geliehen|||Kannst du mir das Buch leihen?
+scheinen|brillar, parecer||schien|geschienen|i||Heute scheint die Sonne.
+genießen|disfrutar||genoss|genossen|||Wir haben den Urlaub genossen.
+hängen|estar colgado||hing|gehangen|i||Das Bild hing an der Wand.
+streiten|discutir||stritt|gestritten|||Sie streiten oft über Geld.
+messen|medir|misst,misst|maß|gemessen|||Wir messen die Spannung im Labor.
+treiben|practicar (deporte)||trieb|getrieben|||Treibst du gern Sport?
+riechen|oler||roch|gerochen|i||Das Essen riecht gut.
+schieben|empujar||schob|geschoben|||Er schiebt sein Fahrrad.
+schlagen|golpear|schlägst,schlägt|schlug|geschlagen|||Das Herz schlägt schnell.
+ent_scheiden|decidir||schied|geschieden|||Du musst das selbst entscheiden.
+emp_fehlen|recomendar|fiehlst,fiehlt|fahl|gefohlen|||Was können Sie mir empfehlen?
+an·fangen|empezar|fängst,fängt|fing|gefangen|f||Der Film fängt gleich an.
+ein·laden|invitar|lädst,lädt|lud|geladen|||Ich lade dich zum Essen ein.
+be_werben|solicitar un puesto|wirbst,wirbt|warb|geworben|r||Ich bewerbe mich um diese Stelle.
+an·rufen|llamar por teléfono|=rufen,f|Ich rufe dich morgen an.
+auf·stehen|levantarse|=stehen,s,f|Ich stehe jeden Tag um sieben Uhr auf.
+ver_stehen|entender|=stehen,f|Ich habe die Frage nicht verstanden.
+be_kommen|recibir|=kommen,f,i|Ich habe ein Paket bekommen.
+an·kommen|llegar|=kommen,s,f,i|Der Zug kommt um neun Uhr an.
+mit·kommen|venir también|=kommen,s|Kommst du heute Abend mit?
+mit·bringen|traer consigo|=bringen|Bring bitte etwas zu trinken mit!
+ver_bringen|pasar (tiempo)|=bringen|Wir verbringen den Abend zusammen.
+be_schreiben|describir|=schreiben|Beschreiben Sie bitte das Bild.
+unter_schreiben|firmar|=schreiben|Er hat den Vertrag unterschrieben.
+ein·schlafen|dormirse|=schlafen,s,i|Ich bin gestern früh eingeschlafen.
+aus·gehen|salir|=gehen,s|Am Samstag gehen wir aus.
+um·ziehen|mudarse|=ziehen,s,i|Letztes Jahr bin ich nach Frankfurt umgezogen.
+an·ziehen|vestirse|=ziehen,r|Zieh dich bitte warm an!
+statt·finden|tener lugar|=finden,3|Die Prüfung findet am Montag statt.
+teil·nehmen|participar|=nehmen|Ich nehme an einem Deutschkurs teil.
+ab·fahren|salir (un transporte)|=fahren,s,i|Der Bus fährt in fünf Minuten ab.
+ein·steigen|subir (a un transporte)|=steigen,s|Bitte steigen Sie schnell ein.
+aus·steigen|bajar (de un transporte)|=steigen,s|Wir steigen an der nächsten Haltestelle aus.
+um·steigen|hacer transbordo|=steigen,s|In Mainz müssen Sie umsteigen.
+vor·haben|tener previsto|=haben,i|Was hast du am Wochenende vor?
+aus·sehen|tener aspecto|=sehen,i|Du siehst heute müde aus.
+fern·sehen|ver la televisión|=sehen|Abends sehen wir oft fern.
+aus·geben|gastar|=geben|Ich gebe zu viel Geld aus.
+zurück·geben|devolver|=geben|Wann gibst du mir das Buch zurück?
+ge_fallen|gustar|=fallen,i|Die Wohnung gefällt mir sehr.
+er_halten|recibir|=halten,i|Haben Sie meine Nachricht erhalten?
+unter_halten|conversar|=halten,r|Wir haben uns lange unterhalten.
+be_finden|encontrarse, estar situado|=finden,r,i|Das Büro befindet sich im ersten Stock.
+vor·schlagen|proponer|=schlagen|Ich schlage eine Pause vor.
+ver_sprechen|prometer|=sprechen|Er hat mir Hilfe versprochen.
+ver_lassen|abandonar, salir de|=lassen|Sie verlässt das Haus um acht Uhr.
+er_kennen|reconocer|=kennen,i|Ich habe dich nicht erkannt.
+machen|hacer|f|Was machst du am Wochenende?
+sagen|decir|f|Was hast du gesagt?
+fragen|preguntar|f|Frag doch die Lehrerin!
+antworten|responder|f|Sie antwortete nicht auf meine Frage.
+arbeiten|trabajar|f|Er arbeitet bei einer großen Firma.
+lernen|aprender, estudiar|f|Ich lerne seit zwei Jahren Deutsch.
+spielen|jugar, tocar|f|Die Kinder spielen im Garten.
+hören|oír, escuchar|f|Ich höre gern Musik.
+kaufen|comprar|f|Wir haben ein Geschenk gekauft.
+brauchen|necesitar|f,i|Ich brauche deine Hilfe.
+glauben|creer|f|Ich glaube dir.
+wohnen|vivir (en un lugar)|f,i|Ich wohne in einem Wohnheim.
+leben|vivir|f|Meine Familie lebt in Peru.
+lieben|amar||Ich liebe diese Stadt.
+suchen|buscar|f|Ich suche eine neue Wohnung.
+be_suchen|visitar|f|Am Sonntag besuche ich meine Freunde.
+be_zahlen|pagar|f|Kann ich mit Karte bezahlen?
+ver_kaufen|vender||Er hat sein Auto verkauft.
+er_klären|explicar|f|Können Sie mir das bitte erklären?
+er_zählen|contar|f|Erzähl mir von deiner Reise!
+ver_suchen|intentar||Ich versuche, pünktlich zu sein.
+be_nutzen|usar||Benutzt du oft das Wörterbuch?
+warten|esperar|f|Ich warte auf den Bus.
+kosten|costar|3|Das Ticket kostet drei Euro.
+öffnen|abrir|f|Öffnen Sie bitte das Fenster.
+zeigen|mostrar|f|Zeig mir bitte die Fotos!
+kochen|cocinar|f|Heute koche ich eine Suppe.
+putzen|limpiar||Am Samstag putze ich die Küche.
+reisen|viajar|s,f|Wir sind durch ganz Europa gereist.
+tanzen|bailar||Sie tanzt sehr gern.
+lachen|reír||Wir haben viel gelacht.
+weinen|llorar||Das Baby weint schon wieder.
+hoffen|esperar (tener esperanza)||Ich hoffe, dass es klappt.
+danken|agradecer||Ich danke dir für die Hilfe.
+ge_hören|pertenecer|i|Dieses Fahrrad gehört mir.
+feiern|celebrar||Wir feiern heute seinen Geburtstag.
+wandern|hacer senderismo|s|Im Herbst wandern wir in den Bergen.
+sammeln|coleccionar, reunir||Ich sammle alte Postkarten.
+ändern|cambiar||Wir müssen den Plan ändern.
+üben|practicar|f|Du übst jeden Tag.
+passen|quedar bien, encajar|i|Die Hose passt mir nicht.
+schicken|enviar|f|Schick mir bitte die Adresse!
+stellen|poner (de pie)|f|Stell die Flasche in den Kühlschrank!
+legen|poner (tumbado)|f|Er legte das Buch auf den Tisch.
+setzen|sentarse|r|Setzen Sie sich bitte!
+folgen|seguir|s|Folgen Sie bitte dem Weg.
+reden|hablar||Wir müssen reden.
+studieren|estudiar en la universidad|f|Ich habe in Lima studiert.
+telefonieren|hablar por teléfono||Er telefoniert gerade mit einem Kunden.
+reparieren|reparar||Der Techniker hat die Heizung repariert.
+reservieren|reservar||Wir haben einen Tisch reserviert.
+passieren|ocurrir|s,3,f|Was ist passiert?
+heiraten|casarse||Sie haben im Mai geheiratet.
+rechnen|calcular, contar con||Er rechnet sehr schnell.
+regnen|llover|3,1|Es hat den ganzen Tag geregnet.
+buchen|reservar (un viaje)||Ich habe den Flug gebucht.
+be_stellen|pedir, encargar|f|Wir haben zwei Pizzen bestellt.
+ver_dienen|ganar (dinero), merecer|i|Sie verdient gut.
+be_deuten|significar|3|Was bedeutet dieses Wort?
+über_setzen|traducir||Übersetze bitte diesen Satz.
+wieder_holen|repetir||Könnten Sie das bitte wiederholen?
+über_nachten|pasar la noche||Wir haben im Hotel übernachtet.
+ent_wickeln|desarrollar||Das Team entwickelt eine neue App.
+er_reichen|alcanzar||Wir haben unser Ziel erreicht.
+er_zeugen|producir, generar||Die Anlage erzeugt Strom aus Wind.
+ver_bessern|mejorar||Ich möchte meine Aussprache verbessern.
+ein·kaufen|hacer la compra|f|Wir kaufen am Samstag ein.
+auf·räumen|ordenar||Räum bitte dein Zimmer auf!
+ab·holen|recoger||Ich hole dich am Bahnhof ab.
+auf·machen|abrir||Mach bitte die Tür auf!
+zu·machen|cerrar||Kannst du das Fenster zumachen?
+zu·hören|escuchar con atención||Hör mir bitte gut zu!
+ein·speisen|inyectar a la red||Die Solaranlage speist Strom ins Netz ein.
+freuen|alegrarse|r,f|Ich freue mich auf den Urlaub.
+interessieren|interesarse|r,f|Ich interessiere mich für Technik.
+er_innern|acordarse|r|Erinnerst du dich an mich?
+be_eilen|darse prisa|r|Wir müssen uns beeilen.
+duschen|ducharse|r|Ich dusche mich jeden Morgen.
+ent_spannen|relajarse|r|Am Abend entspanne ich mich.
+vor·stellen|presentarse|r|Stellen Sie sich bitte kurz vor.
+an·melden|inscribirse, empadronarse|r|Ich habe mich für den Kurs angemeldet.
+aus·ruhen|descansar|r|Ruh dich ein bisschen aus!
+er_kälten|resfriarse|r,i|Ich habe mich erkältet.
+ge_wöhnen|acostumbrarse|r|Ich habe mich an das Wetter gewöhnt.
+be_schweren|quejarse|r|Er beschwert sich über den Lärm.
