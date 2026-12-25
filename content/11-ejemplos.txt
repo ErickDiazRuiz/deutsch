@@ -1,0 +1,85 @@
+# Ejemplos dentro de las explicaciones de gramática: unidad.tarjeta|alemán = español // …
+a1.3|Ich bin müde, aber ich lerne noch. = Estoy cansado, pero sigo estudiando.
+a2.2|Ich helfe dir. = Te ayudo. // Das gefällt mir. = Eso me gusta.
+a2.3|Ich habe kein Auto. = No tengo coche. // Ich komme nicht. = No voy. // Das ist nicht mein Auto. = Ese no es mi coche.
+a3.1|Ich habe mich geduscht. = Me duché.
+a4.3|in die Schweiz = a Suiza // ins Kino = al cine // zum Arzt = al médico // zur Uni = a la universidad
+a5.2|Weißt du, wo der Bahnhof ist? = ¿Sabes dónde está la estación?
+a6.3|größer als = más grande que // so groß wie = tan grande como // Er läuft am schnellsten. = Él es el que más rápido corre. // das schnellste Auto = el coche más rápido
+a7.0|Ich wasche mich. = Me lavo. // Ich wasche mir die Hände. = Me lavo las manos.
+a7.1|Komm! = ¡Ven! // Kommt! = ¡Venid! // Kommen Sie! = ¡Venga! (usted) // Komm doch mal her! = ¡Ven aquí un momento!
+a7.2|Könnten Sie…? = ¿Podría usted…? // Würden Sie…? = ¿Haría usted el favor de…? // Ich hätte gern… = Quisiera… // Du solltest mehr schlafen. = Deberías dormir más.
+a7.3|Ich werde müde. = Me está entrando sueño. // Sie wird Ingenieurin. = Ella va a ser ingeniera.
+v1.0|Ich nehme… = Para mí… // Könnten wir bitte bestellen? = ¿Podríamos pedir, por favor? // Die Rechnung, bitte. = La cuenta, por favor. // Zusammen oder getrennt? = ¿Juntos o por separado?
+v1.1|Achtzehn, bitte = Dieciocho, por favor // Stimmt so = Quédese con el cambio
+v2.0|tut weh = duele // Ich habe seit drei Tagen… = Tengo desde hace tres días…
+v2.1|Ich hätte gern einen Termin. = Quisiera una cita. // Ich brauche eine Krankschreibung. = Necesito una baja médica. // Muss ich nüchtern kommen? = ¿Tengo que venir en ayunas? // Machen Sie bitte den Oberkörper frei. = Descúbrase de cintura para arriba, por favor. // Atmen Sie tief ein. = Respire hondo.
+v3.0|Wollen wir…? = ¿Hacemos…? // Hast du Lust, … zu …? = ¿Te apetece…? // Wie wäre es mit…? = ¿Qué tal…? // Gern! Das passt mir gut. = ¡Con gusto! Me viene bien. // Leider kann ich nicht, weil… = Lamentablemente no puedo, porque…
+v3.1|Ich möchte einen Koffer aufgeben. = Quisiera facturar una maleta. // Mein Koffer ist nicht angekommen. = Mi maleta no ha llegado. // Von welchem Gate fliegen wir ab? = ¿Desde qué puerta salimos?
+v4.0|Ich wollte Bescheid sagen, dass… = Quería avisar de que… // Könnten Sie bitte jemanden schicken? = ¿Podría enviar a alguien, por favor? // Wäre es möglich, … zu …? = ¿Sería posible…?
+v4.1|Sehr geehrte Frau … = Estimada señora … // Sehr geehrter Herr … = Estimado señor … // Sehr geehrte Damen und Herren, … = Estimados señores y señoras: … // Mit freundlichen Grüßen. = Atentamente.
+v5.0|Ich habe drei Jahre bei … gearbeitet. = Trabajé tres años en … // Zu meinen Aufgaben gehörte… = Entre mis tareas estaba… // Ich bin für … verantwortlich. = Soy responsable de … // Ich interessiere mich für… = Me interesa…
+v5.1|Der Strom wird ins Netz eingespeist. = La electricidad se inyecta en la red.
+c1.0|Ich bleibe hier, denn ich habe kein Geld. = Me quedo aquí, porque no tengo dinero.
+c1.2|Ich fahre im Juli wegen der Sonne mit dem Zug nach Italien. = En julio voy en tren a Italia por el sol. // Ich zeige dem Gast das Zimmer. = Le enseño la habitación al huésped. // Ich zeige es dem Gast. = Se la enseño al huésped.
+c1.5|Es ist schön/wichtig… = Es bonito/importante… // Lust/Zeit haben = tener ganas/tiempo
+c1.6|Ich spare, um nach Peru zu fliegen. = Ahorro para volar a Perú. // Ich freue mich, dich getroffen zu haben. = Me alegro de haberte encontrado.
+c2.0|Ich lasse mein Handy reparieren. = Llevo mi móvil a reparar. // Sie lässt ihn fahren. = Ella lo deja conducir. // Lass das! = ¡Deja eso!
+c2.2|des Geräts = del aparato // der Firma = de la empresa
+c2.3|wegen des Regens = a causa de la lluvia // weil es regnet = porque llueve // trotz des Regens = a pesar de la lluvia // obwohl es regnet = aunque llueve
+c3.3|vor einem Jahr = hace un año // nach der Schule = después de la escuela // seit dem Umzug = desde la mudanza // ab nächstem Montag = a partir del próximo lunes // bei der Arbeit = en el trabajo // zu dieser Zeit = en esa época
+c3.4|während des Studiums = durante la carrera // innerhalb eines Jahres = en el plazo de un año // außerhalb der Öffnungszeiten = fuera del horario de apertura
+c4.2|Worauf wartest du? – Auf den Bus. = ¿Qué esperas? – El autobús. // Ich warte darauf. = Lo espero. // Auf wen wartest du? – Auf Eva. = ¿A quién esperas? – A Eva. // Ich warte auf sie. = La espero.
+c4.3|Ich freue mich darauf, dass du kommst. = Tengo ganas de que vengas. // Ich freue mich darauf, dich zu sehen. = Tengo ganas de verte.
+c5.0|ein kleineres Auto = un coche más pequeño // eine bessere Idee = una idea mejor // mit einem größeren Haus = con una casa más grande
+c5.1|das billigste Produkt = el producto más barato // mit dem schnellsten Zug = con el tren más rápido
+c5.3|Es regnet / schneit / ist bewölkt / ist windig. = Llueve / nieva / está nublado / hace viento. // Es gibt ein Gewitter. = Hay tormenta. // Morgen soll es sonnig werden. = Dicen que mañana hará sol.
+c6.0|Morgen fahre ich nach Köln. = Mañana voy a Colonia.
+c7.3|während er schläft = mientras él duerme // während der Nacht = durante la noche
+c8.1|Ich wasche mich. = Me lavo. // Ich wasche mir die Haare. = Me lavo el pelo.
+c9.1|Ich komme nicht heute, sondern morgen. = No voy hoy, sino mañana.
+c9.2|viele alte Bilder = muchos cuadros antiguos
+c9.3|Habe ich richtig verstanden, dass…? = ¿He entendido bien que…? // Was meinen Sie damit? = ¿Qué quiere decir con eso? // Könnten Sie das noch einmal erklären? = ¿Podría explicarlo otra vez?
+c9.4|Ich sehe niemanden. = No veo a nadie.
+c10.1|Der Brief ist geschickt worden. = La carta ha sido enviada. // Er ist Arzt geworden = Se ha hecho médico
+c10.3|Man baut das Haus = Se construye la casa // Das Haus wird gebaut. = La casa se construye.
+c11.0|Hast du einen Stift? – Ja, ich habe einen. = ¿Tienes un bolígrafo? – Sí, tengo uno. // Ist das dein Buch? – Ja, das ist meins. = ¿Es este tu libro? – Sí, es mío.
+c11.1|irgendwo = en algún lugar // irgendwann = en algún momento // irgendwie = de alguna manera // irgendjemand = alguien // irgendetwas = algo
+c11.2|der Bekannte = el conocido // die Bekannte = la conocida // das Gute = lo bueno // etwas Neues = algo nuevo // nichts Besonderes = nada especial // viel Interessantes = muchas cosas interesantes // alles Gute = todo lo mejor
+c12.1|das bezahlte Geld = el dinero pagado // ein geöffnetes Fenster = una ventana abierta
+c12.2|die steigenden Preise = los precios que suben // ein schlafendes Kind = un niño dormido
+c12.3|die Preise, die steigen = los precios que suben // das gestohlene Fahrrad = la bicicleta robada // das Fahrrad, das gestohlen wurde = la bicicleta que fue robada
+c12.4|Darf ich dazu etwas sagen? = ¿Puedo decir algo al respecto? // Einen Moment bitte, ich möchte den Satz noch beenden. = Un momento, por favor, quisiera terminar la frase. // Da bin ich anderer Meinung. = En eso tengo otra opinión.
+p1.1|Das ist leicht zu lösen. = Es fácil de resolver. // Das lässt sich leicht lösen. = Se resuelve fácilmente. // Das ist lösbar. = Tiene solución.
+p1.2|Es wurde viel gelacht. = Hubo muchas risas. // Gestern wurde viel gelacht. = Ayer hubo muchas risas.
+p2.1|Wenn ich das gewusst hätte, wäre ich nicht gekommen. = Si lo hubiera sabido, no habría venido.
+p2.2|Du hättest früher anfangen sollen = Deberías haber empezado antes
+p2.3|Wenn ich doch nur … hätte! = ¡Ojalá tuviera…! // Er tut so, als ob er alles wüsste. = Actúa como si lo supiera todo.
+p3.1|Er sagt, sie kämen später. = Dice que llegarán más tarde.
+p3.2|er habe gearbeitet = (dice que) ha trabajado // er sei gegangen = (dice que) se ha ido // Er fragt, ob … = Pregunta si… // Er sagt, ich solle warten. = Me dice que espere.
+p3.3|laut dem Bericht = según el informe // nach Angaben der Polizei = según datos de la policía // Einer Studie zufolge… = Según un estudio…
+p4.0|die von der Regierung beschlossenen Maßnahmen = las medidas acordadas por el Gobierno // die Maßnahmen, die von der Regierung beschlossen wurden = las medidas que fueron acordadas por el Gobierno
+p4.1|weil die Preise steigen = porque suben los precios // wegen des Anstiegs der Preise = debido a la subida de los precios // bevor man baut = antes de construir // vor dem Bau = antes de la construcción // obwohl es Probleme gibt = aunque hay problemas // trotz der Probleme = a pesar de los problemas // um zu verbessern = para mejorar // zur Verbesserung = para la mejora
+p4.2|eine Entscheidung treffen = tomar una decisión // in Frage stellen = poner en duda // zur Verfügung stehen = estar disponible // eine Rolle spielen = desempeñar un papel // Einfluss nehmen auf = influir en // Kritik üben an = criticar
+p5.2|Einerseits …, andererseits … = Por un lado…, por otro… // Ein weiterer Aspekt ist … = Otro aspecto es… // Zusammenfassend lässt sich sagen, dass … = En resumen, se puede decir que…
+p6.0|Er muss krank gewesen sein. = Seguro que estuvo enfermo.
+p6.1|Er soll sehr reich sein. = Dicen que es muy rico. // Er will nichts gesehen haben. = Él afirma que no ha visto nada.
+x1.3|Meiner Meinung nach = En mi opinión // Ich bin der Meinung, dass … = Opino que… // Ich sehe das anders. = Yo lo veo de otra manera. // Da hast du recht. = En eso tienes razón.
+x1.4|Ich schlage vor, dass … = Propongo que… // Was hältst du davon, wenn …? = ¿Qué te parece si…? // Einverstanden! = ¡De acuerdo! // Wer kümmert sich um …? = ¿Quién se encarga de…?
+x1.5|Ich möchte über … sprechen. = Quisiera hablar sobre… // Zuerst …, dann …, zum Schluss … = Primero…, luego…, para terminar… // In meinem Heimatland … = En mi país… // Vielen Dank für Ihre Aufmerksamkeit. = Muchas gracias por su atención.
+n1.2|du fährst = conduces, vas // du sprichst = hablas // du siehst = ves
+n2.2|der Küchentisch = la mesa de la cocina
+n3.0|Der Kaffee ist heiß. Er schmeckt gut. = El café está caliente. Está rico.
+n3.1|mein Vater = mi padre // meine Mutter = mi madre // eure Mutter = vuestra madre
+n3.2|Tom und sein Auto = Tom y su coche // Anna und ihr Auto = Anna y su coche
+n5.2|Ich bezahle. = Yo pago. // Ich verstehe das. = Lo entiendo.
+n7.1|Es ist acht Uhr. = Son las ocho. // Viertel nach acht = las ocho y cuarto // Viertel vor acht = las ocho menos cuarto // halb acht = las siete y media
+n7.2|Heute ist der dritte Mai. = Hoy es tres de mayo. // Ich komme am dritten Mai. = Llego el tres de mayo.
+n8.0|dieser Mann = este hombre // diese Frau = esta mujer // dieses Kind = este niño // diese Leute = esta gente
+n8.1|Der Mantel ist schön. Den nehme ich! = El abrigo es bonito. ¡Me llevo ese!
+n10.2|weil er arbeiten musste = porque tuvo que trabajar
+n10.3|Das habe ich schon erwähnt. = Eso ya lo he mencionado. // Damit beginnt das Problem. = Con eso empieza el problema. // Dabei gibt es drei Schritte. = En ese proceso hay tres pasos.
+n11.0|Es regnet. = Llueve. // Heute regnet es. = Hoy llueve. // Wie geht es dir? = ¿Cómo estás?
+n11.1|Es ist wichtig, dass du kommst. = Es importante que vengas. // Dass du kommst, ist wichtig. = Es importante que vengas.
+n11.2|Es kamen viele Leute. = Vino mucha gente. // Gestern kamen viele Leute. = Ayer vino mucha gente.
+n12.1|Er fährt das Schild um = Derriba la señal con el coche // Er umfährt die Baustelle = Rodea la obra

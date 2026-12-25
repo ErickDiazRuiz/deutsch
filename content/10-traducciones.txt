@@ -1,0 +1,1302 @@
+# Traducciones al español, en el mismo orden que el contenido. @unidad.tipo: c elegir, g completar, l dictado, s pronunciación, t situación (título ~ inicio), r lectura (título ~ texto), q preguntas, e ejemplos de gramática. @vb: ejemplos de los verbos
+@a1.c
+Mañana voy al cine.
+¿A qué hora te levantas?
+Estoy cansado, pero sigo trabajando.
+¿Tienes tiempo hoy?
+El sábado quiere dormir hasta tarde.
+Después ordenamos la cocina.
+@a1.g
+Primero tomo café.
+El curso empieza a las nueve.
+Hoy no puedo ir.
+Por la noche me llama mi madre.
+¿Adónde vais el fin de semana?
+Luego él lee el periódico.
+@a2.c
+Busco mi llave.
+La bicicleta es de mi hermano.
+¿Puedes ayudarme?
+Hoy no tengo tiempo.
+Le regalamos flores a nuestra madre.
+A él no le gustan los zapatos.
+@a2.g
+Le doy el cuaderno a la profesora.
+¿Ves a ese hombre de allí?
+Les agradecemos la ayuda a nuestros vecinos.
+Él compra un ordenador.
+¿Te gusta la sopa?
+Esa no es mi maleta.
+@a3.c
+Nos quedamos en casa.
+Te he llamado por teléfono.
+Se afeitó en el baño.
+De niño no sabía nadar.
+No he entendido el ejercicio.
+¿Qué ha pasado?
+@a3.g
+Ella se levantó a las ocho.
+Estudié en Lima.
+Ayer estuve enfermo.
+Hablamos mucho.
+Perdió su pasaporte.
+El año pasado no tuve tiempo.
+@a4.c
+Pongo la botella en el frigorífico.
+La chaqueta está colgada en el armario.
+Aprendo alemán desde hace dos años.
+El viernes voy al médico.
+Él viaja a Suiza.
+El regalo es para mi hermana.
+@a4.g
+Quedamos a las 18 h.
+En verano viajo a Perú.
+El perro está tumbado debajo de la mesa.
+Hoy salgo sin mi chaqueta.
+Ella llegó hace tres días.
+Voy en metro.
+@a5.c
+Cuando tenía diez años, nos mudamos.
+Cuando viajo a Perú, siempre visito a mi familia.
+Me pregunto si hoy hay clase.
+Creo que el alemán no es tan difícil.
+Dime cuándo llegas, por favor.
+Espero que te recuperes pronto.
+@a5.g
+Sé que has trabajado mucho.
+¿Sabes dónde está mi llave?
+Si llueve, me quedo en casa.
+Cuando llegué ayer a casa, no había nadie.
+Él pregunta si vamos con ellos o no.
+Me da pena que no vengas.
+@a6.c
+Compro un abrigo negro.
+Es una casa bonita.
+Con la blusa blanca te ves bien.
+El tren es más rápido que el autobús.
+Ella habla alemán tan bien como yo.
+En verano es cuando más calor hace aquí.
+@a6.g
+Los zapatos nuevos son cómodos.
+Ha comprado una bicicleta vieja.
+Mi habitación es más grande que la tuya.
+Es el día más corto del año.
+Prefiero tomar té que café.
+Ella vive en un piso pequeño.
+@a7.c
+Me cepillo los dientes.
+Tenemos que darnos prisa.
+¡Habla más alto, por favor, Tom!
+Tienes mala cara. Deberías ir al médico.
+Quisiera un café.
+Tengo muchas ganas de que lleguen las vacaciones de la semana que viene.
+@a7.g
+Se enfada por el ruido.
+¿Podría ayudarme, por favor?
+En invierno oscurece temprano.
+¿Te sientes mejor?
+¡Niños, silencio, por favor!
+Me compro un móvil nuevo.
+@v1.c
+Para mí el pescado, por favor.
+¿Pagan juntos o por separado?
+Veinte euros, quédese con el cambio.
+¿Puedo cambiar la camisa? Es demasiado pequeña.
+@v1.g
+Quisiera un vaso de agua.
+Quisiéramos pedir, por favor.
+¿Qué nos puede recomendar?
+¿Puedo pagar con tarjeta?
+@v2.c
+Me duelen los ojos.
+Tengo tos desde hace dos días.
+Tome las pastillas después de comer.
+Me he resfriado.
+@v2.g
+Me duele la cabeza.
+Quisiera una cita.
+El médico me dio una receta.
+Respire hondo, por favor.
+@v3.c
+¿Te apetece tomar algo hoy?
+¿Qué tal el sábado?
+La película se proyecta en versión original.
+El avión aterriza en diez minutos.
+@v3.g
+Mi maleta no ha llegado.
+Lamentablemente tengo que cancelar.
+Quedamos delante del cine.
+¿Vamos a comer juntos?
+@v4.c
+Tengo que rellenar este formulario.
+La calefacción no funciona desde ayer.
+Estimada señora Müller:
+¿Cuándo termina el plazo de inscripción?
+@v4.g
+Firme aquí, por favor.
+Quisiera inscribirme en el curso.
+¿Podría decirme qué necesito, por favor?
+Atentamente (saludo final de una carta formal)
+@v5.c
+La electricidad se inyecta en la red.
+Me interesan las redes eléctricas.
+Soy responsable del mantenimiento.
+Durante un apagón no hay electricidad.
+@v5.g
+Tengo experiencia en la planificación de redes.
+Trabajé cinco años en una empresa de Lima.
+La instalación genera electricidad a partir del viento.
+Me presento al puesto.
+@c1.c
+Me quedo en casa porque estoy enfermo.
+Tomamos el tren, porque es cómodo.
+Va al mar aunque no sabe nadar.
+El hotel era caro. Aun así, la habitación estaba sucia.
+No tengo ganas de hacer la maleta.
+Tienes que levantarte temprano.
+No olvides llamar al hotel.
+Esta noche vamos a bailar.
+En agosto volamos a España.
+Como hacía tanto calor, nos quedamos en el hotel.
+@c1.g
+Está feliz porque tiene vacaciones.
+Como hace mal tiempo, visitamos un museo.
+Aunque tiene poco dinero, viaja mucho.
+Hace frío. Aun así, nadamos en el mar.
+Intento hablar alemán todos los días.
+¿Tienes tiempo de ayudarme a hacer las maletas?
+Ha olvidado llevar el billete.
+Tenemos previsto hacer transbordo en Hamburgo.
+Primero reservo los billetes.
+Ayer llegamos a Colonia.
+@c2.c
+Llevo mi bicicleta a reparar.
+La impresora está averiada. Por eso la devuelvo.
+La música estaba tan alta que nos fuimos.
+La calidad del producto es mala.
+A pesar del mal tiempo, fuimos a pasear.
+El programa no funciona debido a un error.
+@c2.g
+Ella va a que le corten el pelo.
+Es la factura del cliente.
+El portátil era barato, así que no es bueno.
+No lo compro por los costes elevados.
+A pesar de la garantía, tengo que pagar.
+He llevado el coche a lavar.
+@c3.c
+Llegó a Alemania en 2010.
+No sabía qué decir.
+Durante la carrera vivió en un piso compartido.
+Desde la mudanza me siento mejor.
+En una semana encontró trabajo.
+Ella se pensó mucho la oferta.
+@c3.g
+Antes vivíamos en un pueblo pequeño.
+De repente sonó el teléfono.
+Se quedó solo dos días en Berlín.
+Ella le escribió una carta larga.
+Empecé el curso hace un año.
+Durante el descanso comimos algo.
+@c4.c
+Si fuera rico, no trabajaría.
+Yo que tú, me presentaría.
+¿Qué te interesa? – La tecnología.
+Estoy esperando a mi jefe. ¿Tú también lo esperas?
+Me alegro de que haya salido bien.
+¿Podría decirme quién es el responsable?
+@c4.g
+Me gustaría tener más dinero.
+Si tuviera tiempo, te ayudaría.
+¿En qué piensas? – En las vacaciones.
+Se disculpó por haber llegado tarde.
+Me presento a un puesto de ingeniero.
+Si él fuera puntual, el jefe estaría contento.
+@c5.c
+Es un coche que consume menos que el que tenía antes.
+Buscamos una solución mejor.
+Es el río más largo de Europa.
+Separo la basura para proteger el medio ambiente.
+Lo explico otra vez para que lo entiendas.
+Compra menos carne que antes.
+@c5.g
+Necesito un piso más pequeño.
+Es el mejor producto de la tienda.
+Vamos en tren para producir menos CO2.
+Cierra la ventana para que no se vaya el calor.
+Con una bicicleta más nueva iría más rápido.
+Habría que ducharse en vez de bañarse.
+@c6.c
+Según el pronóstico, mañana lloverá.
+¿Conoces al nuevo compañero?
+Es el amigo en quien confío.
+La ciudad en la que vivo es grande.
+Los niños con los que juega son ruidosos.
+La película que vimos era larga.
+@c6.g
+Mañana probablemente nevará.
+He hablado con el señor Müller.
+El tema del que hablamos es importante.
+El autobús que espero no llega.
+La mujer a la que pertenece el coche no está.
+Ayudamos al estudiante.
+@c7.c
+Después de llegar, me llamó.
+Antes de irte, apaga la luz, por favor.
+Me quedo aquí hasta que deje de llover.
+Desde que vivo en Fráncfort, voy más en bici.
+Después de comer lavamos los platos.
+Mientras él cocina, yo pongo la mesa.
+@c7.g
+Cuando llegué, la película ya había empezado.
+Después de discutir, hablamos mucho rato.
+Ya se habían ido a casa.
+Espera hasta que termine.
+Durante el viaje nos reímos mucho.
+Antes de participar, tienes que inscribirte.
+@c8.c
+No tienes por qué tener miedo.
+No puedo memorizar números.
+Ella habla tanto alemán como español.
+No tiene ni tiempo ni ganas.
+Es caro, sí, pero muy bueno.
+Me he lesionado el pie.
+@c8.g
+Mañana no hace falta que trabaje.
+Salimos o hoy o mañana.
+No solo aprendo palabras, sino también gramática.
+¿Te lo puedes imaginar?
+Me quito los zapatos.
+Nos advierte del perro.
+@c9.c
+No he visto la película.
+El museo no está abierto hoy.
+No me interesa el arte.
+Él pinta con colores claros.
+Me gusta el café solo.
+Dos cuadros grandes cuelgan de la pared.
+No fuma desde hace un año.
+@c9.g
+Los estudiantes jóvenes pagan menos.
+Con mal tiempo nos quedamos en el museo.
+No voy el lunes, sino el martes.
+Ese no es mi cuadro.
+Le gusta la música clásica.
+Atentamente (saludo final de una carta)
+¿Ya has terminado? – No, todavía no.
+Ya no me queda dinero.
+¿Has oído algo? – No, no he oído nada.
+@c10.c
+El proyecto se fundó en 2015.
+Las cartas ya se han enviado.
+Aquí no se puede fumar.
+Los niños son atendidos por voluntarios.
+La puerta se cierra a las 20 h.
+Ella se ha hecho profesora.
+@c10.g
+La comida la entrega una empresa.
+Hay que firmar el contrato.
+Ayer resultaron heridas dos personas.
+Han cortado la calle.
+El pueblo fue destruido por una tormenta.
+En Suiza se hablan cuatro idiomas.
+@c11.c
+¿Tienes coche? – No, no tengo.
+Aquí no hay ninguna silla. Allí queda una.
+No hay nada nuevo.
+Es lo más bonito que he visto nunca.
+Es un viejo conocido mío.
+¿Tienes alguna pregunta?
+@c11.g
+Necesitamos huevos. ¿Todavía nos quedan?
+Esa no es mi llave, es la tuya.
+Te deseo todo lo mejor.
+La ciudad donde estudio es internacional.
+Todo lo que dice es cierto.
+Ha llamado alguien, pero no sé quién.
+@c12.c
+Cuanto más aprendes, mejor hablas.
+Cuanto más tiempo vivo aquí, más me gusta.
+Los precios en aumento son un problema.
+Tengo una tarjeta bloqueada.
+Quisiera ingresar dinero en mi cuenta.
+El perro que ladra es peligroso.
+@c12.g
+Cuanto antes, mejor.
+El dinero robado había desaparecido.
+En el tren había un niño llorando.
+Haga la transferencia antes del viernes, por favor.
+Puede sacar dinero en el cajero.
+Quisiera abrir una cuenta.
+@p1.c
+La ventana lleva horas abierta.
+El error se encuentra fácilmente.
+Esta tarea es imposible de hacer.
+En la fiesta se bailó mucho.
+@p1.g
+El aparato ya no tiene arreglo.
+La letra apenas se puede leer.
+El texto se traduce bien.
+La tienda está cerrada los domingos.
+@p2.c
+Si lo hubiera sabido, me habría quedado.
+Deberías haber tenido más cuidado.
+Actúa como si estuviera enfermo.
+Casi pierdo el tren.
+@p2.g
+Sin ti no lo habría conseguido.
+Si él hubiera sido puntual, habríamos ganado.
+Tendrías que haberme avisado.
+Casi nos quedamos dormidos.
+@p3.c
+Dice que está enfermo.
+Ella afirma que no sabía nada.
+La empresa comunica que los precios subirán.
+Según un estudio, muchos duermen demasiado poco.
+@p3.g
+El portavoz dice que se puede resolver el problema.
+Ella preguntó si yo tenía tiempo.
+Me dijo que esperara un momento.
+El testigo dice que el hombre salió corriendo.
+@p4.c
+Tenemos que tomar una decisión.
+El acumulador está a nuestra disposición.
+La energía generada se almacena.
+Se hacen controles para mejorar la calidad.
+@p4.g
+El clima desempeña un papel importante.
+Tras la construcción de la instalación, bajó el consumo.
+Muchos ahorran debido a la subida de los precios.
+Los valores medidos en el laboratorio son correctos.
+@p5.c
+Un idioma se aprende hablándolo.
+Si llueve, nos quedamos en casa.
+Era tarde. No obstante, siguió trabajando.
+Se fue sin despedirse.
+@p5.g
+Por un lado es práctico, por otro es caro.
+Ella se quedó en casa en vez de trabajar.
+Si tiene preguntas, llame por teléfono.
+No estudió. En su lugar vio la televisión.
+@p6.c
+No está. Podría estar en un atasco.
+Dicen que es una actriz famosa.
+El ladrón asegura que no ha robado nada.
+«Eventuell» significa «quizás».
+@p6.g
+Debería ser cierto, estoy casi seguro.
+Seguro que se le ha olvidado.
+¡Te deseo suerte! (literalmente: te aprieto los pulgares)
+No entiendo nada. (literalmente: solo entiendo «estación»)
+@x1.c
+En mi opinión, eso está mal.
+Propongo que quedemos a las ocho.
+¿Qué te parece si hacemos una barbacoa?
+Querida Anna: ¡muchas gracias por tu invitación!
+@x1.g
+Opino que eso es importante.
+Estimados señores y señoras:
+Estoy de acuerdo contigo.
+¿Quién se encarga de las bebidas?
+@n1.c
+¿Eres de Perú?
+Vivimos en Fráncfort.
+Le gusta leer el periódico.
+Sois muy simpáticos.
+@n1.g
+Mi hermano trabaja como ingeniero.
+Hablas muy bien alemán.
+Hoy no tengo hambre.
+¿Es usted la señora Müller?
+El niño duerme ocho horas.
+@n2.c
+El periódico está aquí.
+La niña juega.
+La primavera es bonita.
+Las casas son grandes.
+@n2.g
+El piso es luminoso.
+Tengo dos hijos.
+Los coches son caros.
+Compramos cinco manzanas.
+Es una mesa de cocina.
+@n3.c
+Esta es Anna. ¿La conoces?
+Este es Tom y este es su coche.
+Maria visita a sus padres.
+El té está caliente. Está rico.
+@n3.g
+¿Dónde está mi móvil? No lo encuentro.
+Buscamos nuestra llave.
+¿Es este su bolso, señor Klein?
+¿Venís en vuestro coche?
+Te quiero.
+@n4.c
+¡Prohibido fumar! Aquí no se puede fumar.
+Sé hablar español e inglés.
+El médico dice que debo dormir más.
+Anna no tiene que trabajar mañana, es festivo.
+@n4.g
+¿Qué quieres beber?
+Él no quiere venir.
+¿Puedo sentarme aquí?
+Tenéis que guardar silencio.
+No me gusta el pescado.
+@n5.c
+La película empieza a las ocho.
+Quisiera llamarte mañana.
+¿Cuándo sale el tren?
+Pago la cuenta.
+@n5.g
+Hace frío. Me pongo una chaqueta.
+El sábado hacemos la compra en el supermercado.
+Él abre la ventana.
+Vamos al cine. ¿Vienes?
+No te entiendo porque hablas muy bajo.
+@n6.c
+¡Cierra la ventana, por favor, Anna!
+¡Tome asiento, por favor!
+¡Niños, ordenad vuestras habitaciones!
+¡No tengas miedo, Leo!
+@n6.g
+¡Ayúdame, por favor, Lukas!
+Espere aquí, por favor.
+¡No conduzcas tan rápido, Jana!
+¡Estate tranquilo, Tim!
+@n7.c
+7:30 = las siete y media
+45 = cuarenta y cinco
+Hoy es tres de mayo.
+Mi cumpleaños es el diez de julio.
+@n7.g
+17 = diecisiete
+El curso empieza a las nueve.
+8:15 = las ocho y cuarto
+Mi cumpleaños es el uno de marzo.
+Nunca tomo café, no me gusta nada.
+@n8.c
+¿Qué chaqueta te gusta?
+Me llevo este jersey.
+Cada día aprendo diez palabras.
+¿En qué autobús vas?
+@n8.g
+En este restaurante me gusta comer.
+Cada estudiante recibe un libro.
+¿Qué película quieres ver?
+El abrigo es bonito, ¡me lo llevo!
+¿Conoces a esta mujer?
+@n9.c
+Se lo di ayer.
+Si llueve, nos quedamos en casa.
+Ella dice que mañana tiene que trabajar.
+La carta la escribí ayer.
+@n9.g
+Aunque está enfermo, trabaja.
+Creo que ha vendido el coche.
+Aquí está el bolígrafo. ¿Me lo puedes dar?
+Como tengo que levantarme temprano, me voy ya.
+El libro ya lo he leído.
+@n10.c
+Ella trabajó más rápido que yo.
+Ayer tuve que trabajar muchas horas.
+Está triste porque no pudo venir.
+Llevamos el coche a reparar.
+@n10.g
+Ayer no pudo venir.
+Sé que ella tuvo que cancelar la cita.
+No es tan mayor como yo pensaba.
+Fui a que me cortaran el pelo.
+@n11.c
+Aquí no hay internet.
+Han venido muchos invitados.
+Estoy bien.
+Me alegra que estés aquí.
+@n11.g
+Hoy llueve.
+Hay un parque cerca.
+Se trata de un error.
+Me parece bien que estudies.
+@n12.c
+He traducido el texto al alemán.
+Nos perdimos en el bosque.
+El vaso se cayó al suelo y se rompió.
+No tiene trabajo. Está desempleado.
+@n12.g
+libre → la libertad
+posible → la posibilidad
+El agua se puede beber. Es potable.
+Eso no puede ser. Es imposible.
+@makk.c
+Tengo un hermano.
+El perro duerme.
+@makk.g
+Él come una manzana.
+El café está frío.
+Tomo el café solo.
+Tenemos un gato.
+@mneg1.c
+Eso no es correcto.
+No tenemos hijos.
+@mneg1.g
+No bebo alcohol.
+Él no viene hoy.
+Ella no tiene coche.
+La habitación no es grande.
+@mwar.c
+Ayer estuvimos en Colonia.
+La semana pasada no tuve tiempo.
+@mwar.g
+No pudimos encontrar el museo.
+Le dejaron irse antes a casa.
+¿Estuviste enfermo ayer?
+No quería molestarte.
+@mwechs.c
+Los niños juegan en el jardín.
+Cuelgo el cuadro en la pared.
+@mwechs.g
+El móvil está sobre la mesa.
+Él sale al jardín.
+Estamos sentados delante de la casa.
+¡Pon el libro al lado del ordenador!
+@mkomp.c
+Mi hermano es mayor que yo.
+Hoy hace más frío que ayer.
+@mkomp.g
+Es la calle más larga de la ciudad.
+Ella trabaja más que yo.
+@mrefl.c
+Me afeito todas las mañanas.
+Tenéis que inscribiros.
+@mrefl.g
+¡Siéntese, por favor!
+¿Dónde quedamos?
+@mhoef.c
+¿Podría pasarme la sal, por favor?
+Quisiera dos panecillos.
+@mhoef.g
+Deberíais comer más fruta.
+¿Tendrías un momento para mí?
+@mfolge.c
+Estaba enfermo. Por eso no vino.
+Hacía tanto frío que el lago se ha congelado.
+@mfolge.g
+No tengo dinero. Por eso no me voy de vacaciones.
+El tren se retrasó, así que llegamos tarde.
+La película era tan aburrida que me dormí.
+Llueve. Por eso me llevo un paraguas.
+@mlassen.c
+Encargamos la reforma de nuestro piso.
+Mi madre no me deja viajar solo.
+@mlassen.g
+¿Vas a que te corten el pelo?
+Tengo que renovar mi pasaporte.
+@mgen.c
+Es el coche de mi vecina.
+A finales de año me mudo.
+@mgen.g
+Me gusta el color de la pared.
+El niño se llama Emil.
+Es la oficina de mi jefe.
+Las ventanas de la casa vieja están rotas.
+@mzeit2.c
+Trabajo aquí desde hace un año.
+Fuera del horario de atención no estamos disponibles.
+@mzeit2.g
+En el plazo de un mes recibirá una respuesta.
+Después del curso voy a comer.
+@mfutur.c
+¡Mañana te ayudaré, lo prometo!
+¡Lo conseguiréis!
+@mfutur.g
+¡Ya verás, saldrá bien!
+El año que viene ella estudiará en Colonia.
+No contesta al teléfono. Estará durmiendo.
+@mndek.c
+No conozco a esta persona.
+El cliente pregunta por el precio.
+@mndek.g
+Pregunte al policía, por favor.
+El coche es de mi vecino.
+Tengo una cita con el señor Weber.
+Esperamos al nuevo compañero.
+@mrefl2.c
+¡Ponte una chaqueta!
+Ayer me lesioné.
+@mrefl2.g
+Deseo una bicicleta nueva.
+¿No te puedes permitir un portátil nuevo?
+@mein.c
+¿De quién es el paraguas? – Es mío.
+@mein.g
+Necesito un bolígrafo. ¿Tienes uno?
+@mpart.c
+Me gusta comer huevos cocidos.
+@mpart.g
+El pan recién horneado está rico.
+Los niños que están jugando no molestan a nadie.
+@mmodsu.c
+La luz está apagada. Probablemente no estén en casa.
+@mmodsu.g
+Dicen que antes fue boxeador.
+Ella afirma que no me ha visto.
+@midiom.c
+¡Te deseo suerte en el examen!
+¡Me da igual! Haz lo que quieras.
+@midiom.g
+Ahora mismo no lo entiendo. No caigo.
+Tuvimos suerte. (literalmente: hemos tenido cerdo)
+Es demasiado complicado. No entiendo nada.
+@a1.l
+El lunes me levanto a las siete.
+Después voy a la universidad en tranvía.
+@a1.t
+Un nuevo compañero de piso ~ ¡Hola! Soy nuevo aquí. ¿Cómo es tu día normalmente?
+@a2.l
+Le di la llave a mi vecino.
+Esta bicicleta no es mía.
+@a2.t
+¡Perdido! ~ Buenos días, oficina de objetos perdidos. ¿Qué ha perdido?
+@a3.l
+El fin de semana fuimos al cine.
+Quería llamarte, pero mi móvil estaba roto.
+@a3.t
+Lunes por la mañana ~ ¡Buenos días! ¿Y qué tal tu fin de semana?
+@a4.l
+Siga todo recto y luego, en el cruce, a la derecha.
+La farmacia está al lado del supermercado.
+@a4.t
+Preguntar el camino ~ Disculpe, ¿cómo llego a la estación central?
+@a5.l
+No sé si el supermercado está abierto hoy.
+Cuando llegué a Alemania, todo era nuevo para mí.
+@a5.t
+Una amiga curiosa ~ Cuéntame: ¿cómo era cuando eras pequeño?
+@a6.l
+La chaqueta roja combina bien con tu pantalón negro.
+Esta camisa es más barata, pero la otra es más bonita.
+@a6.t
+En la tienda de ropa ~ ¡Buenos días! ¿Busca algo en concreto?
+@a7.l
+¿Podría repetirlo otra vez, por favor?
+Me alegré mucho de recibir tu mensaje.
+@a7.t
+Un amigo con problemas ~ Ay, estoy agotado y duermo muy mal. ¿Qué puedo hacer?
+@v1.l
+¿Quieren pagar juntos o por separado?
+¿Necesita el tique?
+@v1.t
+En el restaurante ~ ¡Buenas noches! ¿Han reservado?
+En la caja del supermercado ~ ¡Hola! ¿Tiene tarjeta de cliente?
+@v2.l
+¿Lleva su tarjeta del seguro?
+Tome asiento un momento en la sala de espera, por favor.
+@v2.t
+En el médico ~ ¡Buenos días! ¿Qué le ocurre?
+Pedir cita por teléfono ~ Consulta del doctor Weber, buenos días. ¿En qué puedo ayudarle?
+@v3.l
+Tengan preparados su tarjeta de embarque y su documento de identidad, por favor.
+La película era emocionante, pero el final no me gustó.
+@v3.t
+En el aeropuerto ~ ¡Buenos días! ¿En qué puedo ayudarle?
+Quedar con alguien ~ ¡Hola! ¿Hacemos algo juntos el sábado?
+@v4.l
+Traiga su pasaporte y el contrato de alquiler, por favor.
+El examen es el martes a las diez.
+@v4.t
+En la oficina municipal ~ Buenos días, el número 84, por favor. ¿Qué le trae por aquí?
+Un vecino ruidoso ~ Hola, ¿qué pasa? Un momento, bajo la música.
+@v5.l
+La instalación solar inyecta la electricidad directamente en la red.
+¿Qué experiencia tiene en este campo?
+@v5.t
+Entrevista de trabajo ~ Buenos días, me alegro de que esté aquí. Hábleme un poco de usted.
+Explicación técnica ~ Oye, ¿cómo llega en realidad la electricidad del aerogenerador a mi enchufe?
+@c1.l
+Atención en la vía tres: el ICE con destino a Berlín lleva veinte minutos de retraso.
+El tren regional a Maguncia sale hoy de la vía siete.
+Estimados pasajeros, en breve llegaremos a la estación central de Fráncfort.
+Lamentablemente, el tren de enlace a Colonia no espera.
+He reservado una habitación doble con desayuno.
+Aunque íbamos con retraso, alcanzamos el enlace.
+@c1.s
+tren, no, sol
+piso, largo, inglés
+gracias, banco, a la izquierda
+@c1.r
+Una semana en la montaña ~ El verano pasado trabajé por primera vez en una granja de alta montaña. Aunque no tenía experiencia con animales, me dejaron ayudar a ordeñar. Teníamos que levantarnos todos los días a las cinco, porque las vacas se ordeñan temprano. Al principio era muy cansado, pero a los tres días ya me había acostumbrado. Por las noches nos sentábamos delante de la cabaña, comíamos, cantábamos y disfrutábamos de la tranquilidad. Tengo previsto volver el año que viene.
+@c1.q
+La persona ya había trabajado muchas veces con animales.
+El día empezaba muy temprano.
+El trabajo era duro al principio.
+La persona no quiere volver.
+@c1.t
+En la agencia de viajes ~ ¡Buenos días! ¿En qué puedo ayudarle?
+En la estación ~ ¡Hola! ¿Qué puedo hacer por usted?
+En la recepción ~ ¡Buenas noches! ¿Tiene una reserva?
+Planes de vacaciones con amigos ~ ¡Hola! ¿Adónde vamos este verano?
+@c2.l
+Lamentablemente ya no tengo el tique.
+Debido a un problema técnico, hoy no se puede contactar con nuestro servicio de atención al cliente.
+@c2.s
+nada, a la derecha, por las noches
+estás sentado, proteges, ahora
+@c2.r
+En el Repair-Café ~ Una vez al mes abre en nuestro barrio el Repair-Café. Allí unos voluntarios ayudan a reparar aparatos rotos. La semana pasada llevé mi vieja cafetera. Pensaba que simplemente me la repararían. Pero la idea del café es otra: uno mismo tiene que aprender a hacerlo. Un señor mayor me lo explicó todo, de modo que en una hora encontré la avería. La reparación era gratis; aun así, hice un donativo.
+@c2.q
+El Repair-Café abre todas las semanas.
+Los ayudantes cobran por su trabajo allí.
+El autor participó él mismo en la reparación.
+El autor dio dinero voluntariamente.
+@c2.t
+Reclamación en la tienda ~ Buenos días, ¿qué puedo hacer por usted?
+Hablar de publicidad ~ ¿Has visto el nuevo anuncio? ¡A mí me parece genial!
+@c3.l
+Hace cinco años se mudó con su familia a otra ciudad.
+Durante el viaje estuvo todo el tiempo leyendo un libro.
+@c3.s
+lucha, futuro, razón
+de noche, nada, lavas
+@c3.r
+Un nuevo comienzo ~ Con 35 años, Jonas dejó su puesto fijo en un banco. Sus amigos pensaron que estaba loco, pero él quería hacer otra cosa. Hizo un curso y se hizo panadero. Los primeros meses fueron duros: se levantaba a las dos de la madrugada y ganaba muy poco. En esa época pensó muchas veces en rendirse. Dos años después abrió una pequeña panadería. Hoy dice que tiene menos dinero, pero más alegría de vivir.
+@c3.q
+Jonas perdió su puesto en el banco contra su voluntad.
+A sus amigos les pareció bien la idea.
+Al principio la nueva vida fue difícil.
+Jonas está hoy más contento que antes.
+@c3.t
+Reunión de antiguos alumnos ~ ¡No me lo puedo creer! ¡Apenas has cambiado! ¿Qué has hecho todo este tiempo?
+La felicidad ~ Hola, ¿tiene un momento? ¿Qué significa la felicidad para usted?
+@c4.l
+Le llamaremos por teléfono la semana que viene.
+Si tuviera más preguntas, podría llamarme en cualquier momento.
+@c4.s
+¿Podría ayudarme, por favor? Siéntese. Pase, por favor.
+@c4.r
+Consejos para solicitar trabajo ~ Quien solicita un puesto en Alemania debería preparar bien su documentación. Una solicitud suele incluir una carta de presentación, un currículum y certificados. El currículum debería tener como máximo dos páginas. La foto no es obligatoria, pero muchos candidatos la envían de todos modos. Infórmese sobre la empresa antes de la entrevista y piense en preguntas propias. Quien no pregunta nada da enseguida la impresión de no tener interés. Y si está nervioso: es normal, y también puede decirlo.
+@c4.q
+El currículum debería ser muy detallado.
+Hay que enviar una foto.
+Es bueno hacer preguntas en la entrevista.
+Se puede reconocer que uno está nervioso.
+@c4.t
+Entrevista de trabajo ~ Buenos días, tome asiento, por favor. ¿Por qué ha solicitado un puesto con nosotros?
+Llamada a una empresa ~ Departamento de personal, Schneider, ¡buenos días!
+@c5.l
+Por la tarde habrá fuertes tormentas en el sur.
+Para ahorrar energía, apagamos la calefacción por la noche.
+@c5.s
+Voy al trabajo en bici para moverme, ahorrar dinero y proteger el medio ambiente.
+@c5.r
+Salvar comida ~ En Alemania acaban cada año muchos alimentos en la basura, aunque todavía se podrían comer. Para cambiarlo, unos jóvenes crearon una plataforma en internet. Allí se pueden ofrecer alimentos que uno ya no necesita. Además, en muchas ciudades hay frigoríficos públicos para que cualquiera pueda dejar o llevarse algo. Lena participa desde hace dos años. Por la noche recoge pan en una panadería y lo reparte entre sus vecinos. «Es más fácil de lo que muchos piensan», dice.
+@c5.q
+En la plataforma se pueden ofrecer alimentos.
+Solo los miembros pueden usar los frigoríficos públicos.
+Lena recoge el pan por la mañana.
+A Lena la iniciativa no le parece difícil.
+@c5.t
+Planear una acción ecológica ~ De verdad deberíamos hacer algo contra tanta basura. ¿Tienes alguna idea?
+Charla sobre el tiempo ~ Vaya tiempo que hace hoy, ¿verdad?
+@c6.l
+Me propongo aprender diez palabras nuevas cada día.
+La gente con la que vivo es muy simpática.
+@c6.s
+río, pie; masa, medidas; tener que, ocio
+@c6.r
+Buenos propósitos ~ Cada 31 de diciembre Miriam se propone muchas cosas: más deporte, menos móvil, comer más sano. Normalmente en febrero ya lo ha olvidado todo. Este año quiere hacerlo de otra manera. Tiene un único propósito, y es muy pequeño: caminará cinco minutos cada día. La idea es de un compañero con el que suele comer al mediodía. Él opina que los objetivos pequeños son más fáciles de alcanzar. Si funciona, nos lo contará el próximo invierno.
+@c6.q
+Hasta ahora, Miriam no solía mantener mucho tiempo sus propósitos.
+Este año tiene muchos propósitos.
+El consejo es de un compañero.
+Ella ya sabe que funciona.
+@c6.t
+Planes después de la carrera ~ Pronto terminamos la carrera. ¿Qué piensas hacer después?
+El adivino ~ ¡Bienvenido! Mi bola de cristal está hoy especialmente clara. ¿Qué quieres saber?
+@c7.l
+Después de discutir, no se hablaron durante una semana.
+Antes de encontrar una solución, tenemos que hablar con sinceridad.
+@c7.s
+¡Anda, ven con nosotros! ¿Y tú qué haces aquí? ¡Qué bien! ¡Escucha!
+@c7.r
+Mejores amigos ~ Karim y Paul se conocen desde la escuela primaria. Cuando Karim se mudó con su familia a otra ciudad, se perdieron de vista. Diez años después se encontraron por casualidad en un concierto. Antes de que Paul pudiera decir nada, Karim ya lo había abrazado. Desde entonces hablan por teléfono todas las semanas. Claro que a veces también discuten, por ejemplo sobre política. Pero tienen una regla: la discusión tiene que haber terminado al día siguiente.
+@c7.q
+Karim y Paul siempre mantuvieron el contacto.
+Se reencontraron por casualidad.
+Siempre están de acuerdo.
+Sus conflictos no deben durar mucho.
+@c7.t
+Hablar de un conflicto en el piso compartido ~ Hola, ¿querías hablar conmigo? ¿Qué pasa?
+Conocer a alguien ~ ¡Hola! Creo que todavía no nos conocemos. ¿De qué conoces al anfitrión?
+@c8.l
+No tiene por qué tener miedo, la prueba no duele.
+En el hospital están prohibidos tanto los móviles como las conversaciones en voz alta.
+@c8.s
+¿Vienes? ¿Adónde vas? Me voy a casa. ¿Ya te vas?
+@c8.r
+Recordar mejor ~ Mucha gente se queja de que no consigue recordar nombres o palabras. Los investigadores dicen que para eso no hace falta ningún talento especial. Lo importante es repetir lo nuevo, y no solo una vez, sino a intervalos cada vez mayores. El movimiento también ayuda: quien pasea mientras estudia suele concentrarse mejor. Y no hace falta estudiar durante horas. Diez minutos al día sirven más que dos horas el domingo. También es muy importante dormir, porque de noche el cerebro ordena la información.
+@c8.q
+Solo las personas con talento pueden memorizar mucho.
+Habría que repetir lo nuevo varias veces.
+Estudiar muchas horas el fin de semana es mejor que practicar a diario.
+Dormir es importante para la memoria.
+@c8.t
+Visita en el hospital ~ ¡Ay, qué bien que vengas! Me aburro tanto aquí.
+Música y sentimientos ~ ¡Bienvenido al programa! ¿Qué música escuchas cuando estás triste?
+@c9.l
+La exposición no abre los lunes.
+Al fondo se ve una pequeña ciudad con tejados rojos.
+@c9.s
+por la noche, un mono viejo, a las ocho, en el hielo
+@c9.r
+Teatro sin texto ~ Esta noche Nadja sube al escenario, pero todavía no sabe qué va a decir. Hace teatro de improvisación. El público dice en voz alta un lugar, una profesión o un sentimiento, y los actores inventan al momento una historia. «No hay que pensar demasiado», explica Nadja. La regla más importante es: siempre se dice que sí a las ideas de los demás. Los errores no existen, porque hasta de una palabra equivocada puede surgir una escena divertida. Por eso recomienda la improvisación también a quienes aprenden un idioma.
+@c9.q
+Nadja se aprende su texto de memoria antes de la función.
+El público ayuda a desarrollar la historia.
+Hay que rechazar las ideas de los demás.
+A Nadja la improvisación también le parece buena para quienes aprenden idiomas.
+@c9.t
+En el museo ~ ¡Bienvenido al museo! ¿Puedo ayudarle?
+Historia improvisada ~ Érase una vez un frigorífico que de noche podía hablar. Una noche…
+@c10.l
+El centro lo fundaron unos voluntarios hace diez años.
+Los resultados se publicarán mañana en internet.
+@c10.s
+¿Quieres té o café? ¿Vamos hoy o mañana?
+@c10.r
+Una ciudad para niños ~ En Múnich hay cada dos años, en verano, una ciudad especial: Mini-München. La organizan los propios niños y jóvenes. Allí se puede trabajar, estudiar e incluso votar. Hay un ayuntamiento, un periódico, talleres y una moneda propia. Quien trabaja recibe un sueldo y tiene que pagar impuestos. Los adultos solo ayudan si se les pregunta. Así los niños aprenden jugando cómo funciona una sociedad.
+@c10.q
+Mini-München se celebra todos los años.
+Los niños pueden ganar dinero allí.
+Los adultos toman todas las decisiones.
+Los niños aprenden algo sobre la sociedad.
+@c10.t
+Presentación breve ~ Me alegro de que presente hoy. ¿Cuál es su tema?
+Oficina de voluntariado ~ ¡Qué bien que quiera colaborar! ¿Qué le gusta hacer?
+@c11.l
+En el centro apenas hay aparcamientos, pero sí muchos carriles bici.
+Eso es justo lo que me gusta de esta ciudad.
+@c11.s
+¡Vamos a comer, abuelo! ¡Vamos a comernos al abuelo! «Ven, nos vamos», dice ella.
+@c11.r
+¿Ciudad o campo? ~ Hace tres años la familia Yilmaz se mudó de Colonia al campo. En la ciudad no habían encontrado nada adecuado que pudieran pagar. Ahora tienen una casa con jardín, lo que gusta sobre todo a los niños. Eso sí, también hay desventajas: el último autobús sale a las 19 h y en el pueblo solo hay una tienda pequeña. El señor Yilmaz viaja cada día una hora hasta el trabajo. Aun así, quieren quedarse. «Llega un momento en que ya no echas de menos el ruido», dice la señora Yilmaz.
+@c11.q
+Los pisos de Colonia eran demasiado caros para la familia.
+Por la noche todavía circulan muchos autobuses.
+El señor Yilmaz trabaja en el pueblo.
+La familia quiere quedarse en el campo.
+@c11.t
+Debate: un centro sin coches ~ Pues a mí no me convence nada un centro sin coches. ¿Y a usted?
+Visita guiada por la ciudad ~ ¡Genial que me enseñes la ciudad! ¿Por dónde empezamos?
+@c12.l
+Cuanto más se gana, más se suele gastar.
+Introduzca su número secreto y confirme el importe, por favor.
+@c12.s
+transferir, sacar dinero, la cuenta, la globalización, el crédito
+@c12.r
+Intercambiar en vez de comprar ~ En una red de intercambio no se paga con dinero, sino con tiempo. Quien ayuda una hora en una mudanza recibe una hora en su cuenta. A cambio puede recibir después, por ejemplo, un pastel casero o una hora de clase de piano. Todas las actividades valen lo mismo, da igual si alguien limpia o repara ordenadores. Cuanta más gente participa, mayor es la oferta. Sin embargo, para muchos miembros las amistades que han surgido son más importantes que los euros ahorrados.
+@c12.q
+En la red de intercambio cuenta el tiempo y no el dinero.
+Reparar ordenadores vale más que limpiar.
+Con más miembros hay más ofertas.
+A la mayoría de los miembros solo les interesa ahorrar.
+@c12.t
+En el banco ~ Buenos días, ¿qué puedo hacer por usted?
+Debate: el dinero en efectivo ~ Sinceramente: hoy ya nadie necesita dinero en efectivo. ¿O sí?
+@p1.l
+Las medidas no se pueden aplicar de inmediato.
+@p1.t
+Reunión de proyecto ~ Bien, empecemos. ¿Qué problemas han surgido en la instalación?
+@p2.l
+Si hubiéramos salido antes, no habríamos pillado atasco.
+@p2.t
+Oportunidades perdidas ~ ¿Sabes?, a veces pienso: ojalá hubiera estudiado música en su día. ¿Y tú?
+@p3.l
+El director subrayó que la decisión aún no se había tomado.
+@p3.t
+Contar las noticias ~ Hoy no he visto las noticias. ¿Qué han dicho?
+@p4.l
+Los parques eólicos construidos en los últimos años generan cada vez más electricidad.
+@p4.t
+Conversación técnica ~ Hábleme de su trabajo. ¿Qué investiga exactamente?
+@p5.l
+Por un lado protege el medio ambiente, por otro cuesta mucho dinero.
+@p5.t
+Debate ~ ¡Bienvenidos al debate! ¿Está usted a favor o en contra del teletrabajo?
+@p6.l
+Al parecer, la nueva línea estará lista el año que viene.
+@p6.t
+Un vecino misterioso ~ ¿Te has dado cuenta de que nuestro vecino solo sale de casa por la noche? ¿Qué hará?
+@x1.l
+Opino que en clase no se debería usar el móvil.
+¿Qué te parece si el sábado vamos juntos de compras?
+@x1.r
+Foro: móviles en clase ~ Tomas escribe: Me parece correcto que los móviles estén prohibidos en clase. Antes yo mismo leía mensajes todo el tiempo y por eso aprendía poco. Leyla responde: Yo lo veo de otra manera. Con el móvil se pueden buscar palabras o hacer ejercicios. Sería mejor enseñar a los alumnos a usarlo de forma útil. Una prohibición no resuelve el problema. Tomas: En parte tienes razón. Quizás debería decidir el profesor cuándo se puede usar.
+@x1.q
+Antes Tomas se distraía con el móvil.
+Leyla está a favor de una prohibición.
+A Leyla los móviles le parecen útiles para aprender.
+Al final los dos tienen opiniones completamente distintas.
+@x1.t
+Parte 1: planear juntos ~ Bueno, nuestra profesora se va. ¿Le organizamos una fiesta de despedida?
+Partes 2 y 3: presentación ~ Buenos días. Presente su tema, por favor. ¿De qué quiere hablar?
+@a1.e
+Hoy estudio alemán.
+Hoy estudio alemán.
+Hoy tengo que estudiar alemán.
+Te llamo mañana.
+Ayer estudié alemán.
+Primero desayuno.
+Después voy a la universidad.
+Luego quedo con mis amigos.
+¿Dónde vives?
+¿Vienes hoy con nosotros?
+@a2.e
+El hombre le da la pelota al niño.
+Le enseño la oficina a la compañera.
+@a3.e
+Ayer trabajé muchas horas.
+Fuimos a Maguncia.
+Tuve que trabajar el sábado.
+@a4.e
+Pongo el libro en la mesa.
+El libro está en la mesa.
+Vivo en Fráncfort desde hace un año.
+@a5.e
+Creo que viene hoy.
+No sé si ella tiene tiempo.
+Él dice que trabajó ayer.
+Cuando era pequeño, jugaba mucho al fútbol.
+Cuando tengo tiempo, cocino.
+¿Puede decirme cuándo sale el tren?
+@a7.e
+Me visto.
+Hoy me pongo una chaqueta.
+¡Cierra la ventana, por favor!
+¿Podría ayudarme, por favor?
+@v1.e
+Quisiera la ensalada.
+¿Me podría traer la carta, por favor?
+@v2.e
+Me duele la espalda.
+Tengo fiebre desde ayer.
+@v3.e
+¿Vamos al cine el viernes?
+@v4.e
+Le escribo porque la calefacción no funciona.
+@v5.e
+Actualmente estudio Energías Renovables.
+En esta empresa fui responsable de la planificación.
+@c1.e
+Mañana voy a Berlín.
+Mañana voy a Berlín.
+Luego reservo un hotel.
+Después del desayuno vamos a la playa.
+He reservado una habitación.
+Queremos irnos de viaje en verano.
+El tren llega a las 8.
+No vuelo porque los vuelos son caros.
+Como tengo poco tiempo, me quedo en Alemania.
+Está cansado porque llegó tarde.
+Vamos de excursión aunque llueve.
+Aunque llueve, vamos de excursión.
+Llueve. Aun así, vamos de excursión.
+Tengo previsto viajar a Viena.
+Intento meterlo todo en la maleta.
+Es bonito estar junto al mar.
+@c2.e
+Llevo mi móvil a reparar.
+Tiene que llevar su coche a reparar.
+Fui a que me cortaran el pelo.
+El aparato está roto. Por eso lo devuelvo.
+El aparato era tan caro que no lo compré.
+La batería está vacía, así que no puedo llamar.
+A pesar del precio alto, compro el aparato.
+@c3.e
+A los 18 años se mudó a Colonia.
+Ella empezó allí una nueva vida.
+Durante la carrera trabajé en un laboratorio.
+@c4.e
+Me gustaría trabajar menos.
+En tu lugar, aceptaría el puesto.
+Si tuviera más tiempo, haría unas prácticas.
+Si tuviera más tiempo, haría unas prácticas.
+Me interesa saber cómo trabaja la empresa.
+@c5.e
+Necesitamos coches más ecológicos.
+Voy en bici para proteger el medio ambiente.
+Apago la luz para que ahorremos electricidad.
+@c6.e
+Dentro de veinte años muchos coches circularán solos.
+Estará en casa.
+Es el hombre que trabaja aquí.
+Es el hombre con el que quedé ayer.
+Es la compañera a la que ayudé.
+Son las personas con las que vivo.
+@c7.e
+Había olvidado la llave.
+Ya nos habíamos ido.
+Después de comer, se fue a pasear.
+Después de comer, salgo a pasear.
+Llámame antes de salir.
+Espero aquí hasta que vuelvas.
+@c8.e
+No hace falta que vengas.
+Solo tiene que firmar aquí.
+Se me da bien recordar nombres.
+No toco ni el piano ni la guitarra.
+Está enfermo, sí, pero trabaja.
+@c9.e
+No compro el cuadro.
+No he comprado el cuadro.
+El cuadro no es bonito.
+No te espero.
+Todavía no he terminado.
+Ya no tenemos tiempo.
+@c10.e
+La casa se está construyendo.
+La casa se construyó en 1990.
+La casa se construyó en 1990.
+Hay que separar la basura todos los días.
+El problema se pudo resolver rápidamente.
+@c11.e
+Eso es todo lo que sé.
+Es el lugar donde nací.
+@c12.e
+Cuanto más practico, mejor hablo.
+Cuanto mayor se hace, más tranquilo se vuelve.
+@p1.e
+La puerta se está cerrando en este momento.
+La puerta ya está cerrada.
+El problema se puede resolver fácilmente.
+El problema es fácil de resolver.
+@p2.e
+Te habría llamado.
+Habríamos llegado puntuales.
+Si hubiera tenido tiempo, habría ido con vosotros.
+Me podrías haber preguntado.
+@p3.e
+El ministro dice que no tiene tiempo.
+El ministro dice que no tiene tiempo.
+@p5.e
+Se ahorra electricidad apagando la luz.
+Es caro. No obstante, muchos lo compran.
+@p6.e
+Ya debería de estar en casa.
+@x1.e
+En mi opinión, habría que comer menos carne.
+@n4.e
+Hoy tengo que trabajar.
+@n5.e
+Me levanto a las siete.
+Tengo que levantarme a las siete.
+Me levanté a las siete.
+Estoy cansado porque me levanto temprano.
+@n8.e
+Me llevo ese.
+@n9.e
+Se lo di ayer.
+Ayer le di el libro.
+Si tienes tiempo, me puedes llamar.
+Como estoy cansado, me voy pronto a la cama.
+Ella dice que mañana tiene que trabajar.
+Creo que llamó ayer.
+La película ya la he visto.
+@n10.e
+Ella trabajó más que yo.
+Ayer tuve que trabajar.
+No vino porque tuvo que trabajar.
+@n11.e
+Es importante que vengas.
+@vb
+Ayer estuvimos en Mannheim.
+Lamentablemente no tuve tiempo.
+Está oscureciendo poco a poco.
+¿Me puedes ayudar, por favor?
+Tuve que esperar mucho.
+Él quiere quedarse en Alemania.
+Deberías dormir más.
+Aquí no se puede aparcar.
+Me gusta esta canción.
+No lo sé.
+Ayer fuimos al cine.
+Llegó tarde al trabajo.
+Ella va en tren a Colonia.
+En agosto volamos a Perú.
+Él corre todas las mañanas en el parque.
+El domingo me quedo en casa.
+El vaso está en la mesa.
+El libro está al lado de la cama.
+Estuvimos mucho rato sentados en el jardín.
+Dame la llave, por favor.
+Tomo el metro.
+He encontrado mi llave.
+¿Ya has visto la película?
+Ella habla tres idiomas.
+Él lee un libro todas las noches.
+Te he escrito un correo.
+¿Qué has comido hoy?
+Por las mañanas tomo café.
+El niño ya duerme.
+Él ayuda a su madre en la cocina.
+Hoy quedo con mis amigos.
+Ella lleva una chaqueta azul.
+El autobús para delante de la escuela.
+Llevo mi bicicleta a reparar.
+¿Me puedes traer un vaso de agua?
+Pienso a menudo en mi familia.
+¿Conoces esta ciudad?
+Diga tres ejemplos, por favor.
+Corrió a la estación.
+Lo siento.
+El curso empieza a las nueve.
+Nuestro equipo ha ganado.
+He perdido mi tarjeta.
+¡No olvides la cita!
+¿Cómo se dice eso en alemán?
+Pidió ayuda a gritos.
+Ella canta en un coro.
+En verano nado en el lago.
+El niño salta al agua.
+Él lava su ropa los sábados.
+Corta el pan, por favor.
+El banco cierra a las 16 h.
+La empresa ofrece un buen horario de trabajo.
+Me pidió ayuda.
+Tire de la puerta, por favor.
+Tira el papel a la basura.
+Se ha roto el brazo.
+El vaso se ha caído al suelo.
+La ciudad crece muy rápido.
+El artista murió en 1890.
+Los precios han subido.
+¿Me puedes prestar el libro?
+Hoy brilla el sol.
+Disfrutamos de las vacaciones.
+El cuadro estaba colgado en la pared.
+Discuten a menudo por dinero.
+Medimos la tensión en el laboratorio.
+¿Te gusta hacer deporte?
+La comida huele bien.
+Él empuja su bicicleta.
+El corazón late rápido.
+Eso lo tienes que decidir tú mismo.
+¿Qué me puede recomendar?
+La película empieza enseguida.
+Te invito a comer.
+Me presento a este puesto.
+Te llamo mañana.
+Me levanto todos los días a las siete.
+No he entendido la pregunta.
+He recibido un paquete.
+El tren llega a las nueve.
+¿Vienes esta noche?
+¡Trae algo de beber, por favor!
+Pasamos la tarde juntos.
+Describa la imagen, por favor.
+Ha firmado el contrato.
+Ayer me dormí temprano.
+El sábado salimos.
+El año pasado me mudé a Fráncfort.
+¡Abrígate, por favor!
+El examen es el lunes.
+Participo en un curso de alemán.
+El autobús sale en cinco minutos.
+Suban rápido, por favor.
+Bajamos en la próxima parada.
+En Maguncia tiene que hacer transbordo.
+¿Qué tienes previsto para el fin de semana?
+Hoy tienes cara de cansado.
+Por las noches solemos ver la televisión.
+Gasto demasiado dinero.
+¿Cuándo me devuelves el libro?
+El piso me gusta mucho.
+¿Ha recibido mi mensaje?
+Conversamos durante mucho rato.
+La oficina está en el primer piso.
+Propongo una pausa.
+Me ha prometido ayuda.
+Ella sale de casa a las ocho.
+No te he reconocido.
+¿Qué haces el fin de semana?
+¿Qué has dicho?
+¡Pregúntale a la profesora!
+Ella no respondió a mi pregunta.
+Él trabaja en una empresa grande.
+Aprendo alemán desde hace dos años.
+Los niños juegan en el jardín.
+Me gusta escuchar música.
+Hemos comprado un regalo.
+Necesito tu ayuda.
+Te creo.
+Vivo en una residencia de estudiantes.
+Mi familia vive en Perú.
+Me encanta esta ciudad.
+Busco un piso nuevo.
+El domingo visito a mis amigos.
+¿Puedo pagar con tarjeta?
+Ha vendido su coche.
+¿Me lo puede explicar, por favor?
+¡Háblame de tu viaje!
+Intento ser puntual.
+¿Usas a menudo el diccionario?
+Espero el autobús.
+El billete cuesta tres euros.
+Abra la ventana, por favor.
+¡Enséñame las fotos, por favor!
+Hoy cocino una sopa.
+El sábado limpio la cocina.
+Hemos viajado por toda Europa.
+A ella le gusta mucho bailar.
+Nos hemos reído mucho.
+El bebé está llorando otra vez.
+Espero que funcione.
+Te agradezco la ayuda.
+Esta bicicleta es mía.
+Hoy celebramos su cumpleaños.
+En otoño hacemos senderismo en las montañas.
+Colecciono postales antiguas.
+Tenemos que cambiar el plan.
+Practicas todos los días.
+El pantalón no me queda bien.
+¡Envíame la dirección, por favor!
+¡Pon la botella en el frigorífico!
+Puso el libro en la mesa.
+¡Siéntese, por favor!
+Siga el camino, por favor.
+Tenemos que hablar.
+Estudié en Lima.
+Él está hablando por teléfono con un cliente.
+El técnico ha reparado la calefacción.
+Hemos reservado una mesa.
+¿Qué ha pasado?
+Se casaron en mayo.
+Él calcula muy rápido.
+Ha llovido todo el día.
+He reservado el vuelo.
+Hemos pedido dos pizzas.
+Ella gana un buen sueldo.
+¿Qué significa esta palabra?
+Traduce esta frase, por favor.
+¿Podría repetirlo, por favor?
+Pasamos la noche en el hotel.
+El equipo desarrolla una nueva aplicación.
+Hemos alcanzado nuestro objetivo.
+La instalación genera electricidad a partir del viento.
+Quiero mejorar mi pronunciación.
+El sábado hacemos la compra.
+¡Ordena tu habitación, por favor!
+Te recojo en la estación.
+¡Abre la puerta, por favor!
+¿Puedes cerrar la ventana?
+¡Escúchame bien, por favor!
+La instalación solar inyecta electricidad en la red.
+Tengo muchas ganas de que lleguen las vacaciones.
+Me interesa la tecnología.
+¿Te acuerdas de mí?
+Tenemos que darnos prisa.
+Me ducho todas las mañanas.
+Por la noche me relajo.
+Preséntese brevemente, por favor.
+Me he inscrito en el curso.
+¡Descansa un poco!
+Me he resfriado.
+Me he acostumbrado al clima.
+Él se queja del ruido.
