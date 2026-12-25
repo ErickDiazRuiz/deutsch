@@ -21,11 +21,14 @@ const SL=(es,de)=>cfg('lang')==='de'?de:es;
 const cfg=k=>{try{return localStorage.getItem('deutsch.'+k)||''}catch(e){return''}};
 const setCfg=(k,v)=>{try{localStorage.setItem('deutsch.'+k,v)}catch(e){}};
 let S=empty(),ver=0,saved=0,timer=null,busy=null,sync={state:'off',msg:''},onSync=()=>{};
-try{const raw=localStorage.getItem(KEY);if(raw){S=migrate(JSON.parse(raw));ver=1}}catch(e){}
+// CACHE: última copia ya guardada en línea; solo sirve para mostrar tu progreso al instante al abrir
+const CACHE='deutsch.cache';
+try{const raw=localStorage.getItem(KEY),c=localStorage.getItem(CACHE);if(c)S=migrate(JSON.parse(c));if(raw){S=merge(S,migrate(JSON.parse(raw)));ver=1}}catch(e){}
+if(cfg('gh'))sync.state='busy';
 const repo=()=>cfg('repo')||'ErickDiazRuiz/deutsch-datos';
 const setSync=(state,msg='')=>{sync={state,msg};onSync()};
 const hold=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
-const release=()=>{try{localStorage.removeItem(KEY)}catch(e){}};
+const release=()=>{try{localStorage.removeItem(KEY);localStorage.setItem(CACHE,JSON.stringify(S))}catch(e){}};
 function save(){ver++;hold();if(!cfg('gh'))return setSync('off');setSync('pending');clearTimeout(timer);timer=setTimeout(syncNow,4000)}
 
 const b64=s=>{let o='';new TextEncoder().encode(s).forEach(c=>o+=String.fromCharCode(c));return btoa(o)};
@@ -39,7 +42,7 @@ async function pull(){const r=await gh('/contents/progreso.json');if(r.status===
 function syncNow(){if(!cfg('gh'))return Promise.resolve();if(busy)return busy;clearTimeout(timer);busy=doSync().finally(()=>{busy=null;if(sync.state==='ok'&&ver!==saved)save()});return busy}
 async function doSync(){setSync('busy');try{
  if(!cfg('repoOk')){await checkRepo();setCfg('repoOk','1')}
- for(let n=0;n<4;n++){const{sha,data}=await pull();if(data)S=merge(S,data);
+ for(let n=0;n<4;n++){const{sha,data}=await pull();if(data)S=merge(S,data);else if(S.days.length)ver++;
   if(ver===saved){release();return setSync('ok')}
   const at=ver;const r=await gh('/contents/progreso.json',{method:'PUT',body:JSON.stringify({message:'Progreso',content:b64(JSON.stringify(S)),...(sha?{sha}:{})})});
   if(r.status===409||r.status===422)continue;if(!r.ok)throw ghErr(r);
@@ -48,3 +51,16 @@ async function doSync(){setSync('busy');try{
  catch(e){hold();setSync('error',e instanceof TypeError?SL('Sin conexión. Se subirá al volver.','Keine Verbindung. Wird später hochgeladen.'):e.message);if(ver===saved)release()}}
 addEventListener('online',syncNow);
 document.addEventListener('visibilitychange',()=>syncNow());
+
+/* Vincular otro dispositivo: el acceso viaja cifrado (AES-GCM) en un enlace que caduca; el código va aparte */
+const u64=b=>btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const un64=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
+async function dkey(code,salt){const k=await crypto.subtle.importKey('raw',new TextEncoder().encode(code),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:310000,hash:'SHA-256'},k,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
+const cleanCode=c=>c.toUpperCase().replace(/[^A-Z0-9]/g,'');
+async function makeLink(){const AB='ABCDEFGHJKMNPQRSTUVWXYZ23456789',r=[];while(r.length<8){const n=crypto.getRandomValues(new Uint8Array(1))[0];if(n<248)r.push(AB[n%31])}const code=r.join('');
+ const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12)),data={g:cfg('gh'),r:repo(),k:cfg('key'),m:cfg('model'),e:Date.now()+15*6e4};
+ const ct=await crypto.subtle.encrypt({name:'AES-GCM',iv},await dkey(code,salt),new TextEncoder().encode(JSON.stringify(data)));
+ return{code:code.slice(0,4)+'-'+code.slice(4),url:location.origin+location.pathname+'#/vincular/'+u64(salt)+'.'+u64(iv)+'.'+u64(ct)}}
+async function openLink(blob,code){const[a,b,c]=blob.split('.').map(un64);let d;try{d=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b},await dkey(cleanCode(code),a),c)))}catch(e){throw new Error(SL('El código no coincide con este enlace.','Der Code passt nicht zu diesem Link.'))}
+ if(Date.now()>d.e)throw new Error(SL('El enlace caducó. Crea otro en tu dispositivo conectado.','Der Link ist abgelaufen. Erstelle einen neuen auf dem verbundenen Gerät.'));
+ setCfg('gh',d.g);setCfg('repo',d.r);if(d.k)setCfg('key',d.k);if(d.m)setCfg('model',d.m);setCfg('repoOk','');navigator.storage?.persist?.()}
