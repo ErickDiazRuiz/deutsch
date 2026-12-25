@@ -27,7 +27,7 @@ Q Tomas war früher durch sein Handy abgelenkt.|r
 Q Leyla ist für ein Verbot.|f
 Q Leyla findet Handys zum Lernen nützlich.|r
 Q Am Ende sind beide völlig verschiedener Meinung.|f
-W x|Teil 1, correo personal (unas 80 palabras): cuenta a un amigo tu fiesta, explica por qué algo salió especialmente bien y propón un encuentro.
+W x|Teil 1, correo personal (unas 80 palabras): cuenta a un amigo tu fiesta, explica qué salió especialmente bien y propón un encuentro.
 W x|Teil 2, foro (unas 80 palabras): «¿Deberían ser gratis los transportes públicos?» Da tu opinión.
 W x|Teil 3, correo formal (unas 40 palabras): no puedes ir a la cita con tu profesora. Discúlpate y pide otra fecha.
 S Teil 1: Gemeinsam planen|Wir sind Prüfungspartner und planen eine Abschiedsparty: Ort, Zeit, Essen, Geschenk. Mache Vorschläge und reagiere auf meine.|Also, unsere Kursleiterin geht weg. Wollen wir ihr eine Abschiedsparty organisieren?

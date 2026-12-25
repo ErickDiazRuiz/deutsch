@@ -17,6 +17,7 @@ function merge(a,b){const r=empty();
  const uniq=(l,f)=>{const s=new Set();return l.filter(x=>{const k=f(x);if(s.has(k))return false;s.add(k);return true})};
  r.texts=uniq([...a.texts,...b.texts],t=>t.id);r.extra=uniq([...a.extra,...b.extra],x=>x[1]);return r}
 
+const SL=(es,de)=>cfg('lang')==='de'?de:es;
 const cfg=k=>{try{return localStorage.getItem('deutsch.'+k)||''}catch(e){return''}};
 const setCfg=(k,v)=>{try{localStorage.setItem('deutsch.'+k,v)}catch(e){}};
 let S=empty(),ver=0,saved=0,timer=null,busy=null,sync={state:'off',msg:''},onSync=()=>{};
@@ -30,8 +31,8 @@ function save(){ver++;hold();if(!cfg('gh'))return setSync('off');setSync('pendin
 const b64=s=>{let o='';new TextEncoder().encode(s).forEach(c=>o+=String.fromCharCode(c));return btoa(o)};
 const unb64=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,'')),c=>c.charCodeAt(0)));
 async function gh(path,opt={}){return fetch('https://api.github.com/repos/'+repo()+path,{...opt,cache:'no-store',headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+cfg('gh'),...(opt.body?{'Content-Type':'application/json'}:{})}})}
-function ghErr(r){return new Error({401:'El token no es válido o caducó.',403:'El token no tiene permiso de escritura (Contents: Read and write).',404:'No encuentro el repositorio privado, o el token no tiene acceso a él.'}[r.status]||'GitHub respondió '+r.status)}
-async function checkRepo(){const r=await gh('');if(!r.ok)throw ghErr(r);if(!(await r.json()).private)throw new Error('Ese repositorio es público. Usa uno privado para tu progreso.')}
+function ghErr(r){return new Error({401:SL('El token no es válido o caducó.','Der Token ist ungültig oder abgelaufen.'),403:SL('El token no tiene permiso de escritura (Contents: Read and write).','Dem Token fehlt das Schreibrecht (Contents: Read and write).'),404:SL('No encuentro el repositorio privado, o el token no tiene acceso a él.','Privates Repository nicht gefunden, oder der Token hat keinen Zugriff.')}[r.status]||SL('GitHub respondió ','GitHub antwortete ')+r.status)}
+async function checkRepo(){const r=await gh('');if(!r.ok)throw ghErr(r);if(!(await r.json()).private)throw new Error(SL('Ese repositorio es público. Usa uno privado para tu progreso.','Dieses Repository ist öffentlich. Nimm ein privates.'))}
 async function pull(){const r=await gh('/contents/progreso.json');if(r.status===404)return{sha:null,data:null};if(!r.ok)throw ghErr(r);
  const j=await r.json();let txt;if(j.content)txt=unb64(j.content);else{const b=await gh('/git/blobs/'+j.sha);if(!b.ok)throw ghErr(b);txt=unb64((await b.json()).content)}
  return{sha:j.sha,data:migrate(JSON.parse(txt))}}
@@ -43,7 +44,7 @@ async function doSync(){setSync('busy');try{
   const at=ver;const r=await gh('/contents/progreso.json',{method:'PUT',body:JSON.stringify({message:'Progreso',content:b64(JSON.stringify(S)),...(sha?{sha}:{})})});
   if(r.status===409||r.status===422)continue;if(!r.ok)throw ghErr(r);
   saved=at;if(ver===at)release();return setSync('ok')}
- throw new Error('Otro dispositivo está guardando. Se reintentará.')}
- catch(e){hold();setSync('error',e instanceof TypeError?'Sin conexión. Se subirá al volver.':e.message);if(ver===saved)release()}}
+ throw new Error(SL('Otro dispositivo está guardando. Se reintentará.','Ein anderes Gerät speichert gerade. Neuer Versuch folgt.'))}
+ catch(e){hold();setSync('error',e instanceof TypeError?SL('Sin conexión. Se subirá al volver.','Keine Verbindung. Wird später hochgeladen.'):e.message);if(ver===saved)release()}}
 addEventListener('online',syncNow);
 document.addEventListener('visibilitychange',()=>syncNow());

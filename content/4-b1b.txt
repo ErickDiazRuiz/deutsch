@@ -92,6 +92,9 @@ E Ich|warte|nicht auf dich|
 G b|nicht que niega una parte|Va justo <b>delante</b> de lo que niega, a menudo con sondern: Ich komme <b>nicht heute</b>, sondern morgen.
 G b|Adjetivos sin artículo|El adjetivo lleva la terminación del artículo: <table><tr><th></th><th>m</th><th>f</th><th>n</th><th>pl</th></tr><tr><th>Nom</th><td>gut<b>er</b> Wein</td><td>frisch<b>e</b> Milch</td><td>kalt<b>es</b> Bier</td><td>alt<b>e</b> Bilder</td></tr><tr><th>Akk</th><td>gut<b>en</b></td><td>frisch<b>e</b></td><td>kalt<b>es</b></td><td>alt<b>e</b></td></tr><tr><th>Dat</th><td>gut<b>em</b></td><td>frisch<b>er</b></td><td>kalt<b>em</b></td><td>alt<b>en</b></td></tr></table>Tras viele, einige, wenige, mehrere y números: igual que sin artículo (viele alt<b>e</b> Bilder).
 G b|Preguntar para confirmar|<b>Habe ich richtig verstanden, dass…?</b> · <b>Was meinen Sie damit?</b> · <b>Könnten Sie das noch einmal erklären?</b>
+G b|Negar con más precisión|<b>noch nicht</b> todavía no · <b>noch kein</b> todavía ningún · <b>nicht mehr</b> ya no · <b>kein … mehr</b> ya no queda · <b>nie</b> nunca · <b>niemand</b> nadie · <b>nichts</b> nada · <b>gar nicht / überhaupt nicht</b> en absoluto. En alemán <b>no hay doble negación</b>: Ich sehe <b>niemanden</b>.
+E Ich|bin|noch nicht|fertig
+E Wir|haben|keine Zeit mehr|
 V die Kunst, ⸚e=arte; das Gemälde, -=cuadro; die Ausstellung, -en=exposición; der Künstler, -=artista; der Maler, -=pintor; die Skulptur, -en=escultura; das Theaterstück, -e=obra de teatro; die Bühne, -n=escenario; das Publikum=público; der Schauspieler, -=actor; der Eintritt=entrada; die Ermäßigung, -en=descuento; die Führung, -en=visita guiada; der Chor, ⸚e=coro; im Vordergrund=en primer plano; im Hintergrund=al fondo; beeindruckend=impresionante; langweilig=aburrido
 C Ich habe den Film ___.|nicht gesehen|gesehen nicht|kein gesehen|nicht antes del participio.
 C Das Museum ist heute ___.|nicht geöffnet|geöffnet nicht|kein geöffnet|nicht antes del adjetivo.
@@ -99,12 +102,16 @@ C Ich interessiere mich ___ für Kunst.|nicht|kein|nichts|Antes del complemento 
 C Er malt mit ___ Farben.|hellen|helle|heller|Dativ plural.
 C Ich trinke gern ___ Kaffee.|schwarzen|schwarzer|schwarzem|Akk masculino.
 C Zwei ___ Bilder hängen an der Wand.|große|großen|großes|Número sin artículo: Nom plural -e.
+C Er raucht seit einem Jahr nicht ___.|mehr|noch|schon|nicht mehr = ya no.
 F ___ Studenten bezahlen weniger. (jung)|Junge|plural sin artículo
 F Bei ___ Wetter bleiben wir im Museum. (schlecht, neutro)|schlechtem|Dativ
 F Ich komme nicht am Montag, ___ am Dienstag.|sondern|corrección
 F Das ist ___ mein Bild. (negación)|nicht|no kein
 F Er mag ___ Musik. (klassisch)|klassische|femenino Akk
 F Mit ___ Grüßen (freundlich)|freundlichen|Dativ plural
+F Bist du schon fertig? – Nein, noch ___.|nicht|noch …
+F Ich habe ___ Geld mehr.|kein|Geld, sin artículo
+F Hast du etwas gehört? – Nein, ich habe ___ gehört.|nichts|etwas → …
 O No he entendido la pregunta.|Ich habe die Frage nicht verstanden
 O No voy hoy al teatro sino mañana.|Ich gehe nicht heute ins Theater sondern morgen
 O En la pared cuelgan cuadros antiguos.|An der Wand hängen alte Bilder/Alte Bilder hängen an der Wand

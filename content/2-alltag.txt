@@ -97,7 +97,7 @@ U v5|v|Trabajo e ingeniería eléctrica|Redes, renovables y entrevista de trabaj
 G b|Hablar de tu experiencia|<b>Ich habe drei Jahre bei … gearbeitet.</b> · <b>Zu meinen Aufgaben gehörte…</b> · <b>Ich bin für … verantwortlich.</b> · <b>Ich interessiere mich für…</b> (+ Akk)
 E Zurzeit|studiere|ich Erneuerbare Energien|
 E Bei dieser Firma|war|ich für die Planung|verantwortlich
-G b|Describir un proceso|Se usa la pasiva (capítulo 10): Der Strom <b class="v">wird</b> ins Netz <b class="v">eingespeist</b>.
+G b|Describir un proceso|Se usa la pasiva (tema Sociedad): Der Strom <b class="v">wird</b> ins Netz <b class="v">eingespeist</b>.
 V das Stromnetz, -e=red eléctrica; der Netzbetreiber, -=operador de red; die Spannung, -en=tensión; der Strom=corriente, electricidad; die Leistung, -en=potencia; der Transformator, -en=transformador; die Leitung, -en=línea, cable; das Umspannwerk, -e=subestación; der Kurzschluss, ⸚e=cortocircuito; der Stromausfall, ⸚e=apagón; einspeisen=inyectar a la red; die Windkraftanlage, -n=aerogenerador; die Solaranlage, -n=instalación solar; der Speicher, -=almacenamiento; die Energiewende=transición energética; die Werkstudentenstelle, -n=puesto de estudiante trabajador; die Berufserfahrung=experiencia laboral; die Fähigkeit, -en=capacidad
 C Der Strom wird ins Netz ___.|eingespeist|einspeisen|gespeist ein|Pasiva: Partizip II de einspeisen.
 C Ich interessiere mich ___ Stromnetze.|für|auf|an|sich interessieren für + Akk.

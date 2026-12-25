@@ -1,0 +1,291 @@
+U a1|El orden de la frase|Satzbau|Posición del verbo, preguntas, separables y modales|Verbposition, Fragen, trennbare Verben und Modalverben
+# SSSN|SVNSVS|SVVVVV|SVV
+G Die Landkarte des Satzes|Jeder Hauptsatz hat vier Felder. Das konjugierte Verb steht <b>immer</b> auf Position 2; der zweite Verbteil (Infinitiv, Partizip, Präfix) steht am Satzende.
+G Inversion: dein häufigster Fehler|Beginnt der Satz mit <b>dann, zuerst, danach, heute, also, deshalb …</b>, steht das Subjekt <b>nach</b> dem Verb. Das Verb bleibt immer auf Position 2.
+G Fragen|W-Frage: Fragewort auf Position 1, Verb auf Position 2. Ja/Nein-Frage: Das Verb steht <b>am Anfang</b>.
+G Konnektoren auf Position 0|<b>und, aber, oder, denn, sondern</b> zählen nicht mit: Danach folgt die normale Wortstellung. Ich bin müde, <b>aber</b> ich <b class="v">lerne</b> noch.
+C «Morgen» steht auf Position 1.|aufstehen ist trennbar: stehst … auf.|aber = Position 0, normale Wortstellung.|Ja/Nein-Frage: Verb am Anfang.|Mit Modalverb: Infinitiv am Ende, ohne zu.|Präfix am Ende: räumen … auf.
+F 1. Person|Präfix von anfangen|Modalverb, ich|3. Person|2. Person Plural|mit Vokalwechsel
+W Beschreibe deinen Tag (50–60 Wörter). Beginne mindestens vier Sätze mit zuerst, dann, danach, am Abend.
+U a2|Artículos y casos|Artikel und Fälle|Nominativ, Akkusativ, Dativ, posesivos, pronombres y negación|Nominativ, Akkusativ, Dativ, Possessivartikel, Pronomen und Verneinung
+# AAAG|AAAGAA|AAAAAG|AGA
+G Was macht jeder Fall?|<b>Nominativ</b> = Subjekt (wer?). <b>Akkusativ</b> = direktes Objekt (wen? was?). <b>Dativ</b> = indirektes Objekt (wem?). Im Akkusativ ändert sich nur der maskuline Artikel.
+G Artikeltabelle|{T}
+G Verben mit Dativ|Diese Verben brauchen den Dativ: <b>helfen, danken, gefallen, gehören, schmecken, passen, antworten, gratulieren</b>. Ich helfe <b>dir</b>. Das gefällt <b>mir</b>.
+G kein oder nicht|<b>kein</b> verneint ein Nomen ohne Artikel oder mit ein: Ich habe <b>kein</b> Auto. <b>nicht</b> verneint alles andere: Ich komme <b>nicht</b>. Das ist <b>nicht</b> mein Auto.
+C Akkusativ maskulin: -en.|gehören + Dativ.|helfen + Dativ.|die Zeit, ohne Artikel: keine.|Wem? Dativ feminin.|gefallen + Dativ.
+F Dativ feminin|Akkusativ|Dativ Plural|Akkusativ maskulin|Dativ|nicht «kein»
+W Wem schenkst du was zu Weihnachten und warum? (40–60 Wörter) Benutze fünfmal den Dativ.
+U a3|Contar el pasado|Über die Vergangenheit sprechen|Perfekt con haben/sein, Präteritum de sein, haben y modales|Perfekt mit haben/sein, Präteritum von sein, haben und Modalverben
+# VVVV|VVVVVV|VVVVVV|VVV
+G Perfekt|<b>haben/sein</b> auf Position 2 + <b>Partizip II</b> am Ende. Das ist die normale Form beim Sprechen.
+G haben oder sein?|<b>sein</b>: Bewegung von A nach B (gehen, fahren, fliegen, kommen), Zustandswechsel (aufwachen, einschlafen, wachsen, werden) und <b>sein, bleiben, passieren</b>. Alle anderen Verben mit <b>haben</b>, auch die reflexiven: Ich habe mich geduscht.
+G Das Partizip II bilden|Regelmäßig: <b>ge-mach-t</b>. Unregelmäßig: <b>ge-schrieb-en</b>. Trennbar: <b>an-ge-rufen</b>. Ohne ge-: Verben auf -ieren (studiert) und mit be-, ver-, er-, ent-, ge-, zer- (besucht, verstanden).
+G Präteritum beim Sprechen|sein, haben und die Modalverben benutzt man im Präteritum: ich <b>war</b>, ich <b>hatte</b>, ich <b>konnte, musste, wollte, durfte, sollte</b>. Ohne Umlaut.
+C bleiben bildet das Perfekt mit sein.|Trennbar und unregelmäßig: an-ge-rufen.|Reflexiv: immer haben.|Vergangenheit ohne Umlaut; könnte ist Konjunktiv II.|ver- hat kein ge-.|passieren bildet das Perfekt mit sein.
+F Zustandswechsel|-ieren, ohne ge-|Vergangenheit von sein|unregelmäßig|ohne ge-|Vergangenheit von haben
+W Erzähle von deinem letzten Wochenende im Perfekt (60 Wörter).
+U a4|Lugar, dirección y tiempo|Ort, Richtung und Zeit|Preposiciones con Akkusativ, Dativ o los dos|Präpositionen mit Akkusativ, Dativ oder beiden
+# PPPPP|PPPPPP|PPPPPP|PPP
+G Immer derselbe Fall|<b>Akkusativ:</b> durch, für, gegen, ohne, um. <b>Dativ:</b> aus, bei, mit, nach, seit, von, zu, gegenüber.
+G Wechselpräpositionen|<b>an, auf, hinter, in, neben, über, unter, vor, zwischen</b>. Wohin? → Akkusativ. Wo? → Dativ.
+G stellen oder stehen|Aktion + Akkusativ: <b>stellen, legen, setzen, hängen</b>. Position + Dativ: <b>stehen, liegen, sitzen, hängen</b>.
+G nach, zu, in oder auf?|<b>nach</b>: Städte und Länder ohne Artikel, auch nach Hause. <b>in</b> + Akk: Länder mit Artikel und geschlossene Räume: in die Schweiz, ins Kino. <b>zu</b>: Personen und Ziele: zum Arzt, zur Uni.
+G Zeit|<b>um</b> Uhrzeit, <b>am</b> Tag und Tageszeit, <b>im</b> Monat und Jahreszeit, <b>vor</b> + Dat (Zeitpunkt in der Vergangenheit), <b>seit</b> + Dat (dauert noch an, mit Präsens), <b>von … bis</b>.
+C Wohin? Akkusativ.|Wo? in dem = im.|Es dauert noch an: seit.|Personen: zu.|Land mit Artikel: in + Akk.|für + Akkusativ.
+F Uhrzeit|Jahreszeit|Wo? Dativ|ohne + Akkusativ|Zeitpunkt in der Vergangenheit|mit + Dativ
+W Beschreibe dein Zimmer: Wo steht oder liegt was? (60 Wörter)
+U a5|Unir frases|Sätze verbinden|dass, weil, wenn, als, ob y el verbo al final|dass, weil, wenn, als, ob und das Verb am Ende
+# NNN|NNNNNN|NNNNNN|NNN
+G Der Nebensatz|Nach <b>dass, weil, wenn, als, ob, obwohl, seit, bevor …</b> steht das konjugierte Verb <b>am Ende</b>.
+G wenn oder als|<b>als</b>: einmal in der Vergangenheit (auch eine einmalige Phase). <b>wenn</b>: Gegenwart, Zukunft oder etwas, das sich wiederholt. Trick: Passt «jedes Mal, wenn», dann nimm <b>wenn</b>.
+G Indirekte Fragen|Das Fragewort wird zum Konnektor: Weißt du, <b>wo</b> der Bahnhof <b class="v">ist</b>? Bei Ja/Nein-Fragen: <b>ob</b>.
+C Einmal in der Vergangenheit.|Wiederholung: wenn.|Indirekte Ja/Nein-Frage.|Konjugiertes Verb am Ende.|Im Nebensatz bleibt das trennbare Verb zusammen.|dass = Konnektor.
+F Hilfsverb am Ende|am Ende|am Ende|einmal|ja/nein|Tatsache
+W Schreibe über deine Kindheit (60–80 Wörter). Benutze zweimal als und zweimal wenn.
+U a6|Adjetivos y comparaciones|Adjektive und Vergleiche|Terminaciones, Komparativ y Superlativ; ropa y colores|Endungen, Komparativ und Superlativ; Kleidung und Farben
+# DDDD|DDDDDD|DDDDDD|DDD
+G Die Grundidee|Fall und Genus zeigt man <b>einmal</b>. Zeigt sie schon der Artikel, bekommt das Adjektiv <b>-e/-en</b>. Sonst übernimmt das Adjektiv die Endung des Artikels.
+G Mit der/die/das|{T}
+G Mit ein/kein/mein|{T}
+G Vergleichen|<b>-er als</b>: größer als. <b>(genau)so … wie</b>: so groß wie. Superlativ mit <b>am -sten</b>: Er läuft am schnellsten. Vor dem Nomen <b>der/die/das -ste</b>: das schnellste Auto. Unregelmäßig: gut–besser–am besten, viel–mehr–am meisten, gern–lieber–am liebsten, hoch–höher–am höchsten.
+C Akk. maskulin: -en.|ein zeigt das Neutrum nicht: -es.|Dativ: -en.|Komparativ + als.|so … wie.|Adverbial: am -sten.
+F Plural mit die|Neutrum mit ein|mit Umlaut|Superlativ vor dem Nomen|unregelmäßig|Dativ
+W Beschreibe die Kleidung von zwei Personen und vergleiche sie (60 Wörter). Benutze Farben.
+U a7|Consejos y cortesía|Ratschläge und Höflichkeit|Reflexivos, imperativo, könnte y sollte|Reflexive Verben, Imperativ, könnte und sollte
+# AVKV|AAVKKP|AKVAVA|PKK
+G Reflexivpronomen|Akk: mich, dich, sich, uns, euch, sich. Dat: <b>mir, dir</b>, sich, uns, euch, sich. Nimm <b>mir/dir</b>, wenn es schon ein anderes Objekt gibt: Ich wasche <b>mich</b>. / Ich wasche <b>mir</b> die Hände.
+G Imperativ|du: ohne -st → <b>Komm!</b> (nimm, lies). ihr: <b>Kommt!</b> Sie: <b>Kommen Sie!</b> Mit bitte, doch oder mal klingt es freundlicher: Komm doch mal her!
+G Höflichkeit und Ratschläge|<b>Könnten Sie …?</b>, <b>Würden Sie …?</b>, <b>Ich hätte gern …</b> Ratschlag: <b>Du solltest</b> mehr schlafen.
+G werden|werden + Adjektiv oder Beruf = eine Veränderung: Ich <b>werde</b> müde. Sie <b>wird</b> Ingenieurin. ich werde, du wirst, er wird.
+C Es gibt ein Objekt (die Zähne): Dativ.|wir → uns.|du-Imperativ mit Wechsel e→i.|Ratschlag: solltest.|Ich hätte gern = höflicher Wunsch.|Zukunft: auf.
+F 3. Person|Konjunktiv II|es|du, Akk|unregelmäßiger Imperativ|Dativ, es gibt ein Objekt
+W Ein Freund ist immer müde. Gib ihm fünf Ratschläge mit solltest und Imperativ.
+U v1|Restaurante y compras|Restaurant und Einkaufen|Pedir, pagar, preguntar y devolver|Bestellen, bezahlen, fragen und umtauschen
+# KW|AWWW|KWWW|WD
+G Höflich bestellen|<b>Ich hätte gern …</b>, <b>Ich nehme …</b> (+ Akkusativ), <b>Könnten wir bitte bestellen?</b>, <b>Die Rechnung, bitte.</b> Beim Bezahlen fragt man dich: <b>Zusammen oder getrennt?</b>
+G Trinkgeld|Man nennt den Gesamtbetrag: «Achtzehn, bitte» oder sagt <b>«Stimmt so»</b> (der Rest ist Trinkgeld).
+C nehmen + Akkusativ.|Feste Formel.|Stimmt so = Der Rest ist für Sie.|umtauschen = gegen etwas anderes tauschen.
+F höflicher Wunsch|Infinitiv|Infinitiv|ohne Artikel
+W Schreibe eine Restaurantbewertung (60–80 Wörter): Essen, Service, Preis.
+U v2|Médico y farmacia|Arzt und Apotheke|Citas, síntomas y consejos|Termine, Symptome und Ratschläge
+# WWW|WPPA|WWWV|PW
+G Sagen, was wehtut|<b>Mein/e … tut weh</b> (Plural: tun weh), <b>Ich habe …schmerzen</b>, <b>Ich habe seit drei Tagen …</b>
+G In der Praxis|<b>Ich hätte gern einen Termin.</b> <b>Ich brauche eine Krankschreibung.</b> <b>Muss ich nüchtern kommen?</b> Arzt: Machen Sie bitte den Oberkörper frei. · Atmen Sie tief ein.
+G Notfälle|In Deutschland: <b>112</b> Rettungsdienst und Feuerwehr, <b>116117</b> ärztlicher Bereitschaftsdienst außerhalb der Sprechzeiten.
+C Plural: tun weh.|Es dauert noch an: seit + Dativ.|nach + Dativ.|sich erkälten, Akkusativ.
+F Singular|Nomen|Nomen|Präfix von einatmen
+W Schreibe deinem Lehrer eine E-Mail: Du bist krank und kannst nicht zum Unterricht kommen (50 Wörter).
+U v3|Aeropuerto, cine y amigos|Flughafen, Kino und Freunde|Viajar, quedar y hacer planes|Reisen, sich verabreden und Pläne machen
+# WW|NPPW|VWPV|NG
+G Vorschlagen, annehmen, ablehnen|<b>Wollen wir …?</b> · <b>Hast du Lust, … zu …?</b> · <b>Wie wäre es mit …?</b> (+ Dativ). Annehmen: <b>Gern! Das passt mir gut.</b> Ablehnen: <b>Leider kann ich nicht, weil …</b>
+G Am Flughafen|<b>Ich möchte einen Koffer aufgeben.</b> · <b>Mein Koffer ist nicht angekommen.</b> · <b>Von welchem Gate fliegen wir ab?</b>
+C Lust haben + zu.|Wie wäre es mit …?|in + Dativ.|Das Flugzeug landet, die Passagiere steigen aus.
+F Partizip II|Infinitiv|Wo? Dativ|Vorschlag
+W Lade einen Freund per Nachricht ein: was, wann, wo? (40–50 Wörter)
+U v4|Residencia, trámites y universidad|Wohnheim, Behörden und Uni|Vecinos, averías, oficinas y clases|Nachbarn, Reparaturen, Ämter und Vorlesungen
+# WW|WPDW|WAWW|WW
+G Bescheid sagen oder freundlich reklamieren|<b>Ich wollte Bescheid sagen, dass …</b> · <b>Könnten Sie bitte jemanden schicken?</b> · <b>Wäre es möglich, … zu …?</b>
+G Formell schreiben|Sehr geehrte Frau … / Sehr geehrter Herr … / Sehr geehrte Damen und Herren, … Mit freundlichen Grüßen. Schreib <b>Sie, Ihnen, Ihr</b> immer groß.
+C ein Formular ausfüllen.|Es dauert noch an: seit.|Feminin: geehrte.|Hier braucht man ein feminines Nomen.
+F nicht trennbar|Reflexivpronomen|Infinitiv|Dativ Plural
+W Formelle E-Mail an den Hausmeister: Die Heizung funktioniert seit drei Tagen nicht (60 Wörter).
+U v5|Trabajo en el sector eléctrico|Arbeit in der Energiebranche|Redes, renovables y entrevista de trabajo|Stromnetze, erneuerbare Energien und Vorstellungsgespräch
+# WX|XPPW|PPVP|WW
+G Über deine Erfahrung sprechen|<b>Ich habe drei Jahre bei … gearbeitet.</b> · <b>Zu meinen Aufgaben gehörte …</b> · <b>Ich bin für … verantwortlich.</b> · <b>Ich interessiere mich für …</b> (+ Akk)
+G Einen Prozess beschreiben|Man benutzt das Passiv (Thema Gesellschaft): Der Strom <b class="v">wird</b> ins Netz <b class="v">eingespeist</b>.
+C Passiv: Partizip II von einspeisen.|sich interessieren für + Akk.|verantwortlich für + Akk.|Stromausfall = Es gibt keinen Strom.
+F Erfahrung in + Dativ|Firma|Präsens|sich bewerben um/auf + Akk
+W Stell dich für eine Werkstudentenstelle vor (80–100 Wörter): Studium, Erfahrung, Motivation.
+U c1|Viajes y vacaciones|Reisen und Urlaub|Planes, tren y hotel; weil/da, obwohl, zu + Infinitiv|Reisepläne, Bahn und Hotel; weil/da, obwohl, zu + Infinitiv
+# SSSNNNN|NNNNNVNVSS|NNNNNNNNSV|SNNNNN
+G Grundlage: Das Verb steht auf Position 2|<p>Im Hauptsatz steht das konjugierte Verb <b>immer auf Position 2</b>. Auf Position 1 steht das Subjekt oder ein anderer Satzteil; dann kommt das Subjekt nach dem Verb (Inversion).</p><p class="s"><b>und, aber, oder, denn, sondern</b> stehen auf Position 0 und verschieben das Verb nicht. → Ich bleibe hier, denn ich <b class="v">habe</b> kein Geld.</p>
+G Grundlage: die Satzklammer|<p>Gibt es zwei Verbteile, steht der konjugierte auf Position 2 und der andere <b>am Ende</b>.</p>
+G Grundlage: Reihenfolge der Angaben|<p>Übliche (nicht feste) Reihenfolge: <b>Te-Ka-Mo-Lo</b>: temporal (wann), kausal (warum), modal (wie), lokal (wo).</p><p class="s">Ich fahre <i>im Juli</i> <i>wegen der Sonne</i> <i>mit dem Zug</i> <i>nach Italien</i>.</p><p>Bei zwei Objekten: zwei Nomen → Dativ vor Akkusativ (<i>Ich zeige dem Gast das Zimmer.</i>). Ist der Akkusativ ein Pronomen, steht er zuerst (<i>Ich zeige es dem Gast.</i>).</p>
+G weil / da: der Grund|<p>Beide leiten einen Nebensatz ein: Das konjugierte Verb steht <b>am Ende</b>. <b>da</b> nennt oft einen schon bekannten Grund, ist eher schriftlich und steht oft am Anfang.</p><p>Auf <i>Warum?</i> antwortet man mit <b>weil</b>.</p><p class="s">Steht der Nebensatz zuerst, besetzt er Position 1 und der Hauptsatz beginnt mit dem Verb: …, <b class="v">bleibe</b> ich.</p>
+G obwohl: der Gegensatz|<p>Etwas ist anders als erwartet. Auch hier steht das Verb am Ende. Mit <b>trotzdem</b> beginnt ein Hauptsatz mit Inversion.</p>
+G Infinitiv mit zu|<p>Er steht am Ende, nach bestimmten Verben (<i>versuchen, vergessen, anfangen, planen, hoffen, vorhaben</i>), nach <i>Lust/Zeit haben</i> und nach <i>Es ist schön/wichtig …</i></p><p>Trennbare Verben: <b>zu</b> steht in der Mitte: <i>anzurufen, einzupacken</i>.</p><p><b>Ohne zu:</b> bei Modalverben (<i>können, müssen, wollen …</i>) und normalerweise bei <i>gehen, sehen, hören, lassen</i>.</p>
+G Für mehr: um … zu und zu mit Perfekt|<p><b>um … zu</b> = Ziel (gleiches Subjekt): <i>Ich spare, um nach Peru zu fliegen.</i></p><p>Infinitiv Perfekt: <i>Ich freue mich, dich getroffen zu haben.</i></p>
+C bin steht am Ende: Nebensatz mit weil.|Das Verb steht auf Position 2: denn (Position 0).|Gegensatz mit Verb am Ende.|Direkt danach kommt das Verb: trotzdem.|Lust haben + zu.|Modalverb: ohne zu.|Trennbar: an-zu-rufen.|gehen + Infinitiv, ohne zu.|Position 1 ist besetzt: Verb, dann Subjekt.|Der Nebensatz ist Position 1.
+F 3. Person|Präsens|Präsens|Hauptsatz|zwei Wörter|zwei Wörter|trennbar|trennbar|Inversion|Perfekt von ankommen
+W Postkarte aus dem Urlaub (30–40 Wörter): Wo bist du, wie ist das Wetter, was machst du?
+W Eine Urlaubsgeschichte (80 Wörter): eine Reise, auf der etwas schiefgegangen ist. Benutze weil, obwohl und die Vergangenheit.
+W Blogeintrag (80 Wörter): Welche Art von Urlaub gefällt dir am besten und warum? Benutze zwei Sätze mit zu + Infinitiv.
+W Formelle E-Mail an eine Jugendherberge: Frage nach Zimmer, Preis, Frühstück und Stornierung.
+W Mit dem Flugzeug oder mit dem Zug reisen? Nenne Argumente dafür und dagegen (120 Wörter).
+U c2|Tecnología y reclamaciones|Technik und Reklamation|Aparatos, publicidad; lassen, consecuencias, Genitiv, wegen/trotz|Geräte, Werbung; lassen, Folgen, Genitiv, wegen/trotz
+# VNAP|VNNAPP|VANDPV|VNP
+G lassen: beauftragen oder erlauben|<b>lassen + Infinitiv</b> (ohne zu). 1) Jemand macht es für dich: Ich lasse mein Handy reparieren. 2) Erlauben: Sie lässt ihn fahren. 3) Aufhören: Lass das! Formen: ich lasse, du lässt, er lässt.
+G Folgen ausdrücken|<b>deshalb, deswegen, darum, daher</b> leiten einen Hauptsatz ein: Sie stehen auf Position 1, danach kommt die <b>Inversion</b>. <b>sodass</b> und <b>so … dass</b>: Verb am Ende.
+G Genitiv|Besitz oder Zugehörigkeit. m/n: <b>des</b> + Nomen mit <b>-(e)s</b>: des Gerät<b>s</b>. f/Pl: <b>der</b>: der Firma. Adjektiv: immer <b>-en</b>. Beim Sprechen oft <b>von + Dativ</b>.
+G wegen und trotz|<b>wegen</b> nennt den Grund, <b>trotz</b> den Gegensatz. Beide mit Genitiv. Beim Sprechen hört man auch wegen + Dativ. Vergleiche: wegen des Regens = <b>weil</b> es regnet; trotz des Regens = <b>obwohl</b> es regnet.
+C Jemand anders macht es: lassen.|deshalb + Verb.|so … dass.|Genitiv Neutrum.|Gegensatz + Nomen: trotz.|Grund + Nomen: wegen.
+F 3. Person|Genitiv maskulin|Verb am Ende|Genitiv: Adjektiv auf -en|Genitiv feminin|Ersatzinfinitiv: nicht gelassen
+W Reklamation per E-Mail (80 Wörter): Du hast online Kopfhörer gekauft und sie funktionieren nicht. Erkläre das Problem und was du möchtest.
+W Kommentar: Beeinflusst Werbung, was du kaufst? Benutze deshalb, sodass und trotz (80 Wörter).
+U c3|Cambios en la vida|Veränderungen im Leben|Mudanzas, decisiones, suerte; Präteritum y expresiones de tiempo|Umzug, Entscheidungen, Glück; Präteritum und Zeitangaben
+# VVVPP|VVPPPV|VVVVPP|PPN
+G Präteritum|Vergangenheit der Schriftsprache: Nachrichten, Märchen, Berichte. Regelmäßig: Stamm + <b>-te</b>: ich machte, du machtest, er machte, wir machten. Unregelmäßig: anderer Vokal, ich/er <b>ohne Endung</b>: ich ging, er kam.
+G Mischverben|Anderer Vokal und -te: denken–<b>dachte</b>, bringen–<b>brachte</b>, kennen–<b>kannte</b>, wissen–<b>wusste</b>, nennen–<b>nannte</b>, rennen–<b>rannte</b>.
+G Die häufigsten Verben|gehen–ging, kommen–kam, sehen–sah, geben–gab, nehmen–nahm, finden–fand, bleiben–blieb, schreiben–schrieb, sprechen–sprach, fahren–fuhr, werden–wurde, lassen–ließ, stehen–stand, beginnen–begann. Die ganze Liste steht in den Tabellen.
+G Zeit mit Dativ|<b>vor</b> einem Jahr, <b>nach</b> der Schule, <b>seit</b> dem Umzug, <b>ab</b> nächstem Montag, <b>bei</b> der Arbeit, <b>zu</b> dieser Zeit.
+G Zeit mit Genitiv|<b>während</b> des Studiums, <b>innerhalb</b> eines Jahres, <b>außerhalb</b> der Öffnungszeiten.
+C Unregelmäßig: kam, ohne Endung.|wissen–wusste.|während + Genitiv: in dieser Zeit.|seit + Dativ.|Genitiv feminin.|denken–dachte.
+F regelmäßig|regelmäßig|unregelmäßig|unregelmäßig|Dativ Neutrum|Genitiv feminin
+W Erzähle im Präteritum von einer großen Veränderung in deinem Leben (80–100 Wörter). Benutze vor, seit und während.
+W Beschreibe einen Gegenstand, der dir viel bedeutet, und erzähle seine Geschichte (80 Wörter).
+U c4|Buscar trabajo|Arbeit und Bewerbung|Solicitudes y entrevistas; Konjunktiv II, darauf/worauf|Bewerbung und Vorstellungsgespräch; Konjunktiv II, darauf/worauf
+# KKPP|KKPPPK|KKPPPK|KPK
+G Konjunktiv II|Irreales, Wünsche und Höflichkeit. Fast alle Verben: <b>würde + Infinitiv</b>. Eigene Formen: <b>wäre, hätte, könnte, müsste, dürfte, sollte, wollte, wüsste, käme, ginge</b>.
+G Irreale Bedingungen|wenn + Konjunktiv II in <b>beiden</b> Teilen. Man kann wenn weglassen und mit dem Verb beginnen.
+G Verben mit Präposition|Sachen: <b>da(r)-</b> + Präposition. Personen: Präposition + Pronomen. Fragen: <b>wo(r)-</b> oder Präposition + wen/wem. Worauf wartest du? – Auf den Bus. Ich warte <b>darauf</b>. / Auf wen wartest du? – Auf Eva. Ich warte <b>auf sie</b>.
+G da(r)- kündigt einen Satz an|Ich freue mich <b>darauf</b>, dass du kommst. Ich freue mich <b>darauf</b>, dich <b>zu sehen</b>. (zu bei gleichem Subjekt)
+C sein → wäre.|Feste Formel für Ratschläge.|Sache: wofür.|Person: Präposition + Pronomen.|sich freuen über: Es ist schon passiert.|Höflichkeit: könnten.
+F Konjunktiv II|würde + Infinitiv|denken an, Sache|sich entschuldigen für|+ Akkusativ|irreal
+W Schreibe ein kurzes Anschreiben für eine Werkstudentenstelle bei einem Netzbetreiber (100 Wörter).
+W «Wenn ich im Lotto gewinnen würde …» Schreibe 80 Wörter mit mindestens fünf Formen im Konjunktiv II.
+U c5|Medio ambiente y tiempo|Umwelt und Wetter|Reciclar, ahorrar, el clima; comparativos, damit, um … zu|Müll, Energiesparen, Wetter; Vergleiche, damit, um … zu
+# DDNW|DDDNND|DDNNDN|NDN
+G Komparativ vor dem Nomen|Adjektiv + <b>-er</b> + <b>normale Endung</b>: ein kleiner<b>es</b> Auto, eine besser<b>e</b> Idee, mit einem größer<b>en</b> Haus. Ausnahme: <b>mehr</b> und <b>weniger</b> dekliniert man nicht.
+G Superlativ vor dem Nomen|<b>der/die/das</b> + Adjektiv + <b>-(e)st</b> + Endung: das billigst<b>e</b> Produkt, mit dem schnellst<b>en</b> Zug.
+G Ziele: damit und um … zu|<b>um … zu</b> bei gleichem Subjekt. <b>damit</b> bei verschiedenen Subjekten (geht auch bei gleichem). Mit damit benutzt man kein wollen.
+G Das Wetter|Es <b>regnet / schneit / ist bewölkt / ist windig</b>. Es <b>gibt</b> ein Gewitter. Morgen <b>soll</b> es sonnig werden.
+C Neutrum mit ein: -er + -es.|Feminin Akk: -e.|Mit Artikel: -ste.|Gleiches Subjekt mit zu: um.|Verschiedene Subjekte: damit.|weniger dekliniert man nicht.
+F feminin Akk|unregelmäßig|gleiches Subjekt, mit zu|verschiedene Subjekte|Dativ|statt … zu
+W Forum: Was tust du für die Umwelt? Gib drei Tipps mit um … zu oder damit (80 Wörter).
+W Erneuerbare Energien oder Komfort? Äußere deine Meinung zur Energiewende in Deutschland und Peru (120 Wörter).
+U c6|Planes y futuro|Pläne und Zukunft|Propósitos y pronósticos; Futur I, n-Deklination, relativos|Vorsätze und Prognosen; Futur I, n-Deklination, Relativsätze
+# VANN|VANNNN|VANNNA|VNN
+G Futur I|<b>werden + Infinitiv</b>. Für Prognosen, Versprechen und Vermutungen. Bei konkreten Plänen reicht das Präsens: Morgen <b>fahre</b> ich nach Köln.
+G n-Deklination|Manche maskulinen Nomen haben überall <b>-(e)n</b>, außer im Nominativ Singular: der Kollege → den Kolleg<b>en</b>; der Herr → Herr<b>n</b>; der Mensch, der Student, der Nachbar, der Kunde, der Junge, der Polizist, der Name (Gen. des Name<b>ns</b>).
+G Relativsätze: Nominativ und Akkusativ|Das Relativpronomen hat das Genus des Nomens und den <b>Fall seiner Funktion</b> im Relativsatz. Das Verb steht am Ende.
+G Relativsätze: Dativ und Präposition|Dativ: <b>dem, der, dem, denen</b>. Die Präposition steht <b>vor</b> dem Relativpronomen.
+C Prognose: werden + Infinitiv, 3. Person.|n-Deklination, Akk.|vertrauen + Dativ.|Wo? Dativ feminin.|Dativ Plural: denen.|Akk maskulin.
+F Futur I|n-Deklination|Neutrum Akk|warten auf + Akk|gehören + Dativ|n-Deklination
+W Deine Vorsätze und Pläne für das nächste Jahr (80–100 Wörter). Benutze Futur I und zwei Relativsätze.
+W Wie sieht die Energieversorgung 2050 aus? Schreibe deine Prognose (120 Wörter).
+U c7|Amistad y conflictos|Freundschaft und Konflikte|Relaciones y discusiones; Plusquamperfekt, bevor, nachdem, bis|Beziehungen und Streit; Plusquamperfekt, bevor, nachdem, bis
+# VNNNW|VNNNPN|VVVNPN|NNN
+G Plusquamperfekt|Die Vergangenheit vor der Vergangenheit: <b>hatte/war + Partizip II</b>.
+G nachdem|Der Nebensatz passiert <b>zuerst</b>. Kombination: nachdem + Plusquamperfekt → Präteritum; nachdem + Perfekt → Präsens.
+G Weitere temporale Konnektoren|<b>bevor</b> (etwas passiert danach), <b>bis</b> (Endpunkt), <b>seit/seitdem</b> (Anfangspunkt), <b>während</b> (gleichzeitig). Bei allen steht das Verb am Ende.
+G Konnektor oder Präposition|<b>bevor</b> + Satz / <b>vor</b> + Dativ. <b>nachdem</b> + Satz / <b>nach</b> + Dativ. <b>während</b> geht für beides: während er schläft / während der Nacht.
+G Modalpartikeln|Sie verändern den Ton: <b>doch</b> (einladen oder widersprechen), <b>ja</b> (schon bekannt), <b>mal</b> (freundlicher), <b>denn</b> (Interesse, in Fragen), <b>eben/halt</b> (Es ist so).
+C ankommen + sein, Plusquamperfekt.|Satz mit Verb: bevor.|Endpunkt: bis.|Anfangspunkt: seitdem.|Nomen: nach + Dativ.|gleichzeitig.
+F Plusquamperfekt|Plusquamperfekt|Partizip II|Endpunkt|Präposition|trennbares Verb zusammen
+W Erzähle, wie du einen guten Freund kennengelernt hast (80–100 Wörter). Benutze nachdem, bevor und seitdem.
+W Schreibe einer Freundin nach einem Streit eine Entschuldigung (50–60 Wörter).
+U c8|Cuerpo, mente y memoria|Körper, Geist und Gedächtnis|Hospital, música, aprender; brauchen + zu, conectores dobles|Krankenhaus, Musik, Lernen; brauchen + zu, zweiteilige Konnektoren
+# VAN|VANNNA|VNNAAP|VNA
+G nicht brauchen … zu|= nicht müssen (Es ist nicht nötig). Nur mit <b>nicht, kein oder nur</b> und mit <b>zu</b>.
+G Reflexivpronomen im Akkusativ oder Dativ|Ohne anderes Objekt → Akk: Ich wasche <b>mich</b>. Mit Akkusativobjekt → Dativ: Ich wasche <b>mir</b> die Haare. Immer Dativ: sich etwas <b>merken, vorstellen, überlegen, leisten, wünschen</b>.
+G Zweiteilige Konnektoren|<b>sowohl … als auch</b> beides · <b>nicht nur …, sondern auch</b> beides, betont · <b>entweder … oder</b> eins von beiden · <b>weder … noch</b> keins von beiden · <b>zwar …, aber</b> Einschränkung.
+C brauchen + zu.|sich etwas merken: Dativ.|sowohl … als auch.|weder … noch.|zwar … aber.|Ohne Akk-Objekt: mich.
+F brauchen + zu|entweder … oder|nicht nur … sondern auch|Dativ|Es gibt ein Objekt|warnen vor + Dativ
+W Gib einem Freund Tipps zum Deutschlernen (80 Wörter). Benutze brauchen + zu und zwei zweiteilige Konnektoren.
+W Beschreibe einen Ort, an dem du dich wohlfühlst: Was siehst, hörst und riechst du? (80 Wörter)
+U c9|Arte y cultura|Kunst und Kultur|Museo y teatro; posición de nicht, adjetivos sin artículo|Museum und Theater; Stellung von nicht, Adjektive ohne Artikel
+# GGDWG|GGGDDDG|DDGGDDGGG|GGD
+G nicht verneint den ganzen Satz|Es steht möglichst weit hinten, aber <b>vor</b> dem zweiten Verbteil, vor Adjektiven und vor Ergänzungen mit Präposition oder Ort.
+G nicht verneint einen Satzteil|Es steht direkt <b>vor</b> dem verneinten Teil, oft mit sondern: Ich komme <b>nicht heute</b>, sondern morgen.
+G Adjektive ohne Artikel|Das Adjektiv bekommt die Endung des Artikels: {T}Nach viele, einige, wenige, mehrere und Zahlen: wie ohne Artikel (viele alt<b>e</b> Bilder).
+G Nachfragen|<b>Habe ich richtig verstanden, dass …?</b> · <b>Was meinen Sie damit?</b> · <b>Könnten Sie das noch einmal erklären?</b>
+G Genauer verneinen|<b>noch nicht / noch kein</b>: aber vielleicht später · <b>nicht mehr / kein … mehr</b>: früher ja, jetzt nein · <b>nie</b>: zu keiner Zeit · <b>niemand</b>: keine Person · <b>nichts</b>: keine Sache · <b>gar nicht / überhaupt nicht</b>: stark betont. Im Deutschen gibt es <b>keine doppelte Verneinung</b>: Ich sehe <b>niemanden</b>.
+C nicht steht vor dem Partizip.|nicht steht vor dem Adjektiv.|Vor der Ergänzung mit Präposition.|Dativ Plural.|Akk maskulin.|Zahl ohne Artikel: Nom Plural -e.|nicht mehr = früher ja, jetzt nein.
+F Plural ohne Artikel|Dativ|Korrektur|nicht «kein»|feminin Akk|Dativ Plural|noch …|Geld, ohne Artikel|etwas → …
+W Beschreibe ein Bild oder Foto (80 Wörter): Vordergrund, Hintergrund, Farben und deine Meinung.
+W Schreibe eine Anzeige (40–50 Wörter) mit Adjektiven ohne Artikel.
+U c10|Sociedad y compromiso|Gesellschaft und Engagement|Proyectos sociales y Europa; la pasiva|Soziale Projekte und Europa; das Passiv
+# XXXX|XXXXXX|XXXXXX|XXX
+G Passiv: werden + Partizip II|Wichtig ist die Handlung, nicht die Person. Das Akkusativobjekt wird zum Subjekt.
+G Achtung: worden|Im Perfekt Passiv heißt es <b>worden</b>, nicht geworden: Der Brief <b>ist geschickt worden</b>. Aber: Er ist Arzt <b>geworden</b> (Vollverb).
+G Passiv mit Modalverb|Modalverb + Partizip II + <b>werden</b>.
+G Von wem?|<b>von</b> + Dativ: Person oder Institution. <b>durch</b> + Akkusativ: Mittel oder Ursache. Häufige Alternative: <b>man</b>. Man baut das Haus = Das Haus wird gebaut.
+C Präteritum Passiv, Singular.|Perfekt Passiv: worden.|Modalverb + Partizip + werden.|Personen: von + Dativ.|3. Person Singular.|Vollverb: geworden.
+F Partizip II|Partizip II|Plural|Perfekt Passiv|Ursache|Plural
+W Stell ein soziales Projekt vor (80–100 Wörter). Benutze mindestens viermal das Passiv.
+W Beschreibe einen Prozess Schritt für Schritt im Passiv: Wie wird ein Sauerteigbrot gemacht? (80 Wörter)
+U c11|Ciudad y campo|Stadt und Land|Barrios y tráfico; einer/keins, etwas Neues, was y wo|Stadtteile und Verkehr; einer/keins, etwas Neues, was und wo
+# AADN|AADNDA|AADNNA|NNA
+G Artikelwörter als Pronomen|Ohne Nomen bekommen <b>ein-, kein-, mein-</b> die volle Endung: m <b>einer</b>, n <b>eins</b>, f <b>eine</b>, Pl <b>welche</b>. Hast du einen Stift? – Ja, ich habe <b>einen</b>. Ist das dein Buch? – Ja, das ist <b>meins</b>.
+G irgend-|Unbestimmt: <b>irgendein(e)</b>, Plural <b>irgendwelche</b>; auch irgendwo, irgendwann, irgendwie, irgendjemand, irgendetwas.
+G Adjektive als Nomen|Großschreibung und Adjektivendung: <b>der Bekannte, ein Bekannter, die Bekannte, die Bekannten</b>. Neutrum: <b>das Gute</b>, etwas <b>Neues</b>, nichts <b>Besonderes</b>, viel <b>Interessantes</b>, alles <b>Gute</b>.
+G Relativsätze mit was und wo|<b>was</b> nach alles, etwas, nichts, vieles, das, nach dem Superlativ im Neutrum oder für einen ganzen Satz. <b>wo</b> bei Orten.
+C Neutrum als Pronomen: keins.|Maskulin Nominativ: einer.|nichts + Adjektiv im Neutrum, großgeschrieben.|Superlativ im Neutrum: was.|ein + maskulin: -er.|Plural: irgendwelche.
+F Plural|maskulin Nom|großgeschrieben|auch möglich: in der|nach alles|Pronomen
+W Vergleiche das Leben in Frankfurt und Lima (100 Wörter): Vorteile, Nachteile und deine Meinung.
+W Dieselbe Nachricht an zwei Personen: Lade einen Freund und deine Lehrerin zu einem Stadtrundgang ein (40 + 40 Wörter).
+U c12|Dinero y banco|Geld und Bank|Cuenta, tarjeta, opiniones; je … desto, participios|Konto, Karte, Meinungen; je … desto, Partizipien
+# NXXXW|NNXXWX|NXXWWW|NVX
+G je … desto / umso|<b>je</b> + Komparativ + Verb am <b>Ende</b>, <b>desto/umso</b> + Komparativ + <b>Verb</b> + Subjekt.
+G Partizip II als Adjektiv|Passiv oder abgeschlossen, mit Adjektivendung: das <b>bezahlte</b> Geld, ein <b>geöffnetes</b> Fenster.
+G Partizip I als Adjektiv|Infinitiv + <b>-d</b> + Endung: Es passiert gerade. steigen → die <b>steigenden</b> Preise; ein <b>schlafendes</b> Kind.
+G Vom Partizip zum Relativsatz|die <b>steigenden</b> Preise = die Preise, die steigen. · das <b>gestohlene</b> Fahrrad = das Fahrrad, das gestohlen wurde.
+G Zu Wort kommen|<b>Darf ich dazu etwas sagen?</b> · <b>Einen Moment bitte, ich möchte den Satz noch beenden.</b> · <b>Da bin ich anderer Meinung.</b>
+C desto + Komparativ + Verb.|Im Teil mit je steht das Verb am Ende.|Partizip I mit Artikel im Plural: -en.|Partizip II: Die Karte wurde gesperrt.|einzahlen = Geld aufs Konto bringen.|Er bellt gerade: Partizip I.
+F feste Formel|Neutrum mit das|Neutrum mit ein|formeller Imperativ|Infinitiv|Infinitiv
+W Macht Geld glücklich? Schreibe deine Meinung mit Argumenten (100 Wörter). Benutze zweimal je … desto.
+W E-Mail an die Bank: Du hast deine Karte verloren. Erkläre wann, wo und was du brauchst (80 Wörter).
+U p1|Pasiva avanzada|Passiv für Fortgeschrittene|Zustandspassiv y alternativas a la pasiva|Zustandspassiv und Passiversatz
+# XXX|XXXX|XXXX|XX
+G Vorgang oder Zustand|<b>werden</b> + Partizip = Handlung (Vorgangspassiv). <b>sein</b> + Partizip = Ergebnis (Zustandspassiv).
+G Alternativen zum Passiv mit Modalverb|<b>sein + zu + Infinitiv</b>: Das ist leicht <b>zu lösen</b>. · <b>sich lassen + Infinitiv</b>: Das <b>lässt sich</b> leicht lösen. · <b>-bar</b>: Das ist <b>lösbar</b>.
+G Passiv ohne Subjekt|Gibt es kein Akkusativobjekt, steht <b>es</b> oder ein anderer Satzteil auf Position 1: <b>Es wurde</b> viel gelacht. / Gestern <b>wurde</b> viel gelacht.
+C Zustand: sein.|sich lassen + Infinitiv ohne zu.|sein + zu + Infinitiv.|Passiv ohne Subjekt.
+F sein + zu|lesbar|3. Person|Partizip II
+W Beschreibe ein technisches Problem und mögliche Lösungen (120 Wörter). Benutze drei Alternativen zum Passiv.
+U p2|Lo que habría pasado|Was wäre gewesen, wenn …|Konjunktiv II del pasado, reproches y als ob|Konjunktiv II der Vergangenheit, Vorwürfe und als ob
+# KKKK|KKKK|KKKK|KK
+G Form|<b>hätte/wäre + Partizip II</b> für alle Vergangenheitsformen.
+G Irreale Bedingung in der Vergangenheit|Wenn ich das gewusst <b>hätte</b>, <b>wäre</b> ich nicht gekommen.
+G Mit Modalverb|hätte + Infinitiv + Modalverb im Infinitiv: Du <b>hättest</b> früher <b>anfangen sollen</b> (Vorwurf oder später Ratschlag).
+G Wünsche und Vergleiche|<b>Wenn ich doch nur … hätte!</b> · <b>als ob</b> + Konjunktiv II: Er tut so, als ob er alles wüsste.
+C wissen mit haben.|hätte + Infinitiv + sollen.|als ob + Konjunktiv II.|beinahe + Konjunktiv II der Vergangenheit.
+F irreale Vergangenheit|sein|doppelter Infinitiv|Zustandswechsel
+W Schreibe über eine Entscheidung, die du heute anders treffen würdest (120 Wörter).
+U p3|Noticias y estilo indirecto|Nachrichten und indirekte Rede|Konjunktiv I y citar fuentes|Konjunktiv I und Quellen nennen
+# KKKP|KKKP|KKKK|KK
+G Form und Gebrauch|Man gibt fremde Worte wieder, vor allem in der Presse. Am häufigsten ist die 3. Person: er <b>sei, habe, werde, könne, komme, gehe, wisse</b> (Infinitivstamm + -e).
+G Wenn die Form wie der Indikativ aussieht|Dann nimmt man den <b>Konjunktiv II</b>: sie <s>haben</s> → sie <b>hätten</b>. Er sagt, sie <b>kämen</b> später.
+G Vergangenheit, Fragen und Aufforderungen|Vergangenheit: er <b>habe</b> gearbeitet, er <b>sei</b> gegangen. Frage: Er fragt, <b>ob</b> … / <b>wann</b> … Aufforderung: Er sagt, ich <b>solle</b> warten.
+G Quellen nennen|<b>laut</b> dem Bericht · <b>nach Angaben</b> der Polizei · <b>… zufolge</b>: Einer Studie zufolge …
+C Konjunktiv I von sein.|Vergangenheit: habe + Partizip.|Der Plural sieht wie der Indikativ aus: Konjunktiv II.|laut + Dativ, vorangestellt.
+F Konjunktiv I|ja/nein|indirekte Aufforderung|Vergangenheit
+W Fasse eine Nachricht, die du heute gelesen hast, in indirekter Rede zusammen (100 Wörter).
+U p4|Textos académicos|Wissenschaftliche Texte|Estilo nominal, participios y expresiones fijas|Nominalstil, Partizipien und feste Verbindungen
+# XWW|WWXW|WPAX|XW
+G Erweitertes Partizip|Zwischen Artikel und Nomen passt ein ganzer Satz. Lies <b>vom Nomen aus rückwärts</b>: die <u>von der Regierung beschlossenen</u> Maßnahmen = die Maßnahmen, die von der Regierung beschlossen wurden.
+G Vom Verb zum Nomen|weil die Preise steigen → <b>wegen des Anstiegs</b> der Preise. · bevor man baut → <b>vor dem Bau</b>. · obwohl es Probleme gibt → <b>trotz der Probleme</b>. · um zu verbessern → <b>zur Verbesserung</b>.
+G Nomen-Verb-Verbindungen|eine Entscheidung <b>treffen</b> · in Frage <b>stellen</b> · zur Verfügung <b>stehen</b> · eine Rolle <b>spielen</b> · Einfluss <b>nehmen auf</b> · Kritik <b>üben an</b>.
+C Feste Verbindung.|zur Verfügung stehen.|Partizip II mit passiver Bedeutung.|Ziel mit Nomen: zu + der.
+F feste Verbindung|nach + Dativ|Genitiv -s|Partizip II, Plural
+W Schreibe die Zusammenfassung eines Laborberichts im Nominalstil (120 Wörter).
+U p5|Argumentar y debatir|Argumentieren und diskutieren|Conectores precisos: indem, sofern, dennoch, einerseits|Genaue Konnektoren: indem, sofern, dennoch, einerseits
+# NNW|NNNN|NNNN|NN
+G Nebensatz-Konnektoren (Verb am Ende)|<b>indem</b> und <b>dadurch, dass</b>: Mittel · <b>sofern/falls</b>: Bedingung · <b>während/wohingegen</b>: Gegensatz · <b>ohne dass</b> / <b>ohne … zu</b>: Etwas fehlt · <b>anstatt dass</b> / <b>statt … zu</b>: Alternative.
+G Adverbien (Inversion)|<b>dennoch</b> Gegensatz · <b>infolgedessen</b> Folge · <b>allerdings</b> Einschränkung · <b>stattdessen</b> Alternative · <b>dagegen/hingegen</b> Vergleich · <b>außerdem/zudem</b> Ergänzung.
+G Schriftlich argumentieren|<b>Einerseits …, andererseits …</b> · <b>Ein weiterer Aspekt ist …</b> · <b>Zusammenfassend lässt sich sagen, dass …</b>
+C Mittel: indem.|Bedingung: falls.|Inversion: dennoch.|ohne … zu.
+F festes Paar|statt … zu|Bedingung|Inversion
+W Erörterung: Sollte man nur vier Tage pro Woche arbeiten? (150 Wörter, Pro, Contra und Fazit)
+U p6|Suposiciones y giros|Vermutungen und Redewendungen|Modales subjetivos y expresiones coloquiales|Subjektive Modalverben und Umgangssprache
+# VVW|VVVW|VVWW|VV
+G Grade der Sicherheit|<b>muss</b> fast sicher · <b>müsste/dürfte</b> sehr wahrscheinlich · <b>könnte/kann</b> möglich · <b>kann nicht</b> unmöglich. Vergangenheit: Modalverb + Partizip + haben/sein: Er <b>muss</b> krank <b>gewesen sein</b>.
+G sollen und wollen: Was andere sagen|<b>soll</b> = Man sagt das: Er <b>soll</b> sehr reich sein. <b>will</b> = Er behauptet es über sich selbst: Er <b>will</b> nichts gesehen haben.
+G Häufige Redewendungen|die Daumen drücken = Glück wünschen · Ich verstehe nur Bahnhof = Ich verstehe nichts · auf dem Schlauch stehen = etwas nicht begreifen · Schwein haben = Glück haben · Das ist mir Wurst = Das ist mir egal.
+C Möglichkeit: könnte.|Gerücht: sollen.|Er behauptet es über sich selbst: wollen.|Falscher Freund: vielleicht.
+F sehr wahrscheinlich|Vergangenheit|Glückwunsch|Ich verstehe nichts
+W Schau aus dem Fenster und erfinde, was die Leute machen und warum (120 Wörter). Benutze vier subjektive Modalverben.
+U x1|Goethe-Zertifikat B1|Goethe-Zertifikat B1|Leer, escuchar, escribir y hablar en el examen|Lesen, Hören, Schreiben und Sprechen in der Prüfung
+# WWWWWW|SVPW|WDAV|SN
+G Die Prüfung auf einen Blick|Vier Module: <b>Lesen</b> 65 Min. · <b>Hören</b> ca. 40 Min. · <b>Schreiben</b> 60 Min. · <b>Sprechen</b> ca. 15 Min., meist zu zweit. Man kann die Module einzeln machen. Prüfe vor der Anmeldung die aktuellen Bedingungen auf goethe.de.
+G Schreiben|Drei Teile: persönliche E-Mail, Meinung im Forum und formelle E-Mail. Kontrolliere vor der Abgabe: Verbposition, Großschreibung, alle Inhaltspunkte, Anrede und Gruß.
+G Sprechen|Drei Teile: gemeinsam etwas planen, ein Thema präsentieren und über die Präsentation sprechen.
+G Redemittel: Meinung|<b>Meiner Meinung nach</b> + Verb … · <b>Ich bin der Meinung, dass …</b> · <b>Ich sehe das anders.</b> · <b>Da hast du recht.</b>
+G Redemittel: planen|<b>Ich schlage vor, dass …</b> · <b>Was hältst du davon, wenn …?</b> · <b>Einverstanden!</b> · <b>Wer kümmert sich um …?</b>
+G Redemittel: präsentieren|<b>Ich möchte über … sprechen.</b> · <b>Zuerst …, dann …, zum Schluss …</b> · <b>In meinem Heimatland …</b> · <b>Vielen Dank für Ihre Aufmerksamkeit.</b>
+C Position 2: Verb.|vorschlagen ist trennbar.|halten von.|Feste Formel.
+F Genitiv: der Meinung sein|formelle Anrede|zustimmen + Dativ|3. Person
+W Teil 1, persönliche E-Mail (ca. 80 Wörter): Erzähle einem Freund von deiner Feier, begründe, was besonders gut war, und schlage ein Treffen vor.
+W Teil 2, Forum (ca. 80 Wörter): «Sollten öffentliche Verkehrsmittel kostenlos sein?» Äußere deine Meinung.
+W Teil 3, formelle E-Mail (ca. 40 Wörter): Du kannst nicht zum Termin mit deiner Lehrerin kommen. Entschuldige dich und bitte um einen neuen Termin.
