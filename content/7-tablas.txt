@@ -1,0 +1,158 @@
+# Conectores y posición del verbo
+Tipo|Conectores|Verbo
+Posición 0|und, aber, oder, denn, sondern|2.º, orden normal
+Adverbio (inversión)|deshalb, trotzdem, dann, danach, außerdem, sonst, dennoch|justo después
+Subordinante|weil, da, dass, ob, wenn, als, obwohl, damit, bevor, nachdem, bis, seit, während, sodass, falls, indem|al final
+Con zu|um … zu, ohne … zu, statt … zu|zu + infinitivo al final
+Doble|entweder … oder, weder … noch, sowohl … als auch, zwar … aber, je … desto|según la parte
+# Pronombres personales
+Nom|Akk|Dat|Reflexivo Akk / Dat
+ich|mich|mir|mich / mir
+du|dich|dir|dich / dir
+er|ihn|ihm|sich
+sie|sie|ihr|sich
+es|es|ihm|sich
+wir|uns|uns|uns
+ihr|euch|euch|euch
+sie / Sie|sie / Sie|ihnen / Ihnen|sich
+# Artículos en los cuatro casos
+Caso|m|f|n|pl
+Nom|der / ein|die / eine|das / ein|die / keine
+Akk|den / einen|die / eine|das / ein|die / keine
+Dat|dem / einem|der / einer|dem / einem|den / keinen + n
+Gen|des / eines + s|der / einer|des / eines + s|der / keiner
+# Terminaciones del adjetivo
+Tras…|m Nom|m Akk|f Nom/Akk|n Nom/Akk|pl Nom/Akk|Dat
+der, die, das|-e|-en|-e|-e|-en|-en
+ein, kein, mein|-er|-en|-e|-es|-en|-en
+sin artículo|-er|-en|-e|-es|-e|-em / -er / -em / -en
+# Pronombres relativos
+Caso|m|f|n|pl
+Nom|der|die|das|die
+Akk|den|die|das|die
+Dat|dem|der|dem|denen
+Gen|dessen|deren|dessen|deren
+# Preposiciones y casos
+Caso|Preposiciones
+Akkusativ|durch, für, gegen, ohne, um, bis
+Dativ|aus, bei, mit, nach, seit, von, zu, gegenüber, ab
+Akk (Wohin?) / Dat (Wo?)|an, auf, hinter, in, neben, über, unter, vor, zwischen
+Genitiv|wegen, trotz, während, innerhalb, außerhalb, (an)statt
+# Verbos irregulares
+Infinitiv|3.ª pers.|Präteritum|Perfekt|Español
+beginnen|beginnt|begann|hat begonnen|empezar
+bieten|bietet|bot|hat geboten|ofrecer
+bitten|bittet|bat|hat gebeten|pedir
+bleiben|bleibt|blieb|ist geblieben|quedarse
+brechen|bricht|brach|hat gebrochen|romper
+bringen|bringt|brachte|hat gebracht|traer
+denken|denkt|dachte|hat gedacht|pensar
+dürfen|darf|durfte|hat gedurft|tener permiso
+einladen|lädt ein|lud ein|hat eingeladen|invitar
+empfehlen|empfiehlt|empfahl|hat empfohlen|recomendar
+entscheiden|entscheidet|entschied|hat entschieden|decidir
+essen|isst|aß|hat gegessen|comer
+fahren|fährt|fuhr|ist gefahren|ir en vehículo
+fallen|fällt|fiel|ist gefallen|caer
+finden|findet|fand|hat gefunden|encontrar
+fliegen|fliegt|flog|ist geflogen|volar
+geben|gibt|gab|hat gegeben|dar
+gehen|geht|ging|ist gegangen|ir
+genießen|genießt|genoss|hat genossen|disfrutar
+gewinnen|gewinnt|gewann|hat gewonnen|ganar
+haben|hat|hatte|hat gehabt|tener
+halten|hält|hielt|hat gehalten|sujetar, parar
+hängen|hängt|hing|hat gehangen|colgar (estado)
+heißen|heißt|hieß|hat geheißen|llamarse
+helfen|hilft|half|hat geholfen|ayudar
+kennen|kennt|kannte|hat gekannt|conocer
+kommen|kommt|kam|ist gekommen|venir
+können|kann|konnte|hat gekonnt|poder
+lassen|lässt|ließ|hat gelassen|dejar, hacer que
+laufen|läuft|lief|ist gelaufen|correr, andar
+leihen|leiht|lieh|hat geliehen|prestar
+lesen|liest|las|hat gelesen|leer
+liegen|liegt|lag|hat gelegen|estar tumbado
+mögen|mag|mochte|hat gemocht|gustar
+müssen|muss|musste|hat gemusst|tener que
+nehmen|nimmt|nahm|hat genommen|tomar
+nennen|nennt|nannte|hat genannt|nombrar
+rufen|ruft|rief|hat gerufen|llamar
+scheinen|scheint|schien|hat geschienen|brillar, parecer
+schlafen|schläft|schlief|hat geschlafen|dormir
+schließen|schließt|schloss|hat geschlossen|cerrar
+schneiden|schneidet|schnitt|hat geschnitten|cortar
+schreiben|schreibt|schrieb|hat geschrieben|escribir
+schwimmen|schwimmt|schwamm|ist geschwommen|nadar
+sehen|sieht|sah|hat gesehen|ver
+sein|ist|war|ist gewesen|ser, estar
+singen|singt|sang|hat gesungen|cantar
+sitzen|sitzt|saß|hat gesessen|estar sentado
+sprechen|spricht|sprach|hat gesprochen|hablar
+stehen|steht|stand|hat gestanden|estar de pie
+steigen|steigt|stieg|ist gestiegen|subir
+sterben|stirbt|starb|ist gestorben|morir
+tragen|trägt|trug|hat getragen|llevar
+treffen|trifft|traf|hat getroffen|encontrar(se)
+trinken|trinkt|trank|hat getrunken|beber
+tun|tut|tat|hat getan|hacer
+vergessen|vergisst|vergaß|hat vergessen|olvidar
+verlieren|verliert|verlor|hat verloren|perder
+verstehen|versteht|verstand|hat verstanden|entender
+wachsen|wächst|wuchs|ist gewachsen|crecer
+waschen|wäscht|wusch|hat gewaschen|lavar
+werden|wird|wurde|ist geworden|llegar a ser
+werfen|wirft|warf|hat geworfen|lanzar
+wissen|weiß|wusste|hat gewusst|saber
+ziehen|zieht|zog|hat gezogen|tirar
+umziehen|zieht um|zog um|ist umgezogen|mudarse
+# Verbos con preposición
+Verbo|Caso|Español
+abhängen von|Dat|depender de
+achten auf|Akk|prestar atención a
+anfangen mit|Dat|empezar con
+antworten auf|Akk|responder a
+sich ärgern über|Akk|enfadarse por
+aufhören mit|Dat|dejar de
+sich bedanken bei … für|Dat … Akk|dar las gracias a … por
+sich beschäftigen mit|Dat|ocuparse de
+sich beschweren bei … über|Dat … Akk|quejarse a … de
+bestehen aus|Dat|constar de
+sich bewerben um / auf|Akk|solicitar
+bitten um|Akk|pedir
+denken an|Akk|pensar en
+diskutieren über|Akk|discutir sobre
+sich entscheiden für|Akk|decidirse por
+sich erinnern an|Akk|acordarse de
+sich erkundigen nach|Dat|informarse de
+erzählen von|Dat|contar de
+fragen nach|Dat|preguntar por
+sich freuen auf|Akk|esperar con ilusión
+sich freuen über|Akk|alegrarse de
+gehören zu|Dat|formar parte de
+sich gewöhnen an|Akk|acostumbrarse a
+glauben an|Akk|creer en
+halten von|Dat|opinar de
+hoffen auf|Akk|esperar, confiar en
+sich informieren über|Akk|informarse sobre
+sich interessieren für|Akk|interesarse por
+sich konzentrieren auf|Akk|concentrarse en
+sich kümmern um|Akk|encargarse de
+lachen über|Akk|reírse de
+leiden an / unter|Dat|padecer
+nachdenken über|Akk|reflexionar sobre
+rechnen mit|Dat|contar con
+sprechen mit … über|Dat … Akk|hablar con … sobre
+sich streiten mit … um / über|Dat … Akk|pelear con … por
+teilnehmen an|Dat|participar en
+träumen von|Dat|soñar con
+sich treffen mit|Dat|quedar con
+sich unterhalten mit … über|Dat … Akk|conversar con … sobre
+sich verabschieden von|Dat|despedirse de
+sich verlassen auf|Akk|confiar en
+sich verlieben in|Akk|enamorarse de
+vergleichen mit|Dat|comparar con
+sich vorbereiten auf|Akk|prepararse para
+warnen vor|Dat|advertir de
+warten auf|Akk|esperar
+zweifeln an|Dat|dudar de

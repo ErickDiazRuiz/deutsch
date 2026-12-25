@@ -1,0 +1,119 @@
+U v1|v|Restaurante y compras|Pedir, pagar, preguntar y devolver
+G a|Pedir con educación|<b>Ich hätte gern…</b>, <b>Ich nehme…</b> (+ Akkusativ), <b>Könnten wir bitte bestellen?</b>, <b>Die Rechnung, bitte.</b> Al pagar te preguntan: <b>Zusammen oder getrennt?</b>
+E Ich|hätte|gern den Salat|
+E |Könnte|ich bitte die Karte|haben?
+G a|Propina|Se dice la cantidad total: «Achtzehn, bitte» o <b>«Stimmt so»</b> (quédese el cambio).
+V die Speisekarte, -n=carta; die Vorspeise, -n=entrante; das Hauptgericht, -e=plato principal; der Nachtisch=postre; die Rechnung, -en=cuenta; das Trinkgeld=propina; getrennt=por separado; bestellen=pedir; empfehlen=recomendar; die Kasse, -n=caja; der Kassenbon, -s=tique; das Pfand=depósito del envase; umtauschen=cambiar un producto; die Umkleidekabine, -n=probador; das Sonderangebot, -e=oferta especial; satt=lleno, saciado; scharf=picante; vegetarisch=vegetariano
+C Ich nehme ___ Fisch, bitte.|den|der|dem|nehmen + Akkusativ.
+C Zahlen Sie zusammen oder ___?|getrennt|allein|einzig|Fórmula fija.
+C Zwanzig Euro, ___ so.|stimmt|passt es|richtig|Stimmt so = quédese el cambio.
+C Kann ich das Hemd ___? Es ist zu klein.|umtauschen|umziehen|tauschen um|umtauschen = cambiar.
+F Ich hätte ___ ein Glas Wasser.|gern/gerne|quisiera
+F Wir möchten bitte ___. (pedir)|bestellen|infinitivo
+F Was können Sie uns ___? (recomendar)|empfehlen|infinitivo
+F Kann ich mit ___ bezahlen? (die Karte)|Karte|sin artículo
+O Quisiéramos pagar, por favor.|Wir möchten bitte zahlen
+O ¿Tiene esta chaqueta en otra talla?|Haben Sie diese Jacke in einer anderen Größe
+T He reservado una mesa para dos personas.|Ich habe einen Tisch für zwei Personen reserviert.
+T La sopa está fría.|Die Suppe ist kalt.
+T ¿Dónde puedo devolver las botellas?|Wo kann ich die Flaschen zurückgeben?
+D Möchten Sie zusammen oder getrennt bezahlen?
+D Brauchen Sie den Kassenbon?
+W a|Escribe una reseña de un restaurante (60–80 palabras): comida, servicio, precio.
+S Im Restaurant|Du bist Kellner in einem deutschen Restaurant.|Guten Abend! Haben Sie reserviert?
+S An der Supermarktkasse|Du arbeitest an der Kasse. Ich habe ein Problem mit einem Preis.|Hallo! Haben Sie eine Kundenkarte?
+U v2|v|Médico y farmacia|Citas, síntomas y consejos
+G a|Decir qué te duele|<b>Mein/e … tut weh</b> (plural: tun weh), <b>Ich habe …schmerzen</b>, <b>Ich habe seit drei Tagen…</b>
+E Mir|tut|der Rücken|weh
+E Seit gestern|habe|ich Fieber|
+G a|En la consulta|<b>Ich hätte gern einen Termin.</b> <b>Ich brauche eine Krankschreibung.</b> <b>Muss ich nüchtern kommen?</b> Médico: Machen Sie bitte den Oberkörper frei. · Atmen Sie tief ein.
+G a|Emergencias|En Alemania: <b>112</b> urgencias y bomberos, <b>116117</b> servicio médico fuera de horario.
+V die Praxis, Praxen=consulta; der Termin, -e=cita; das Rezept, -e=receta; die Krankschreibung, -en=baja médica; die Versichertenkarte, -n=tarjeta del seguro; der Husten=tos; der Schnupfen=resfriado, mocos; das Fieber=fiebre; die Halsschmerzen (Pl.)=dolor de garganta; die Tablette, -n=pastilla; die Salbe, -n=pomada; die Nebenwirkung, -en=efecto secundario; sich erkälten=resfriarse; schwindelig=mareado; die Überweisung, -en=volante para especialista; nüchtern=en ayunas; untersuchen=examinar; Gute Besserung!=¡que te mejores!
+C Meine Augen ___ weh.|tun|tut|machen|Plural: tun weh.
+C Ich habe ___ zwei Tagen Husten.|seit|vor|für|Sigue ahora: seit + Dativ.
+C Nehmen Sie die Tabletten ___ dem Essen.|nach|nachdem|danach|nach + Dativ.
+C Ich habe ___ erkältet.|mich|mir|sich|sich erkälten, Akkusativ.
+F Mir ___ der Kopf weh. (tun)|tut|singular
+F Ich hätte gern einen ___. (cita)|Termin|sustantivo
+F Der Arzt hat mir ein ___ gegeben. (receta)|Rezept|sustantivo
+F Atmen Sie bitte tief ___.|ein|prefijo de einatmen
+O Me encuentro mal desde ayer.|Ich fühle mich seit gestern schlecht/Seit gestern fühle ich mich schlecht
+O ¿Con qué frecuencia tengo que tomar el medicamento?|Wie oft muss ich das Medikament nehmen
+T Quisiera una cita para mañana.|Ich hätte gern einen Termin für morgen.
+T Me duele la garganta y tengo fiebre.|Ich habe Halsschmerzen und Fieber.
+T Soy alérgico a este medicamento.|Ich bin gegen dieses Medikament allergisch.
+D Haben Sie Ihre Versichertenkarte dabei?
+D Bitte nehmen Sie noch einen Moment im Wartezimmer Platz.
+W a|Escribe un correo a tu profesor: estás enfermo y no puedes ir a clase (50 palabras).
+S Beim Arzt|Du bist Arzt in einer Praxis. Stelle mir Fragen zu meinen erfundenen Beschwerden. Es ist nur eine Sprachübung.|Guten Tag! Was fehlt Ihnen denn?
+S Termin am Telefon|Du arbeitest an der Rezeption einer Arztpraxis.|Praxis Doktor Weber, guten Tag. Was kann ich für Sie tun?
+U v3|v|Aeropuerto, cine y amigos|Viajar, quedar y hacer planes
+G a|Proponer, aceptar, rechazar|<b>Wollen wir…?</b> · <b>Hast du Lust, … zu …?</b> · <b>Wie wäre es mit…?</b> (+ Dativ). Aceptar: <b>Gern! Das passt mir gut.</b> Rechazar: <b>Leider kann ich nicht, weil…</b>
+E |Wollen|wir am Freitag ins Kino|gehen?
+G a|En el aeropuerto|<b>Ich möchte einen Koffer aufgeben.</b> · <b>Mein Koffer ist nicht angekommen.</b> · <b>Von welchem Gate fliegen wir ab?</b>
+V der Flughafen, ⸚=aeropuerto; der Abflug, ⸚e=salida; die Ankunft, ⸚e=llegada; der Flugsteig, -e=puerta de embarque; das Handgepäck=equipaje de mano; der Koffer, -=maleta; die Bordkarte, -n=tarjeta de embarque; der Zoll=aduana; einsteigen=subir, embarcar; die Vorstellung, -en=función; die Reihe, -n=fila; der Platz, ⸚e=asiento; die Originalfassung, -en=versión original; der Untertitel, -=subtítulo; sich verabreden=quedar; absagen=cancelar una cita; Bescheid sagen=avisar; die Einladung, -en=invitación
+C Hast du Lust, heute etwas ___?|zu trinken|trinken|getrunken|Lust haben + zu.
+C Wie wäre es ___ Samstag?|mit|von|für|Wie wäre es mit …?
+C Der Film läuft ___ Originalfassung.|in der|auf die|an der|in + Dativ.
+C Das Flugzeug ___ in zehn Minuten.|landet|ankommt|steigt aus|landen = aterrizar.
+F Mein Koffer ist nicht ___. (ankommen)|angekommen|Partizip II
+F Ich muss leider ___. (cancelar)|absagen|infinitivo
+F Wir treffen uns ___ dem Kino. (delante)|vor|Wo? Dativ
+F ___ wir zusammen essen gehen? (wollen)|Wollen|propuesta
+O ¿Te apetece ir al cine conmigo?|Hast du Lust mit mir ins Kino zu gehen
+O Por desgracia no puedo el viernes.|Am Freitag kann ich leider nicht/Leider kann ich am Freitag nicht
+T Dos entradas para la función de las ocho, por favor.|Zwei Karten für die Vorstellung um acht Uhr, bitte.
+T Mi vuelo tiene dos horas de retraso.|Mein Flug hat zwei Stunden Verspätung.
+T ¿Quedamos a las siete delante de la estación?|Treffen wir uns um sieben vor dem Bahnhof?
+D Bitte halten Sie Ihre Bordkarte und Ihren Ausweis bereit.
+D Der Film war spannend, aber das Ende hat mir nicht gefallen.
+W a|Invita por mensaje a un amigo a un plan: qué, cuándo, dónde (40–50 palabras).
+S Am Flughafen|Du arbeitest am Schalter einer Fluggesellschaft. Mein Koffer ist verschwunden.|Guten Tag! Wie kann ich Ihnen helfen?
+S Verabredung|Du bist eine Freundin. Wir planen den Samstagabend, aber du hast wenig Zeit.|Hey! Machen wir am Samstag was zusammen?
+U v4|v|Residencia, trámites y universidad|Vecinos, averías, oficinas y clases
+G a|Dar un aviso o una queja amable|<b>Ich wollte Bescheid sagen, dass…</b> · <b>Könnten Sie bitte jemanden schicken?</b> · <b>Wäre es möglich, … zu …?</b>
+N Ich schreibe Ihnen,|weil|die Heizung nicht|funktioniert
+G b|Registro formal|Sehr geehrte Frau … / Sehr geehrter Herr … / Sehr geehrte Damen und Herren, … Mit freundlichen Grüßen. Usa <b>Sie, Ihnen, Ihr</b> con mayúscula.
+V das Wohnheim, -e=residencia de estudiantes; der Mitbewohner, -=compañero de piso; der Hausmeister, -=conserje; die Heizung, -en=calefacción; der Müll=basura; trennen=separar; der Lärm=ruido; die Miete, -n=alquiler; die Kaution, -en=fianza; sich anmelden=empadronarse, inscribirse; das Formular, -e=formulario; ausfüllen=rellenar; die Unterschrift, -en=firma; die Behörde, -n=oficina pública; die Vorlesung, -en=clase magistral; die Klausur, -en=examen escrito; die Abgabe, -n=entrega; die Frist, -en=plazo
+C Ich muss dieses Formular ___.|ausfüllen|einfüllen|füllen aus|ausfüllen = rellenar.
+C Die Heizung funktioniert ___ gestern nicht.|seit|vor|von|Sigue: seit.
+C Sehr ___ Frau Müller,|geehrte|geehrter|geehrten|Femenino: geehrte.
+C Wann ist die Frist für die ___?|Anmeldung|anmelden|Angemeldete|Hace falta un sustantivo femenino.
+F Bitte ___ Sie hier. (unterschreiben)|unterschreiben|no es separable
+F Ich möchte ___ für den Kurs anmelden.|mich|reflexivo
+F Könnten Sie mir bitte ___, was ich brauche? (sagen)|sagen|infinitivo
+F Mit freundlichen ___|Grüßen|Dativ plural
+O La lámpara de la cocina está rota.|Die Lampe in der Küche ist kaputt/In der Küche ist die Lampe kaputt
+O ¿Qué documentos tengo que llevar?|Welche Unterlagen muss ich mitbringen
+T ¿Podría bajar un poco la música?|Könntest du die Musik bitte etwas leiser machen?
+T He perdido la clase; ¿me envías tus apuntes?|Ich habe die Vorlesung verpasst. Kannst du mir deine Notizen schicken?
+T Quisiera pedir una prórroga.|Ich möchte um eine Fristverlängerung bitten.
+D Bitte bringen Sie Ihren Pass und den Mietvertrag mit.
+D Die Klausur findet am Dienstag um zehn Uhr statt.
+W a|Correo formal al Hausmeister: la calefacción no funciona desde hace tres días (60 palabras).
+S Beim Bürgeramt|Du arbeitest im Bürgeramt. Ich möchte mich anmelden.|Guten Morgen, die Nummer 84 bitte. Was führt Sie zu uns?
+S Lauter Nachbar|Du bist mein Nachbar im Wohnheim und hörst sehr laute Musik.|Hey, was gibt’s? Moment, ich mache kurz die Musik leiser.
+U v5|v|Trabajo e ingeniería eléctrica|Redes, renovables y entrevista de trabajo
+G b|Hablar de tu experiencia|<b>Ich habe drei Jahre bei … gearbeitet.</b> · <b>Zu meinen Aufgaben gehörte…</b> · <b>Ich bin für … verantwortlich.</b> · <b>Ich interessiere mich für…</b> (+ Akk)
+E Zurzeit|studiere|ich Erneuerbare Energien|
+E Bei dieser Firma|war|ich für die Planung|verantwortlich
+G b|Describir un proceso|Se usa la pasiva (capítulo 10): Der Strom <b class="v">wird</b> ins Netz <b class="v">eingespeist</b>.
+V das Stromnetz, -e=red eléctrica; der Netzbetreiber, -=operador de red; die Spannung, -en=tensión; der Strom=corriente, electricidad; die Leistung, -en=potencia; der Transformator, -en=transformador; die Leitung, -en=línea, cable; das Umspannwerk, -e=subestación; der Kurzschluss, ⸚e=cortocircuito; der Stromausfall, ⸚e=apagón; einspeisen=inyectar a la red; die Windkraftanlage, -n=aerogenerador; die Solaranlage, -n=instalación solar; der Speicher, -=almacenamiento; die Energiewende=transición energética; die Werkstudentenstelle, -n=puesto de estudiante trabajador; die Berufserfahrung=experiencia laboral; die Fähigkeit, -en=capacidad
+C Der Strom wird ins Netz ___.|eingespeist|einspeisen|gespeist ein|Pasiva: Partizip II de einspeisen.
+C Ich interessiere mich ___ Stromnetze.|für|auf|an|sich interessieren für + Akk.
+C Ich bin ___ die Wartung verantwortlich.|für|über|mit|verantwortlich für + Akk.
+C Bei einem ___ gibt es keinen Strom.|Stromausfall|Stromnetz|Speicher|Stromausfall = apagón.
+F Ich habe Erfahrung ___ der Netzplanung.|in/mit|Erfahrung in + Dativ
+F Ich habe fünf Jahre ___ einer Firma in Lima gearbeitet.|bei|empresa
+F Die Anlage ___ Strom aus Wind. (erzeugen)|erzeugt|presente
+F Ich bewerbe mich ___ die Stelle.|um/auf|sich bewerben um/auf + Akk
+O El operador de red comprueba la tensión.|Der Netzbetreiber prüft die Spannung
+O Busco un puesto en el sector energético.|Ich suche eine Stelle in der Energiebranche
+T Estudié ingeniería eléctrica en Perú.|Ich habe in Peru Elektrotechnik studiert.
+T Me gustaría trabajar en una empresa de redes.|Ich würde gern bei einem Netzbetreiber arbeiten.
+T El transformador reduce la tensión.|Der Transformator senkt die Spannung.
+D Die Solaranlage speist den Strom direkt ins Netz ein.
+D Welche Erfahrungen haben Sie in diesem Bereich?
+W b|Preséntate para una Werkstudentenstelle (80–100 palabras): estudios, experiencia, motivo.
+S Vorstellungsgespräch|Du bist Personalerin bei einem Netzbetreiber und führst ein Vorstellungsgespräch für eine Werkstudentenstelle.|Guten Tag, schön, dass Sie da sind. Erzählen Sie doch etwas über sich.
+S Technische Erklärung|Du bist ein Laie und willst verstehen, wie das Stromnetz funktioniert.|Sag mal, wie kommt der Strom eigentlich vom Windrad in meine Steckdose?

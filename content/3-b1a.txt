@@ -1,0 +1,292 @@
+U c1|b|Kapitel 1 · Gute Reise!|weil/da, obwohl, zu + Infinitiv
+G a|Base: el verbo va en 2.ª posición|<p>En una oración principal el verbo conjugado ocupa <b>siempre el lugar 2</b>. El lugar 1 puede ser el sujeto u otro bloque; si no es el sujeto, el sujeto pasa detrás del verbo (inversión).</p><p class="s"><b>und, aber, oder, denn, sondern</b> ocupan la posición 0: no mueven el verbo. → Ich bleibe hier, denn ich <b class="v">habe</b> kein Geld.</p>
+E Ich|fahre|morgen nach Berlin|
+E Morgen|fahre|ich nach Berlin|
+E Dann|buche|ich ein Hotel|
+E Nach dem Frühstück|gehen|wir an den Strand|
+G a|Base: el paréntesis verbal (Satzklammer)|<p>Si hay dos partes verbales, la conjugada va en 2.ª posición y la otra <b>al final</b>.</p>
+E Ich|habe|ein Zimmer|gebucht
+E Wir|möchten|im Sommer|verreisen
+E Der Zug|kommt|um 8 Uhr|an
+G a|Base: orden de los complementos|<p>Orden habitual (no rígido): <b>Te-Ka-Mo-Lo</b>: temporal (cuándo), causal (por qué), modal (cómo), local (dónde).</p><p class="s">Ich fahre <i>im Juli</i> <i>wegen der Sonne</i> <i>mit dem Zug</i> <i>nach Italien</i>.</p><p>Con dos objetos: dos sustantivos → Dativ antes de Akkusativ (<i>Ich zeige dem Gast das Zimmer.</i>). Si el Akkusativ es pronombre, va primero (<i>Ich zeige es dem Gast.</i>).</p>
+G b|weil / da: la causa|<p>Abren un Nebensatz: el verbo conjugado va <b>al final</b>. <b>da</b> suele usarse para una causa ya conocida y es más escrito; a menudo va delante.</p><p>Para responder a <i>Warum?</i> se usa <b>weil</b>.</p><p class="s">Si el Nebensatz va primero, ocupa la posición 1 y la principal empieza por el verbo: …, <b class="v">bleibe</b> ich.</p>
+N Ich fliege nicht,|weil|Flüge teuer|sind
+E Da ich wenig Zeit habe,|bleibe|ich in Deutschland|
+N Er ist müde,|weil|er spät angekommen|ist
+G b|obwohl: aunque|<p>Expresa algo contrario a lo esperado. También manda el verbo al final. Con <b>trotzdem</b> (sin embargo) la oración es principal y hay inversión.</p>
+N Wir gehen wandern,|obwohl|es|regnet
+E Obwohl es regnet,|gehen|wir|wandern
+E Es regnet. Trotzdem|gehen|wir|wandern
+G b|Infinitiv con zu|<p>Va al final, después de ciertos verbos (<i>versuchen, vergessen, anfangen, planen, hoffen, vorhaben</i>), de <i>Lust/Zeit haben</i> y de <i>Es ist schön/wichtig…</i></p><p>Verbos separables: <b>zu</b> va en medio: <i>anzurufen, einzupacken</i>.</p><p><b>Sin zu:</b> con modales (<i>können, müssen, wollen…</i>) y normalmente con <i>gehen, sehen, hören, lassen</i>.</p>
+E Ich|habe vor,|nach Wien|zu fahren
+E Ich|versuche,|alles|einzupacken
+E Es|ist|schön, am Meer|zu sein
+G p|Para ir más allá: um…zu y zu con Perfekt|<p><b>um … zu</b> = para (mismo sujeto): <i>Ich spare, um nach Peru zu fliegen.</i></p><p>Infinitiv pasado: <i>Ich freue mich, dich getroffen zu haben.</i></p>
+V die Reise, -n=viaje; der Urlaub, -e=vacaciones; der Strandurlaub=vacaciones de playa; die Städtereise=viaje a una ciudad; der Aktivurlaub=vacaciones activas; die Kreuzfahrt=crucero; die Unterkunft, ⸚e=alojamiento; die Jugendherberge=albergue juvenil; die Ferienwohnung=apartamento vacacional; die Halbpension=media pensión; das Angebot, -e=oferta; buchen=reservar; stornieren=cancelar; verreisen=irse de viaje; sich erholen=descansar, recuperarse; besichtigen=visitar (monumentos); die Sehenswürdigkeit=lugar de interés; das Gepäck=equipaje; die Verspätung=retraso; das Gleis, -e=andén, vía; umsteigen=hacer transbordo; die Durchsage=anuncio por altavoz; der Anschluss=conexión (tren); gern / lieber / am liebsten=me gusta / prefiero / lo que más
+C Ich bleibe zu Hause, ___ ich krank bin.|weil|denn|deshalb|bin está al final: Nebensatz con weil.
+C Wir nehmen den Zug, ___ er ist bequem.|denn|weil|da|El verbo está en 2.ª posición: denn (posición 0).
+C Er fährt ans Meer, ___ er nicht schwimmen kann.|obwohl|weil|trotzdem|Contraste con verbo al final.
+C Das Hotel war teuer. ___ war das Zimmer schmutzig.|Trotzdem|Obwohl|Weil|Verbo justo después: trotzdem.
+C Ich habe keine Lust, den Koffer ___.|zu packen|packen|gepackt|Lust haben + zu.
+C Du musst früh ___.|aufstehen|aufzustehen|zu aufstehen|Modalverb: sin zu.
+C Vergiss nicht, das Hotel ___.|anzurufen|zu anrufen|anrufen|Separable: an-zu-rufen.
+C Wir gehen heute Abend ___.|tanzen|zu tanzen|getanzt|gehen + infinitivo, sin zu.
+C Im August ___ nach Spanien.|fliegen wir|wir fliegen|wir nach fliegen|Lugar 1 ocupado: verbo y luego sujeto.
+C Weil es so heiß war, ___ im Hotel.|blieben wir|wir blieben|wir sind geblieben|El Nebensatz es la posición 1.
+F Sie ist glücklich, weil sie Urlaub ___ . (haben)|hat|3.ª persona
+F Da das Wetter schlecht ___, besuchen wir ein Museum. (sein)|ist|presente
+F Obwohl er wenig Geld ___, reist er viel. (haben)|hat|presente
+F Es ist kalt. Trotzdem ___ wir im Meer. (schwimmen)|schwimmen|principal
+F Ich versuche, jeden Tag Deutsch ___ . (sprechen)|zu sprechen|dos palabras
+F Hast du Zeit, mir beim Packen ___? (helfen)|zu helfen|dos palabras
+F Er hat vergessen, die Fahrkarte ___ . (mitnehmen)|mitzunehmen|separable
+F Wir planen, in Hamburg ___ . (umsteigen)|umzusteigen|separable
+F Zuerst ___ ich die Tickets. (buchen, presente)|buche|inversión
+F Gestern ___ wir in Köln angekommen. (sein)|sind|Perfekt de ankommen
+O Mañana viajo en tren a Múnich.|Morgen fahre ich mit dem Zug nach München/Ich fahre morgen mit dem Zug nach München
+O No voy porque no tengo tiempo.|Ich komme nicht mit weil ich keine Zeit habe/Weil ich keine Zeit habe komme ich nicht mit
+O Como el vuelo es caro, tomamos el bus.|Da der Flug teuer ist nehmen wir den Bus/Wir nehmen den Bus da der Flug teuer ist
+O Aunque está cansado, visita la ciudad.|Obwohl er müde ist besichtigt er die Stadt/Er besichtigt die Stadt obwohl er müde ist
+O He empezado a hacer la maleta.|Ich habe angefangen den Koffer zu packen
+O Es importante llegar puntual.|Es ist wichtig pünktlich anzukommen
+T Después visitamos el museo.|Danach besuchen wir das Museum.
+T Me gusta viajar porque conozco gente.|Ich reise gern, weil ich Leute kennenlerne.
+T Aunque llueve, vamos a la playa.|Obwohl es regnet, gehen wir an den Strand.
+T Olvidé reservar el hotel.|Ich habe vergessen, das Hotel zu buchen.
+T ¿Tienes ganas de ir a Berlín conmigo?|Hast du Lust, mit mir nach Berlin zu fahren?
+T En verano prefiero quedarme en casa.|Im Sommer bleibe ich lieber zu Hause.
+D Achtung auf Gleis drei: Der ICE nach Berlin hat zwanzig Minuten Verspätung.
+D Der Regionalexpress nach Mainz fährt heute von Gleis sieben ab.
+D Liebe Fahrgäste, wir erreichen in Kürze Frankfurt Hauptbahnhof.
+D Der Anschlusszug nach Köln wartet leider nicht.
+D Ich habe ein Doppelzimmer mit Frühstück reserviert.
+D Obwohl wir Verspätung hatten, haben wir den Anschluss bekommen.
+A n|Bahn, nein, Sonne
+A ng|Wohnung, lang, Englisch
+A nk|danke, Bank, links
+W a|Postal desde tus vacaciones (30–40 palabras): dónde estás, qué tiempo hace, qué haces.
+W b|Eine Urlaubsgeschichte (80 palabras): un viaje en el que algo salió mal. Usa weil, obwohl y el pasado.
+W b|Blogeintrag (80 palabras): ¿qué tipo de vacaciones prefieres y por qué? Usa 2 frases con zu + Infinitiv.
+W b|E-Mail formal a una Jugendherberge: pregunta por habitación, precio, desayuno y cancelación.
+W p|¿Viajar en avión o en tren? Da tu opinión con argumentos a favor y en contra (120 palabras).
+S Im Reisebüro|Du arbeitest in einem Reisebüro. Ich will eine Reise buchen.|Guten Tag! Wie kann ich Ihnen helfen?
+S Am Bahnhof|Du arbeitest am Informationsschalter der Bahn. Mein Zug ist ausgefallen.|Hallo! Was kann ich für Sie tun?
+S An der Rezeption|Du bist Rezeptionist in einem Hotel. Ich habe ein Problem mit meinem Zimmer.|Guten Abend! Haben Sie eine Reservierung?
+S Urlaubspläne mit Freunden|Du bist ein Freund von mir. Wir planen zusammen den Urlaub und du widersprichst manchmal.|Hey! Wohin wollen wir diesen Sommer fahren?
+R Eine Woche auf der Alm|Letzten Sommer habe ich zum ersten Mal auf einer Alm gearbeitet. Obwohl ich keine Erfahrung mit Tieren hatte, durfte ich beim Melken helfen. Wir mussten jeden Tag um fünf Uhr aufstehen, weil die Kühe früh gemolken werden. Am Anfang war das sehr anstrengend, aber nach drei Tagen hatte ich mich daran gewöhnt. Abends saßen wir vor der Hütte und haben gegessen, gesungen und die Ruhe genossen. Ich habe vor, nächstes Jahr wieder hinzufahren.
+Q Die Person hatte schon oft mit Tieren gearbeitet.|f
+Q Der Tag begann sehr früh.|r
+Q Die Arbeit war am Anfang schwer.|r
+Q Die Person möchte nicht zurückkommen.|f
+U c2|b|Kapitel 2 · Das ist ja praktisch!|lassen, consecuencias, Genitiv, wegen/trotz, reclamar
+G b|lassen: encargar o permitir|<b>lassen + Infinitiv</b> (sin zu). 1) Otro lo hace por ti: Ich lasse mein Handy reparieren. 2) Permitir: Sie lässt ihn fahren. 3) Dejar: Lass das! Conjugación: ich lasse, du lässt, er lässt.
+E Ich|lasse|mein Handy|reparieren
+E Er|muss|sein Auto|reparieren lassen
+E Ich|habe|mir die Haare|schneiden lassen
+G b|Consecuencias|<b>deshalb, deswegen, darum, daher</b> = por eso. Son oración principal: ocupan la posición 1 y hay <b>inversión</b>. <b>sodass</b> y <b>so … dass</b>: verbo al final.
+E Das Gerät ist kaputt. Deshalb|bringe|ich es|zurück
+N Das Gerät war so teuer,|dass|ich es nicht gekauft|habe
+N Der Akku ist leer,|sodass|ich nicht telefonieren|kann
+G b|Genitiv|Posesión o pertenencia. m/n: <b>des</b> + sustantivo con <b>-(e)s</b>: des Gerät<b>s</b>. f/pl: <b>der</b>: der Firma. Adjetivo: siempre <b>-en</b>. En el habla, a menudo <b>von + Dativ</b>.
+G b|wegen y trotz|<b>wegen</b> = a causa de, <b>trotz</b> = a pesar de. Ambos con Genitiv. Al hablar se oye también wegen + Dativ. Equivalencias: wegen des Regens = <b>weil</b> es regnet; trotz des Regens = <b>obwohl</b> es regnet.
+E Trotz des hohen Preises|kaufe|ich das Gerät|
+V das Gerät, -e=aparato; der Akku, -s=batería; das Ladegerät, -e=cargador; die Garantie, -n=garantía; reklamieren=reclamar; die Reklamation, -en=reclamación; umtauschen=cambiar un producto; der Kundendienst=atención al cliente; reparieren=reparar; beschädigt=dañado; der Bildschirm, -e=pantalla; die Werbung=publicidad; die Anzeige, -n=anuncio; der Verbraucher, -=consumidor; zuverlässig=fiable; überflüssig=superfluo; nützlich=útil; die Dienstleistung, -en=servicio
+C Ich ___ mein Fahrrad reparieren.|lasse|mache|gebe|Otro lo hace: lassen.
+C Der Drucker ist defekt. Deshalb ___ ich ihn zurück.|schicke|ich schicke|schicken|deshalb + verbo.
+C Die Musik war ___ laut, dass wir gegangen sind.|so|sehr|zu|so … dass.
+C Die Qualität ___ Produkts ist schlecht.|des|dem|der|Genitiv neutro.
+C ___ des schlechten Wetters gingen wir spazieren.|Trotz|Wegen|Obwohl|Contra lo esperado y sustantivo: trotz.
+C ___ eines Fehlers funktioniert das Programm nicht.|Wegen|Weil|Trotz|Causa + sustantivo: wegen.
+F Sie ___ sich die Haare schneiden. (lassen)|lässt|3.ª persona
+F Das ist die Rechnung ___ Kunden. (der, singular)|des|Genitiv masculino
+F Der Laptop war billig, ___ er nicht gut ist. (consecuencia, una palabra)|sodass|verbo al final
+F Wegen der ___ Kosten kaufe ich es nicht. (hoch)|hohen|Genitiv: adjetivo en -en
+F Trotz ___ Garantie muss ich bezahlen. (die)|der|Genitiv femenino
+F Ich habe mein Auto waschen ___. (lassen, Perfekt)|lassen|Ersatzinfinitiv: no gelassen
+O Hago reparar mi portátil.|Ich lasse meinen Laptop reparieren
+O La pantalla está rota, por eso lo devuelvo.|Der Bildschirm ist kaputt deshalb gebe ich ihn zurück
+O A pesar de la lluvia salimos.|Trotz des Regens gehen wir raus/Wir gehen trotz des Regens raus
+T Quisiera reclamar por este aparato.|Ich möchte dieses Gerät reklamieren.
+T Era tan caro que no lo compré.|Es war so teuer, dass ich es nicht gekauft habe.
+T Llegué tarde por culpa del tráfico.|Wegen des Verkehrs bin ich zu spät gekommen.
+T El color del coche no me gusta.|Die Farbe des Autos gefällt mir nicht.
+D Ich habe den Kassenbon leider nicht mehr.
+D Wegen eines technischen Problems ist unser Kundendienst heute nicht erreichbar.
+A ts|nichts, rechts, abends
+A tst|du sitzt, du schützt, jetzt
+R Im Repair-Café|Einmal im Monat öffnet in unserem Stadtteil das Repair-Café. Dort helfen Freiwillige, kaputte Geräte zu reparieren. Letzte Woche habe ich meine alte Kaffeemaschine hingebracht. Ich dachte, dass ich sie einfach reparieren lassen kann. Aber die Idee des Cafés ist anders: Man soll es selbst lernen. Ein älterer Herr hat mir alles erklärt, sodass ich den Fehler nach einer Stunde gefunden habe. Die Reparatur war kostenlos, trotzdem habe ich etwas gespendet.
+Q Das Repair-Café ist jede Woche geöffnet.|f
+Q Die Helfer bekommen dort Geld für ihre Arbeit.|f
+Q Der Autor hat bei der Reparatur selbst mitgemacht.|r
+Q Der Autor hat freiwillig Geld gegeben.|r
+W b|E-Mail de reclamación (80 palabras): compraste unos auriculares en línea y no funcionan. Explica el problema y qué quieres.
+W b|Comentario: ¿la publicidad influye en lo que compras? Usa deshalb, sodass y trotz (80 palabras).
+S Reklamation im Geschäft|Du arbeitest in einem Elektronikgeschäft. Ich reklamiere ein Gerät und du bist zuerst nicht sehr kooperativ.|Guten Tag, was kann ich für Sie tun?
+S Werbung diskutieren|Du bist ein Freund und findest Werbung toll. Diskutiere mit mir.|Hast du die neue Werbung gesehen? Ich finde sie super!
+U c3|b|Kapitel 3 · Veränderungen|Präteritum, preposiciones de tiempo con Dativ y Genitiv
+G b|Präteritum|Pasado de la lengua escrita: noticias, cuentos, informes. Regular: raíz + <b>-te</b>: ich machte, du machtest, er machte, wir machten. Irregular: cambia la vocal y ich/er <b>sin terminación</b>: ich ging, er kam.
+E Mit 18 Jahren|zog|er nach Köln|um
+E Sie|begann|dort ein neues Leben|
+G b|Verbos mixtos|Cambian la vocal y llevan -te: denken–<b>dachte</b>, bringen–<b>brachte</b>, kennen–<b>kannte</b>, wissen–<b>wusste</b>, nennen–<b>nannte</b>, rennen–<b>rannte</b>.
+G b|Los más usados|gehen–ging, kommen–kam, sehen–sah, geben–gab, nehmen–nahm, finden–fand, bleiben–blieb, schreiben–schrieb, sprechen–sprach, fahren–fuhr, werden–wurde, lassen–ließ, stehen–stand, beginnen–begann. La lista completa está en Tablas.
+G b|Tiempo con Dativ|<b>vor</b> einem Jahr (hace), <b>nach</b> der Schule, <b>seit</b> dem Umzug, <b>ab</b> nächstem Montag, <b>bei</b> der Arbeit, <b>zu</b> dieser Zeit.
+G b|Tiempo con Genitiv|<b>während</b> des Studiums (durante), <b>innerhalb</b> eines Jahres (dentro de), <b>außerhalb</b> der Öffnungszeiten (fuera de).
+E Während des Studiums|arbeitete|ich in einem Labor|
+V die Veränderung, -en=cambio; das Ereignis, -se=acontecimiento; der Umzug, ⸚e=mudanza; die Geburt, -en=nacimiento; heiraten=casarse; sich trennen=separarse; der Abschluss, ⸚e=título, graduación; die Entscheidung, -en=decisión; das Glück=suerte, felicidad; das Pech=mala suerte; zufrieden=satisfecho; sich gewöhnen an (+Akk)=acostumbrarse a; das Benehmen=comportamiento; unhöflich=maleducado; sich entscheiden=decidirse; auswandern=emigrar; der Mut=valor
+C Er ___ 2010 nach Deutschland.|kam|kamt|kommte|Irregular: kam, sin terminación.
+C Ich ___ nicht, was ich sagen sollte.|wusste|wisste|weißte|wissen–wusste.
+C ___ des Studiums wohnte sie in einer WG.|Während|Innerhalb|Seit|während + Genitiv = durante.
+C ___ dem Umzug fühle ich mich besser.|Seit|Durch|Innerhalb|seit + Dativ.
+C Innerhalb ___ Woche fand er Arbeit.|einer|eine|eines|Genitiv femenino.
+C Sie ___ lange über das Angebot nach.|dachte|denkte|gedacht|denken–dachte.
+F Früher ___ wir in einem kleinen Dorf. (wohnen)|wohnten|regular
+F Plötzlich ___ das Telefon. (klingeln)|klingelte|regular
+F Er ___ nur zwei Tage in Berlin. (bleiben)|blieb|irregular
+F Sie ___ ihm einen langen Brief. (schreiben)|schrieb|irregular
+F Vor ___ Jahr begann ich den Kurs. (ein)|einem|Dativ neutro
+F Während ___ Pause aßen wir etwas. (die)|der|Genitiv femenino
+O Hace tres años empezó un trabajo nuevo.|Vor drei Jahren begann er eine neue Arbeit/Er begann vor drei Jahren eine neue Arbeit
+O Durante las vacaciones conoció a su mujer.|Während des Urlaubs lernte er seine Frau kennen/Er lernte während des Urlaubs seine Frau kennen
+O No sabía que vivías aquí.|Ich wusste nicht dass du hier wohnst
+T A los veinte años se mudó a Madrid.|Mit zwanzig Jahren zog sie nach Madrid um.
+T Me acostumbré rápido al frío.|Ich gewöhnte mich schnell an die Kälte.
+T Fue la mejor decisión de mi vida.|Es war die beste Entscheidung meines Lebens.
+T Después del examen fuimos a un café.|Nach der Prüfung gingen wir in ein Café.
+D Vor fünf Jahren zog sie mit ihrer Familie in eine andere Stadt.
+D Während der Fahrt las er die ganze Zeit ein Buch.
+A mpf / nft|Kampf, Zukunft, Vernunft
+A chts / schst|nachts, nichts, du wäschst
+R Ein neuer Anfang|Mit 35 Jahren kündigte Jonas seine sichere Stelle bei einer Bank. Seine Freunde hielten ihn für verrückt, aber er wollte etwas anderes machen. Er besuchte einen Kurs und wurde Bäcker. Die ersten Monate waren hart: Er stand um zwei Uhr nachts auf und verdiente nur wenig. Während dieser Zeit dachte er oft ans Aufgeben. Nach zwei Jahren eröffnete er eine kleine Bäckerei. Heute sagt er, dass er zwar weniger Geld, aber mehr Freude am Leben hat.
+Q Jonas verlor seine Stelle bei der Bank gegen seinen Willen.|f
+Q Seine Freunde fanden die Idee gut.|f
+Q Am Anfang war das neue Leben schwierig.|r
+Q Jonas ist heute zufriedener als früher.|r
+W b|Cuenta un gran cambio en tu vida en Präteritum (80–100 palabras). Usa vor, seit y während.
+W b|Beschreibe einen Gegenstand, der dir viel bedeutet, y cuenta su historia (80 palabras).
+S Klassentreffen|Wir waren zusammen in der Schule und haben uns zehn Jahre nicht gesehen.|Das gibt’s ja nicht! Du hast dich kaum verändert! Was hast du die ganze Zeit gemacht?
+S Glück|Du führst eine Umfrage zum Thema Glück durch.|Hallo, haben Sie kurz Zeit? Was bedeutet Glück für Sie?
+U c4|b|Kapitel 4 · Arbeitswelt|Konjunktiv II, condiciones irreales, darauf/worauf, solicitudes
+G b|Konjunktiv II|Lo irreal, deseos y cortesía. Casi todos los verbos: <b>würde + Infinitiv</b>. Formas propias: <b>wäre, hätte, könnte, müsste, dürfte, sollte, wollte, wüsste, käme, ginge</b>.
+E Ich|würde|gern weniger|arbeiten
+E An deiner Stelle|würde|ich die Stelle|annehmen
+G b|Condiciones irreales|wenn + Konjunktiv II en <b>las dos</b> partes. Se puede quitar wenn y empezar con el verbo.
+E Wenn ich mehr Zeit hätte,|würde|ich ein Praktikum|machen
+E Hätte ich mehr Zeit,|würde|ich ein Praktikum|machen
+G b|Verbos con preposición|Cosas: <b>da(r)-</b> + preposición. Personas: preposición + pronombre. Preguntas: <b>wo(r)-</b> o preposición + wen/wem. Worauf wartest du? – Auf den Bus. Ich warte <b>darauf</b>. / Auf wen wartest du? – Auf Eva. Ich warte <b>auf sie</b>.
+G b|da(r)- que anuncia una frase|Ich freue mich <b>darauf</b>, dass du kommst. Ich freue mich <b>darauf</b>, dich <b>zu sehen</b>. (zu si el sujeto es el mismo)
+N Ich interessiere mich dafür,|wie|die Firma|arbeitet
+V die Stelle, -n=puesto; die Stellenanzeige, -n=oferta de empleo; die Bewerbung, -en=solicitud; der Lebenslauf, ⸚e=currículum; das Anschreiben, -=carta de presentación; das Vorstellungsgespräch, -e=entrevista; sich bewerben um (+Akk)=solicitar; das Gehalt, ⸚er=sueldo; der Vertrag, ⸚e=contrato; die Überstunde, -n=hora extra; der Vorgesetzte, -n=superior; die Teilzeit=media jornada; befristet=temporal; kündigen=despedir, renunciar; die Voraussetzung, -en=requisito; teamfähig=con capacidad de equipo; sich entschuldigen für (+Akk)=disculparse por; zuständig=responsable
+C Wenn ich reich ___, würde ich nicht arbeiten.|wäre|war|würde|sein → wäre.
+C Wenn ich du ___, würde ich mich bewerben.|wäre|bin|hätte|Fórmula para consejos.
+C ___ interessierst du dich? – Für Technik.|Wofür|Worauf|Für wen|Cosa: wofür.
+C Ich warte auf meinen Chef. Wartest du auch ___?|auf ihn|darauf|worauf|Persona: preposición + pronombre.
+C Ich freue mich ___, dass es geklappt hat.|darüber|davon|dafür|sich freuen über: hecho ocurrido.
+C ___ Sie mir sagen, wer zuständig ist?|Könnten|Konnten|Hätten|Cortesía: könnten.
+F Ich ___ gern mehr Geld. (haben, deseo)|hätte|Konjunktiv II
+F Wenn ich Zeit hätte, ___ ich dir helfen. (werden)|würde|würde + infinitivo
+F ___ denkst du? – An den Urlaub.|Woran|denken an, cosa
+F Er hat sich ___ entschuldigt, dass er zu spät war.|dafür|sich entschuldigen für
+F Ich bewerbe mich ___ eine Stelle als Ingenieur.|um/auf|+ Akkusativ
+F Wenn er pünktlich ___, wäre der Chef zufrieden. (sein)|wäre|irreal
+O Si tuviera más experiencia me contratarían.|Wenn ich mehr Erfahrung hätte würden sie mich einstellen/Sie würden mich einstellen wenn ich mehr Erfahrung hätte
+O ¿De qué depende el sueldo?|Wovon hängt das Gehalt ab
+O Me gustaría trabajar en Siemens.|Ich würde gern bei Siemens arbeiten
+T En tu lugar hablaría con el jefe.|An deiner Stelle würde ich mit dem Chef sprechen.
+T Disculpe el retraso.|Entschuldigen Sie bitte die Verspätung.
+T Me alegro de poder empezar el lunes.|Ich freue mich darüber, dass ich am Montag anfangen kann.
+T ¿Podría decirme cuándo empieza el trabajo?|Könnten Sie mir sagen, wann die Arbeit beginnt?
+D Wir melden uns nächste Woche telefonisch bei Ihnen.
+D Wenn Sie noch Fragen hätten, könnten Sie mich jederzeit anrufen.
+A freundlich / unfreundlich|Könnten Sie mir bitte helfen? Setzen Sie sich doch. Kommen Sie bitte herein.
+R Tipps für die Bewerbung|Wer sich in Deutschland um eine Stelle bewirbt, sollte seine Unterlagen gut vorbereiten. Zu einer Bewerbung gehören meistens ein Anschreiben, ein Lebenslauf und Zeugnisse. Der Lebenslauf sollte höchstens zwei Seiten lang sein. Ein Foto ist nicht vorgeschrieben, viele Bewerber schicken aber trotzdem eins mit. Informieren Sie sich vor dem Gespräch über die Firma und überlegen Sie sich eigene Fragen. Wer gar nichts fragt, wirkt schnell uninteressiert. Und wenn Sie nervös sind: Das ist normal, und Sie dürfen es auch sagen.
+Q Der Lebenslauf sollte sehr ausführlich sein.|f
+Q Man muss ein Foto mitschicken.|f
+Q Es ist gut, im Gespräch Fragen zu stellen.|r
+Q Man darf zugeben, dass man nervös ist.|r
+W b|Escribe un Anschreiben corto para una Werkstudentenstelle en un operador de red (100 palabras).
+W b|«Wenn ich im Lotto gewinnen würde…» Escribe 80 palabras con al menos cinco Konjunktiv II.
+S Bewerbungsgespräch|Du bist Personalchef und stellst mir typische Fragen im Vorstellungsgespräch.|Guten Morgen, nehmen Sie bitte Platz. Warum haben Sie sich bei uns beworben?
+S Anruf bei einer Firma|Du arbeitest in der Personalabteilung. Ich rufe wegen einer Stellenanzeige an.|Personalabteilung, Schneider, guten Tag!
+U c5|b|Kapitel 5 · Umweltfreundlich?|Komparativ y Superlativ ante sustantivo, damit, um … zu
+G b|Comparativo delante del sustantivo|Adjetivo + <b>-er</b> + <b>terminación normal</b>: ein kleiner<b>es</b> Auto, eine besser<b>e</b> Idee, mit einem größer<b>en</b> Haus. Excepción: <b>mehr</b> y <b>weniger</b> no se declinan.
+E Wir|brauchen|umweltfreundlichere Autos|
+G b|Superlativo delante del sustantivo|<b>der/die/das</b> + adjetivo + <b>-(e)st</b> + terminación: das billigst<b>e</b> Produkt, mit dem schnellst<b>en</b> Zug.
+G b|Finalidad: damit y um … zu|<b>um … zu</b> si el sujeto es el mismo. <b>damit</b> si es distinto (y también vale con el mismo). Con damit no uses wollen.
+N Ich fahre Rad,|um|die Umwelt|zu schützen
+N Ich mache das Licht aus,|damit|wir Strom|sparen
+G b|El tiempo atmosférico|Es <b>regnet / schneit / ist bewölkt / ist windig</b>. Es <b>gibt</b> ein Gewitter. Morgen <b>soll</b> es sonnig werden.
+V die Umwelt=medio ambiente; der Umweltschutz=protección ambiental; der Müll=basura; vermeiden=evitar; die Verpackung, -en=envase; wiederverwenden=reutilizar; der Verbrauch=consumo; verschwenden=derrochar; sparen=ahorrar; der Klimawandel=cambio climático; die erneuerbare Energie, -n=energía renovable; nachhaltig=sostenible; schädlich=perjudicial; das Gewitter, -=tormenta; der Sturm, ⸚e=temporal; bewölkt=nublado; der Schauer, -=chubasco; die Vorhersage, -n=pronóstico
+C Das ist ein ___ Auto als mein altes.|sparsameres|sparsamer|sparsamere|Neutro con ein: -er + -es.
+C Wir suchen eine ___ Lösung.|bessere|besser|besserer|Femenino Akk: -e.
+C Das ist der ___ Fluss Europas.|längste|längster|am längsten|Con artículo: -ste.
+C Ich trenne Müll, ___ die Umwelt zu schützen.|um|damit|für|Mismo sujeto con zu: um.
+C Ich erkläre es noch einmal, ___ du es verstehst.|damit|um|dass|Sujetos distintos: damit.
+C Er kauft ___ Fleisch als früher.|weniger|wenigeres|wenigere|weniger no se declina.
+F Ich brauche eine ___ Wohnung. (klein, Komparativ)|kleinere|femenino Akk
+F Das ist das ___ Produkt im Laden. (gut, Superlativ)|beste|irregular
+F Wir fahren Zug, ___ weniger CO2 zu produzieren.|um|mismo sujeto, con zu
+F Mach das Fenster zu, ___ es warm bleibt.|damit|sujetos distintos
+F Mit einem ___ Fahrrad wäre ich schneller. (neu, Komparativ)|neueren|Dativ
+F Man sollte duschen, ___ zu baden. (en vez de)|statt/anstatt|statt … zu
+O Voy en bicicleta para ahorrar dinero.|Ich fahre Fahrrad um Geld zu sparen/Um Geld zu sparen fahre ich Fahrrad
+O Necesitamos soluciones más baratas.|Wir brauchen billigere Lösungen
+O Hablo despacio para que todos me entiendan.|Ich spreche langsam damit mich alle verstehen/Ich spreche langsam damit alle mich verstehen/Damit mich alle verstehen spreche ich langsam
+T Mañana habrá tormenta.|Morgen gibt es ein Gewitter.
+T Este es el edificio más moderno de la ciudad.|Das ist das modernste Gebäude der Stadt.
+T Compro menos plástico para evitar basura.|Ich kaufe weniger Plastik, um Müll zu vermeiden.
+T Tenemos que consumir menos energía.|Wir müssen weniger Energie verbrauchen.
+D Am Nachmittag kommt es im Süden zu starken Gewittern.
+D Um Energie zu sparen, schalten wir nachts die Heizung aus.
+A lange Sätze|Ich fahre mit dem Rad zur Arbeit, damit ich mich bewege, Geld spare und die Umwelt schütze.
+R Essen retten|In Deutschland landen jedes Jahr viele Lebensmittel im Müll, obwohl man sie noch essen könnte. Um das zu ändern, haben junge Leute eine Internetplattform gegründet. Dort kann man Lebensmittel anbieten, die man selbst nicht mehr braucht. In vielen Städten gibt es außerdem öffentliche Kühlschränke, damit jeder etwas bringen oder mitnehmen kann. Lena macht seit zwei Jahren mit. Sie holt abends Brot bei einer Bäckerei ab und verteilt es in ihrer Nachbarschaft. „Es ist einfacher, als viele denken“, sagt sie.
+Q Man kann auf der Plattform Lebensmittel abgeben.|r
+Q Nur Mitglieder dürfen die öffentlichen Kühlschränke benutzen.|f
+Q Lena holt morgens Brot ab.|f
+Q Lena findet die Aktion nicht schwierig.|r
+W b|Foro: ¿qué haces tú por el medio ambiente? Da tres consejos con um … zu o damit (80 palabras).
+W p|¿Renovables o confort? Opina sobre la transición energética en Alemania y Perú (120 palabras).
+S Umweltaktion planen|Wir planen zusammen eine Umweltaktion im Wohnheim.|Wir sollten wirklich etwas gegen den vielen Müll tun. Hast du eine Idee?
+S Wetter-Smalltalk|Du bist ein Kollege und machst Smalltalk über das Wetter und das Wochenende.|Was für ein Wetter heute, oder?
+U c6|b|Kapitel 6 · Blick nach vorn|Futur I, n-Deklination, relativos en Dativ y con preposición
+G b|Futur I|<b>werden + Infinitiv</b>. Se usa para pronósticos, promesas y suposiciones. Para planes concretos basta el presente: Morgen <b>fahre</b> ich nach Köln.
+E In zwanzig Jahren|werden|viele Autos von allein|fahren
+E Er|wird|wohl zu Hause|sein
+G b|n-Deklination|Algunos masculinos llevan <b>-(e)n</b> en todo salvo Nominativ singular: der Kollege → den Kolleg<b>en</b>; der Herr → Herr<b>n</b>; der Mensch, der Student, der Nachbar, der Kunde, der Junge, der Polizist, der Name (Gen. des Name<b>ns</b>).
+G b|Relativsätze: Nominativ y Akkusativ|El relativo toma el género del sustantivo y el <b>caso de su función</b>. El verbo va al final.
+N Das ist der Mann,|der|hier|arbeitet
+N Das ist der Mann,|den|ich gestern getroffen|habe
+G b|Relativsätze: Dativ y preposición|Dativ: <b>dem, der, dem, denen</b>. La preposición va <b>delante</b> del relativo.
+N Das ist die Kollegin,|der|ich geholfen|habe
+N Das sind die Leute,|mit denen|ich|wohne
+V die Zukunft=futuro; die Prognose, -n=pronóstico; der Vorsatz, ⸚e=propósito; die Erwartung, -en=expectativa; vorhaben=tener previsto; sich vornehmen=proponerse; vermutlich=presumiblemente; wahrscheinlich=probablemente; bestimmt=seguramente; die Entwicklung, -en=desarrollo; die Erfindung, -en=invento; der Forscher, -=investigador; der Fortschritt, -e=progreso; ersetzen=sustituir; sich verändern=cambiar; der Satellit, -en=satélite; das Lied, -er=canción
+C Laut Vorhersage ___ es morgen regnen.|wird|werde|will|Pronóstico: werden + Infinitiv, 3.ª persona.
+C Kennst du den neuen ___?|Kollegen|Kollege|Kolleges|n-Deklination, Akk.
+C Das ist der Freund, ___ ich vertraue.|dem|den|der|vertrauen + Dativ.
+C Die Stadt, in ___ ich lebe, ist groß.|der|die|dem|Wo? Dativ femenino.
+C Die Kinder, mit ___ er spielt, sind laut.|denen|den|die|Dativ plural: denen.
+C Der Film, ___ wir gesehen haben, war lang.|den|der|dem|Akk masculino.
+F Es ___ morgen wahrscheinlich schneien. (werden)|wird|Futur I
+F Ich habe mit Herr___ Müller gesprochen. (terminación)|n|n-Deklination
+F Das Thema, über ___ wir sprechen, ist wichtig.|das|neutro Akk
+F Der Bus, auf ___ ich warte, kommt nicht.|den|warten auf + Akk
+F Die Frau, ___ das Auto gehört, ist nicht da.|der|gehören + Dativ
+F Wir helfen dem ___. (der Student)|Studenten|n-Deklination
+O El próximo año buscaré trabajo.|Nächstes Jahr werde ich Arbeit suchen/Ich werde nächstes Jahr Arbeit suchen
+O Este es el libro del que hablé.|Das ist das Buch von dem ich gesprochen habe
+O Los amigos con los que viajo son de Perú.|Die Freunde mit denen ich reise kommen aus Peru
+T Me he propuesto hacer más deporte.|Ich habe mir vorgenommen, mehr Sport zu machen.
+T Probablemente vendrá más tarde.|Er wird wahrscheinlich später kommen.
+T La empresa en la que trabajo es pequeña.|Die Firma, in der ich arbeite, ist klein.
+T Le escribo a un cliente.|Ich schreibe einem Kunden.
+D Ich nehme mir vor, jeden Tag zehn neue Wörter zu lernen.
+D Die Leute, mit denen ich wohne, sind sehr nett.
+A ss / ß|Fluss, Fuß; Masse, Maße; muss, Muße
+R Gute Vorsätze|Jedes Jahr am 31. Dezember nimmt sich Miriam viel vor: mehr Sport, weniger Handy, gesünder essen. Meistens hat sie im Februar schon alles vergessen. Dieses Jahr will sie es anders machen. Sie hat nur einen einzigen Vorsatz, der sehr klein ist: Sie wird jeden Tag fünf Minuten spazieren gehen. Die Idee hat sie von einem Kollegen, mit dem sie oft zu Mittag isst. Er meint, dass kleine Ziele leichter zu erreichen sind. Ob es klappt, wird sie uns im nächsten Winter erzählen.
+Q Miriam hat ihre Vorsätze bisher meistens nicht lange eingehalten.|r
+Q Dieses Jahr hat sie viele Vorsätze.|f
+Q Der Tipp kommt von einem Kollegen.|r
+Q Sie weiß schon, dass es funktioniert.|f
+W b|Tus propósitos y planes para el próximo año (80–100 palabras). Usa Futur I y dos relativos.
+W p|¿Cómo será la energía en 2050? Escribe tu pronóstico (120 palabras).
+S Pläne nach dem Studium|Du bist eine Studienkollegin und fragst mich nach meinen Zukunftsplänen.|Bald sind wir fertig mit dem Studium. Was hast du danach vor?
+S Der Wahrsager|Du bist ein lustiger Wahrsager. Ich stelle Fragen zu meiner Zukunft.|Willkommen! Meine Kristallkugel ist heute besonders klar. Was möchtest du wissen?

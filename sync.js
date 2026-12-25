@@ -1,7 +1,7 @@
 // Estado y sincronización. La fuente de verdad es progreso.json en un repositorio privado de GitHub.
 // En el dispositivo solo queda una copia temporal de lo que aún no se ha subido.
 const KEY='deutsch.v1';
-const empty=()=>({v:2,done:{},errors:[],solved:{},days:[],texts:[],extra:[],drafts:{}});
+const empty=()=>({v:2,done:{},errors:[],solved:{},days:[],texts:[],extra:[],drafts:{},srs:{},cur:null});
 const ekey=e=>e.q+'|'+e.a;
 function migrate(o){const s=Object.assign(empty(),o||{});if(o&&o.v!==2){s.v=2;const ex=(o.extra||[]);
   s.done={};for(const[k,v]of Object.entries(o.done||{})){const m=k.match(/^gap(\d+)$/);const i=m?+m[1]:-1;const id=i>=10&&ex[i-10]?'ia:'+ex[i-10][1]:k;s.done[id]=Array.isArray(v)?v:[v?1:0,1]}
@@ -9,7 +9,7 @@ function migrate(o){const s=Object.assign(empty(),o||{});if(o&&o.v!==2){s.v=2;co
  return s}
 function merge(a,b){const r=empty();
  const newest=(x,y)=>{const o={...x};for(const k in y)if(!o[k]||y[k][1]>o[k][1])o[k]=y[k];return o};
- r.done=newest(a.done,b.done);r.drafts=newest(a.drafts,b.drafts);
+ r.done=newest(a.done,b.done);r.drafts=newest(a.drafts,b.drafts);r.srs=newest(a.srs,b.srs);r.cur=!a.cur?b.cur:!b.cur?a.cur:(b.cur[1]>a.cur[1]?b.cur:a.cur);
  r.solved={...a.solved};for(const k in b.solved)r.solved[k]=Math.max(r.solved[k]||0,b.solved[k]);
  const m={};[...a.errors,...b.errors].forEach(e=>{const k=ekey(e);if(!m[k]||e.t>m[k].t)m[k]=e});
  r.errors=Object.values(m).filter(e=>e.t>(r.solved[ekey(e)]||0)).sort((x,y)=>x.t-y.t);

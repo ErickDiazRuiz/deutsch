@@ -1,0 +1,224 @@
+U a1|a|Satzbau: el verbo manda|Posición del verbo, preguntas, separables y modales
+G a|El mapa de la oración|Toda oración principal alemana tiene cuatro zonas. El verbo conjugado está <b>siempre</b> en la segunda; la segunda parte verbal (infinitivo, participio, prefijo) cierra la frase.
+E Ich|lerne|heute Deutsch|
+E Heute|lerne|ich Deutsch|
+E Ich|muss|heute Deutsch|lernen
+E Ich|rufe|dich morgen|an
+E Gestern|habe|ich Deutsch|gelernt
+G a|Inversión: tu error más frecuente|Si la frase empieza por <b>dann, zuerst, danach, heute, also, deshalb…</b>, el sujeto pasa <b>detrás</b> del verbo. En español decimos «después yo voy»; en alemán, «después voy yo».
+E Zuerst|frühstücke|ich|
+E Danach|gehe|ich in die Uni|
+E Dann|treffe|ich meine Freunde|
+G a|Preguntas|W-Frage: palabra interrogativa en posición 1, verbo en 2. Ja/Nein-Frage: el verbo va <b>primero</b>.
+E Wo|wohnst|du?|
+E |Kommst|du heute|mit?
+G a|Conectores de posición 0|<b>und, aber, oder, denn, sondern</b> no cuentan: después sigue el orden normal. Ich bin müde, <b>aber</b> ich <b class="v">lerne</b> noch.
+V aufstehen=levantarse; frühstücken=desayunar; einkaufen=hacer la compra; anrufen=llamar por teléfono; abholen=recoger; mitkommen=venir también; anfangen=empezar; aufräumen=ordenar; zuerst=primero; danach=después; schließlich=finalmente; meistens=la mayoría de las veces; der Alltag=vida cotidiana; die Gewohnheit, -en=costumbre
+C Morgen ___ ins Kino.|gehe ich|ich gehe|gehen ich|«Morgen» ocupa el lugar 1.
+C Wann ___ du auf?|stehst|steht|aufstehst|aufstehen es separable: stehst … auf.
+C Ich bin müde, aber ___ noch.|ich arbeite|arbeite ich|ich arbeiten|aber = posición 0, orden normal.
+C ___ du heute Zeit?|Hast|Haben|Du hast|Pregunta de sí/no: verbo primero.
+C Er möchte am Samstag lange ___.|schlafen|schläft|zu schlafen|Con modal, infinitivo al final y sin zu.
+C Danach ___ wir die Küche auf.|räumen|aufräumen|wir räumen|Prefijo al final: räumen … auf.
+F Zuerst ___ ich Kaffee. (trinken)|trinke|1.ª persona
+F Der Kurs fängt um neun Uhr ___.|an|prefijo de anfangen
+F Heute ___ ich nicht kommen. (können)|kann|modal, ich
+F Am Abend ___ meine Mutter mich an. (rufen)|ruft|3.ª persona
+F Wohin ___ ihr am Wochenende? (fahren)|fahrt|2.ª plural
+F Dann ___ er die Zeitung. (lesen)|liest|cambia la vocal
+O Después voy al gimnasio.|Danach gehe ich ins Fitnessstudio
+O Hoy tengo que lavar la ropa.|Heute muss ich meine Wäsche waschen/Ich muss heute meine Wäsche waschen
+O ¿Me recoges mañana?|Holst du mich morgen ab
+T Primero me ducho y después desayuno.|Zuerst dusche ich und danach frühstücke ich.
+T El sábado visito a mis amigos en Mannheim.|Am Samstag besuche ich meine Freunde in Mannheim.
+T ¿A qué hora empieza la película?|Um wie viel Uhr fängt der Film an?
+D Am Montag stehe ich um sieben Uhr auf.
+D Danach fahre ich mit der Straßenbahn zur Uni.
+W a|Describe tu día (50–60 palabras). Empieza al menos cuatro frases con zuerst, dann, danach, am Abend.
+S Ein neuer Mitbewohner|Du bist ein neuer Mitbewohner im Wohnheim und fragst mich nach meinem Alltag.|Hallo! Ich bin neu hier. Wie sieht dein Tag normalerweise aus?
+U a2|a|Artículos y casos|Nominativ, Akkusativ, Dativ, posesivos, pronombres y negación
+G a|Qué hace cada caso|<b>Nominativ</b> = sujeto (¿quién?). <b>Akkusativ</b> = objeto directo (¿qué?/¿a quién?). <b>Dativ</b> = objeto indirecto (¿a quién le…?). Solo el masculino cambia en Akkusativ.
+E Der Mann|gibt|dem Kind den Ball|
+E Ich|zeige|der Kollegin das Büro|
+G a|Tabla de artículos|<table><tr><th></th><th>m</th><th>f</th><th>n</th><th>pl</th></tr><tr><th>Nom</th><td>der</td><td>die</td><td>das</td><td>die</td></tr><tr><th>Akk</th><td><b class="v">den</b></td><td>die</td><td>das</td><td>die</td></tr><tr><th>Dat</th><td><b class="v">dem</b></td><td><b class="v">der</b></td><td><b class="v">dem</b></td><td><b class="v">den</b> +n</td></tr></table>
+G a|Verbos con Dativ|Estos verbos piden Dativ aunque en español parezcan directos: <b>helfen, danken, gefallen, gehören, schmecken, passen, antworten, gratulieren</b>. Ich helfe <b>dir</b>. Das gefällt <b>mir</b>.
+G a|kein o nicht|<b>kein</b> niega un sustantivo sin artículo o con ein: Ich habe <b>kein</b> Auto. <b>nicht</b> niega lo demás: Ich komme <b>nicht</b>. Das ist <b>nicht</b> mein Auto.
+V der Schlüssel, -=llave; die Rechnung, -en=factura, cuenta; das Geschenk, -e=regalo; die Nachricht, -en=mensaje, noticia; die Telefonnummer, -n=número de teléfono; der Nachbar, -n=vecino; schenken=regalar; leihen=prestar; gehören=pertenecer; gefallen=gustar; danken=agradecer; brauchen=necesitar; der Termin, -e=cita; das Fahrrad, ⸚er=bicicleta
+C Ich suche ___ Schlüssel.|meinen|mein|meinem|Akkusativ masculino: -en.
+C Das Fahrrad gehört ___ Bruder.|meinem|meinen|mein|gehören + Dativ.
+C Kannst du ___ helfen?|mir|mich|ich|helfen + Dativ.
+C Ich habe heute ___ Zeit.|keine|nicht|kein|die Zeit, sin artículo: keine.
+C Wir schenken ___ Mutter Blumen.|unserer|unsere|unseren|Persona que recibe: Dativ femenino.
+C Die Schuhe gefallen ___ nicht.|ihm|ihn|er|gefallen + Dativ.
+F Ich gebe ___ Lehrerin das Heft. (die)|der|Dativ femenino
+F Siehst du ___ Mann dort? (der)|den|Akkusativ
+F Wir danken ___ Nachbarn für die Hilfe. (unser, plural)|unseren|Dativ plural
+F Er kauft ___ Computer. (ein)|einen|Akkusativ masculino
+F Schmeckt ___ die Suppe? (du)|dir|Dativ
+F Das ist ___ mein Koffer. (negación)|nicht|no es kein
+O Le regalo un libro a mi hermana.|Ich schenke meiner Schwester ein Buch
+O No tengo coche.|Ich habe kein Auto
+O El examen no me gusta.|Die Prüfung gefällt mir nicht
+T ¿Puedes prestarme tu bicicleta?|Kannst du mir dein Fahrrad leihen?
+T Necesito un número de teléfono.|Ich brauche eine Telefonnummer.
+T Le escribo un mensaje a mi amigo.|Ich schreibe meinem Freund eine Nachricht.
+D Ich habe meinem Nachbarn den Schlüssel gegeben.
+D Dieses Fahrrad gehört mir nicht.
+W a|Escribe a quién le regalas qué en Navidad y por qué (40–60 palabras). Usa cinco Dativ.
+S Verloren!|Du arbeitest im Fundbüro. Ich habe etwas verloren und beschreibe es.|Guten Tag, Fundbüro. Was haben Sie denn verloren?
+U a3|a|Contar el pasado|Perfekt con haben/sein, Präteritum de sein, haben y modales
+G a|Perfekt|<b>haben/sein</b> en posición 2 + <b>Partizip II</b> al final. Es la forma normal al hablar.
+E Ich|habe|gestern lange|gearbeitet
+E Wir|sind|nach Mainz|gefahren
+G a|¿haben o sein?|<b>sein</b>: movimiento de A a B (gehen, fahren, fliegen, kommen), cambio de estado (aufwachen, einschlafen, wachsen, werden) y <b>sein, bleiben, passieren</b>. El resto, <b>haben</b>, incluidos todos los reflexivos: Ich habe mich geduscht.
+G a|Formar el Partizip II|Regular: <b>ge-mach-t</b>. Irregular: <b>ge-schrieb-en</b>. Separable: <b>an-ge-rufen</b>. Sin ge-: verbos en -ieren (studiert) y con be-, ver-, er-, ent-, ge-, zer- (besucht, verstanden).
+G a|Präteritum al hablar|sein, haben y los modales se usan en Präteritum: ich <b>war</b>, ich <b>hatte</b>, ich <b>konnte, musste, wollte, durfte, sollte</b>. Sin Umlaut.
+E Ich|musste|am Samstag|arbeiten
+V gestern=ayer; vorgestern=anteayer; letzte Woche=la semana pasada; passieren=ocurrir; vergessen=olvidar; verlieren=perder; umziehen=mudarse; bleiben=quedarse; einschlafen=dormirse; gewinnen=ganar; das Erlebnis, -se=experiencia vivida; die Kindheit=infancia
+C Wir ___ zu Hause geblieben.|sind|haben|werden|bleiben va con sein.
+C Ich habe dich ___.|angerufen|geanruft|angeruft|Separable irregular: an-ge-rufen.
+C Er ___ sich im Bad rasiert.|hat|ist|war|Reflexivo: siempre haben.
+C Als Kind ___ ich nicht schwimmen.|konnte|könnte|kann|Pasado sin Umlaut; könnte = podría.
+C Ich habe die Aufgabe nicht ___.|verstanden|geverstanden|versteht|ver- no lleva ge-.
+C Was ___ passiert?|ist|hat|wird|passieren va con sein.
+F Sie ___ um acht Uhr aufgestanden. (sie, singular)|ist|cambio de estado
+F Ich habe in Lima ___. (studieren)|studiert|-ieren, sin ge-
+F Gestern ___ ich krank. (sein, Präteritum)|war|pasado de sein
+F Wir haben viel ___. (sprechen)|gesprochen|irregular
+F Er hat seinen Pass ___. (verlieren)|verloren|sin ge-
+F Letztes Jahr ___ ich keine Zeit. (haben, Präteritum)|hatte|pasado de haben
+O Ayer me quedé dormido temprano.|Gestern bin ich früh eingeschlafen/Ich bin gestern früh eingeschlafen
+O Hemos comido en un restaurante.|Wir haben in einem Restaurant gegessen
+O Tuve que esperar mucho.|Ich musste lange warten
+T El año pasado me mudé a Fráncfort.|Letztes Jahr bin ich nach Frankfurt umgezogen.
+T ¿Has visto mi mensaje?|Hast du meine Nachricht gesehen?
+T No pude venir porque estaba enfermo.|Ich konnte nicht kommen, weil ich krank war.
+D Am Wochenende sind wir ins Kino gegangen.
+D Ich wollte dich anrufen, aber mein Handy war kaputt.
+W a|Cuenta tu último fin de semana en Perfekt (60 palabras).
+S Montagmorgen|Du bist eine Kollegin und fragst mich nach meinem Wochenende.|Guten Morgen! Na, wie war dein Wochenende?
+U a4|a|Lugar, dirección y tiempo|Preposiciones con Akkusativ, Dativ o los dos
+G a|Siempre el mismo caso|<b>Akkusativ:</b> durch, für, gegen, ohne, um. <b>Dativ:</b> aus, bei, mit, nach, seit, von, zu, gegenüber.
+G a|Wechselpräpositionen|<b>an, auf, hinter, in, neben, über, unter, vor, zwischen</b>. ¿Wohin? (hacia dónde) → Akkusativ. ¿Wo? (dónde) → Dativ.
+E Ich|lege|das Buch auf den Tisch|
+E Das Buch|liegt|auf dem Tisch|
+G a|stellen o stehen|Acción + Akkusativ: <b>stellen, legen, setzen, hängen</b>. Estado + Dativ: <b>stehen, liegen, sitzen, hängen</b>.
+G a|¿nach, zu, in o auf?|<b>nach</b> ciudades y países sin artículo, y nach Hause. <b>in</b> + Akk países con artículo y espacios cerrados: in die Schweiz, ins Kino. <b>zu</b> personas y destinos: zum Arzt, zur Uni.
+G a|Tiempo|<b>um</b> hora, <b>am</b> día y parte del día, <b>im</b> mes y estación, <b>vor</b> + Dat hace…, <b>seit</b> + Dat desde hace (con presente), <b>von … bis</b>.
+E Seit einem Jahr|wohne|ich in Frankfurt|
+V die Haltestelle, -n=parada; die Kreuzung, -en=cruce; die Ampel, -n=semáforo; geradeaus=todo recto; links=a la izquierda; rechts=a la derecha; das Regal, -e=estante; der Schrank, ⸚e=armario; die Ecke, -n=esquina; gegenüber=enfrente; die Richtung, -en=dirección; abbiegen=girar
+C Ich stelle die Flasche in ___ Kühlschrank.|den|dem|der|Wohin? Akkusativ.
+C Die Jacke hängt ___ Schrank.|im|in den|ins|Wo? in dem = im.
+C Ich lerne ___ zwei Jahren Deutsch.|seit|vor|für|Sigue en el presente: seit.
+C Am Freitag gehe ich ___ Arzt.|zum|nach|im|Personas: zu.
+C Er fährt ___ die Schweiz.|in|nach|zu|País con artículo: in + Akk.
+C Das Geschenk ist für ___ Schwester.|meine|meiner|meinem|für + Akkusativ.
+F Wir treffen uns ___ 18 Uhr.|um|hora
+F ___ Sommer fahre ich nach Peru.|Im|estación
+F Der Hund liegt unter ___ Tisch. (der)|dem|Wo? Dativ
+F Ich gehe heute ohne ___ Jacke raus. (mein)|meine|ohne + Akkusativ
+F Sie ist ___ drei Tagen angekommen.|vor|hace tres días
+F Ich fahre mit ___ U-Bahn. (die)|der|mit + Dativ
+O Pongo la silla junto a la ventana.|Ich stelle den Stuhl neben das Fenster
+O La parada está enfrente del banco.|Die Haltestelle ist gegenüber der Bank
+O Desde septiembre voy al curso de alemán.|Seit September besuche ich den Deutschkurs/Ich besuche seit September den Deutschkurs
+T Voy a casa en bicicleta.|Ich fahre mit dem Fahrrad nach Hause.
+T El libro está en el estante.|Das Buch steht im Regal.
+T Gire a la izquierda en el semáforo.|Biegen Sie an der Ampel links ab.
+D Gehen Sie geradeaus und dann an der Kreuzung rechts.
+D Die Apotheke ist neben dem Supermarkt.
+W a|Describe tu habitación: dónde está cada cosa (60 palabras).
+S Nach dem Weg fragen|Du bist ein Tourist in Frankfurt und fragst mich nach dem Weg.|Entschuldigung, wie komme ich zum Hauptbahnhof?
+U a5|a|Unir frases|dass, weil, wenn, als, ob, damit y el verbo al final
+G a|El Nebensatz|Tras <b>dass, weil, wenn, als, ob, obwohl, seit, bevor…</b> el verbo conjugado va al <b>final</b>.
+N Ich glaube,|dass|er heute|kommt
+N Ich weiß nicht,|ob|sie Zeit|hat
+N Er sagt,|dass|er gestern gearbeitet|hat
+G a|wenn o als|<b>als</b>: una sola vez en el pasado (también una etapa única). <b>wenn</b>: presente, futuro o algo repetido. Truco: si puedes decir «cada vez que», es <b>wenn</b>.
+E Als ich klein war,|spielte|ich viel Fußball|
+E Wenn ich Zeit habe,|koche|ich|
+G a|Preguntas indirectas|Con interrogativo, este hace de conector: Weißt du, <b>wo</b> der Bahnhof <b class="v">ist</b>? Si es de sí/no, <b>ob</b>.
+N Können Sie mir sagen,|wann|der Zug|abfährt?
+V glauben=creer; hoffen=esperar (tener esperanza); vermuten=suponer; Bescheid sagen=avisar; der Grund, ⸚e=motivo; die Meinung, -en=opinión; wahrscheinlich=probablemente; immer wenn=cada vez que; damals=entonces, en aquella época; die Ahnung=idea, noción; überzeugt=convencido; eigentlich=en realidad
+C ___ ich zehn Jahre alt war, zogen wir um.|Als|Wenn|Ob|Una sola vez en el pasado.
+C ___ ich nach Peru fliege, besuche ich immer meine Familie.|Wenn|Als|Dass|Repetido: wenn.
+C Ich frage mich, ___ der Kurs heute stattfindet.|ob|dass|wenn|Pregunta de sí/no indirecta.
+C Ich denke, dass Deutsch nicht so schwer ___.|ist|sein|es ist|Verbo conjugado al final.
+C Sag mir bitte, wann du ___.|ankommst|kommst an|an kommst|En Nebensatz el separable va unido.
+C Ich hoffe, ___ du bald gesund wirst.|dass|ob|das|dass = conector.
+F Ich weiß, dass du viel gearbeitet ___. (haben)|hast|auxiliar al final
+F Weißt du, wo mein Schlüssel ___? (sein)|ist|al final
+F Wenn es ___, bleibe ich zu Hause. (regnen)|regnet|al final
+F ___ ich gestern nach Hause kam, war niemand da.|Als|una vez
+F Er fragt, ___ wir mitkommen oder nicht.|ob|sí/no
+F Ich finde es schade, ___ du nicht kommst.|dass|hecho
+O No sé si él tiene tiempo.|Ich weiß nicht ob er Zeit hat
+O Cuando era niño vivía en Lima.|Als ich ein Kind war wohnte ich in Lima/Ich wohnte in Lima als ich ein Kind war
+O Creo que el banco está cerrado.|Ich glaube dass die Bank geschlossen ist
+T ¿Puede decirme dónde está la farmacia?|Können Sie mir sagen, wo die Apotheke ist?
+T Espero que apruebes el examen.|Ich hoffe, dass du die Prüfung bestehst.
+T Cuando tengo tiempo, salgo a correr.|Wenn ich Zeit habe, gehe ich laufen.
+D Ich weiß nicht, ob der Supermarkt heute geöffnet ist.
+D Als ich in Deutschland ankam, war alles neu für mich.
+W a|Escribe sobre tu infancia (60–80 palabras). Usa als dos veces y wenn dos veces.
+S Neugierige Freundin|Du bist eine neugierige Freundin und fragst mich nach meiner Kindheit.|Erzähl mal: Wie war das, als du klein warst?
+U a6|a|Adjetivos y comparaciones|Declinación en tres tablas, Komparativ y Superlativ
+G a|La idea clave|El caso y el género se marcan <b>una vez</b>. Si el artículo ya los muestra, el adjetivo lleva <b>-e/-en</b>. Si no, el adjetivo toma la terminación del artículo.
+G a|Con der/die/das|<table><tr><th></th><th>m</th><th>f</th><th>n</th><th>pl</th></tr><tr><th>Nom</th><td>der rot<b>e</b></td><td>die rot<b>e</b></td><td>das rot<b>e</b></td><td>die rot<b>en</b></td></tr><tr><th>Akk</th><td>den rot<b>en</b></td><td>die rot<b>e</b></td><td>das rot<b>e</b></td><td>die rot<b>en</b></td></tr><tr><th>Dat</th><td>dem rot<b>en</b></td><td>der rot<b>en</b></td><td>dem rot<b>en</b></td><td>den rot<b>en</b></td></tr></table>
+G a|Con ein/kein/mein|<table><tr><th></th><th>m</th><th>f</th><th>n</th><th>pl (meine)</th></tr><tr><th>Nom</th><td>ein rot<b>er</b></td><td>eine rot<b>e</b></td><td>ein rot<b>es</b></td><td>meine rot<b>en</b></td></tr><tr><th>Akk</th><td>einen rot<b>en</b></td><td>eine rot<b>e</b></td><td>ein rot<b>es</b></td><td>meine rot<b>en</b></td></tr><tr><th>Dat</th><td>einem rot<b>en</b></td><td>einer rot<b>en</b></td><td>einem rot<b>en</b></td><td>meinen rot<b>en</b></td></tr></table>
+G a|Comparar|<b>-er als</b>: größer als. <b>(genau)so … wie</b>: so groß wie. Superlativo adverbial <b>am -sten</b>: Er läuft am schnellsten. Atributivo <b>der/die/das -ste</b>: das schnellste Auto. Irregulares: gut–besser–am besten, viel–mehr–am meisten, gern–lieber–am liebsten, hoch–höher–am höchsten.
+V bunt=de colores; dunkelblau=azul oscuro; hellgrün=verde claro; gestreift=a rayas; kariert=a cuadros; eng=estrecho; weit=ancho, lejos; bequem=cómodo; billig=barato; günstig=económico; teuer=caro; hässlich=feo; das Hemd, -en=camisa; der Mantel, ⸚=abrigo; die Größe, -n=talla
+C Ich kaufe einen ___ Mantel.|schwarzen|schwarzer|schwarze|Akk. masculino: -en.
+C Das ist ein ___ Haus.|schönes|schöne|schönen|ein no marca neutro: -es.
+C Mit der ___ Bluse siehst du gut aus.|weißen|weiße|weißer|Dativ: -en.
+C Der Zug ist schneller ___ der Bus.|als|wie|dass|Komparativ + als.
+C Sie spricht so gut Deutsch ___ ich.|wie|als|dann|so … wie.
+C Im Sommer ist es hier am ___.|heißesten|heißeste|heißer|Adverbial: am -sten.
+F Die ___ Schuhe sind bequem. (neu)|neuen|plural con die
+F Er hat ein ___ Fahrrad gekauft. (alt)|altes|neutro con ein
+F Mein Zimmer ist ___ als deins. (groß)|größer|Umlaut
+F Das ist der ___ Tag des Jahres. (kurz)|kürzeste|superlativo atributivo
+F Ich trinke Tee ___ als Kaffee. (gern)|lieber|irregular
+F Sie wohnt in einer ___ Wohnung. (klein)|kleinen|Dativ
+O Busco una camisa azul.|Ich suche ein blaues Hemd
+O Este abrigo es más caro que el otro.|Dieser Mantel ist teurer als der andere
+O Llevo mi chaqueta nueva.|Ich trage meine neue Jacke
+T Es el mejor restaurante de la ciudad.|Das ist das beste Restaurant der Stadt.
+T Me gustan los zapatos negros.|Mir gefallen die schwarzen Schuhe.
+T Fráncfort es más pequeña que Berlín.|Frankfurt ist kleiner als Berlin.
+D Die rote Jacke passt gut zu deiner schwarzen Hose.
+D Dieses Hemd ist billiger, aber das andere ist schöner.
+W a|Describe la ropa de dos personas y compáralas (60 palabras). Usa colores.
+S Im Kleidungsgeschäft|Du bist Verkäuferin in einem Kleidungsgeschäft.|Guten Tag! Suchen Sie etwas Bestimmtes?
+U a7|a|Reflexivos, imperativo y cortesía|sich, werden, imperativo, könnte y sollte
+G a|Pronombres reflexivos|Akk: mich, dich, sich, uns, euch, sich. Dat: <b>mir, dir</b>, sich, uns, euch, sich. Usa <b>mir/dir</b> cuando ya hay otro objeto: Ich wasche <b>mich</b>. / Ich wasche <b>mir</b> die Hände.
+E Ich|ziehe|mich|an
+E Heute|ziehe|ich mir eine Jacke|an
+G a|Imperativo|du: sin -st → <b>Komm!</b> (nimm, lies). ihr: <b>Kommt!</b> Sie: <b>Kommen Sie!</b> Con bitte, doch o mal suena más amable: Komm doch mal her!
+E |Mach|bitte das Fenster|zu!
+G a|Cortesía y consejos|<b>Könnten Sie…?</b>, <b>Würden Sie…?</b>, <b>Ich hätte gern…</b> Consejo: <b>Du solltest</b> mehr schlafen.
+E |Könnten|Sie mir bitte|helfen?
+G a|werden|werden + adjetivo o profesión = volverse, hacerse: Ich <b>werde</b> müde. Sie <b>wird</b> Ingenieurin. ich werde, du wirst, er wird.
+V sich anziehen=vestirse; sich beeilen=darse prisa; sich freuen auf (+Akk)=esperar con ilusión; sich freuen über (+Akk)=alegrarse de; sich ärgern über (+Akk)=enfadarse por; sich treffen mit=quedar con; sich fühlen=sentirse; sich erinnern an (+Akk)=acordarse de; sich ausruhen=descansar; höflich=educado; der Rat=consejo; empfehlen=recomendar
+C Ich putze ___ die Zähne.|mir|mich|sich|Hay objeto (die Zähne): Dativ.
+C Wir müssen ___ beeilen.|uns|sich|euch|wir → uns.
+C ___ bitte lauter, Tom!|Sprich|Spreche|Sprichst|du-Imperativ con cambio e→i.
+C Du siehst krank aus. Du ___ zum Arzt gehen.|solltest|solltet|sollten|Consejo: solltest.
+C Ich ___ gern einen Kaffee.|hätte|habe|wäre|Ich hätte gern = quisiera.
+C Ich freue mich ___ die Ferien nächste Woche.|auf|über|für|Futuro: auf.
+F Er ärgert ___ über den Lärm.|sich|3.ª persona
+F ___ Sie mir bitte helfen? (können, cortés)|Könnten|Konjunktiv II
+F Im Winter ___ es früh dunkel. (werden)|wird|es
+F Fühlst du ___ besser?|dich|du, Akk
+F Kinder, ___ bitte leise! (sein, ihr)|seid|imperativo irregular
+F Ich kaufe ___ ein neues Handy. (reflexivo)|mir|Dativ, hay objeto
+O Me alegro por el regalo.|Ich freue mich über das Geschenk
+O Deberías beber más agua.|Du solltest mehr Wasser trinken
+O ¿Podría abrir la ventana?|Könnten Sie bitte das Fenster öffnen/Könnten Sie das Fenster bitte öffnen
+T Me lavo las manos.|Ich wasche mir die Hände.
+T Date prisa, el tren sale en cinco minutos.|Beeil dich, der Zug fährt in fünf Minuten ab.
+T ¿Te acuerdas de mí?|Erinnerst du dich an mich?
+D Könnten Sie das bitte noch einmal wiederholen?
+D Ich habe mich sehr über deine Nachricht gefreut.
+W a|Un amigo está siempre cansado. Escríbele cinco consejos con solltest e imperativo.
+S Freund mit Problemen|Du bist ein Freund, der sehr gestresst ist. Ich gebe dir Ratschläge.|Ach, ich bin total müde und schlafe so schlecht. Was soll ich nur machen?

@@ -1,0 +1,34 @@
+U x1|x|Examen · Goethe-Zertifikat B1|Lesen, Hören, Schreiben, Sprechen
+G x|El examen de un vistazo|Cuatro módulos: <b>Lesen</b> 65 min · <b>Hören</b> unos 40 min · <b>Schreiben</b> 60 min · <b>Sprechen</b> unos 15 min, normalmente en pareja. Se pueden hacer por separado. Comprueba las condiciones actuales en goethe.de antes de inscribirte.
+G x|Schreiben|Tres partes: correo personal, opinión en un foro y correo formal. Antes de entregar revisa: posición del verbo, mayúsculas, puntos pedidos, saludo y despedida.
+G x|Sprechen|Tres partes: planificar algo juntos, presentar un tema y hablar sobre la presentación.
+G x|Redemittel: opinar|<b>Meiner Meinung nach</b> + verbo … · <b>Ich bin der Meinung, dass …</b> · <b>Ich sehe das anders.</b> · <b>Da hast du recht.</b>
+E Meiner Meinung nach|sollte|man weniger Fleisch|essen
+G x|Redemittel: planificar|<b>Ich schlage vor, dass …</b> · <b>Was hältst du davon, wenn …?</b> · <b>Einverstanden!</b> · <b>Wer kümmert sich um …?</b>
+G x|Redemittel: presentar|<b>Ich möchte über … sprechen.</b> · <b>Zuerst …, dann …, zum Schluss …</b> · <b>In meinem Heimatland …</b> · <b>Vielen Dank für Ihre Aufmerksamkeit.</b>
+V der Vorschlag, ⸚e=propuesta; vorschlagen=proponer; einverstanden=de acuerdo; zustimmen (+Dat)=estar de acuerdo con; widersprechen (+Dat)=contradecir; der Vorteil, -e=ventaja; der Nachteil, -e=desventaja; das Heimatland, ⸚er=país de origen; die Erfahrung, -en=experiencia; die Aufmerksamkeit=atención; zum Schluss=para terminar; sich kümmern um (+Akk)=encargarse de; die Gliederung, -en=esquema; das Beispiel, -e=ejemplo
+C Meiner Meinung nach ___ das falsch.|ist|es ist|sei|Posición 2: verbo.
+C Ich ___ vor, dass wir uns um acht treffen.|schlage|schlagen|vorschlage|vorschlagen es separable.
+C Was hältst du ___, wenn wir grillen?|davon|darauf|dafür|halten von.
+C Liebe Anna, ___ für deine Einladung!|vielen Dank|viele Dank|vielen Danke|Fórmula fija.
+F Ich bin ___ Meinung, dass das wichtig ist. (die)|der|Genitiv: der Meinung sein
+F Sehr ___ Damen und Herren,|geehrte|saludo formal
+F Ich stimme ___ zu. (du)|dir|zustimmen + Dativ
+F Wer ___ sich um die Getränke? (kümmern)|kümmert|3.ª persona
+O En mi opinión el tren es mejor.|Meiner Meinung nach ist der Zug besser/Der Zug ist meiner Meinung nach besser
+O Propongo que compremos un regalo.|Ich schlage vor dass wir ein Geschenk kaufen
+T Quisiera hablarles del tema del deporte.|Ich möchte über das Thema Sport sprechen.
+T En eso no estoy de acuerdo contigo.|Da stimme ich dir nicht zu.
+T Muchas gracias por su atención.|Vielen Dank für Ihre Aufmerksamkeit.
+D Ich bin der Meinung, dass man im Unterricht kein Handy benutzen sollte.
+D Was hältst du davon, wenn wir am Samstag zusammen einkaufen?
+R Forum: Handys im Unterricht|Tomas schreibt: Ich finde es richtig, dass Handys im Unterricht verboten sind. Früher habe ich selbst ständig Nachrichten gelesen und deshalb wenig gelernt. Leyla antwortet: Das sehe ich anders. Mit dem Handy kann man Wörter nachschlagen oder Übungen machen. Man sollte den Schülern lieber beibringen, wie man es sinnvoll benutzt. Ein Verbot löst das Problem nicht. Tomas: Da hast du teilweise recht. Vielleicht sollte der Lehrer entscheiden, wann man es benutzen darf.
+Q Tomas war früher durch sein Handy abgelenkt.|r
+Q Leyla ist für ein Verbot.|f
+Q Leyla findet Handys zum Lernen nützlich.|r
+Q Am Ende sind beide völlig verschiedener Meinung.|f
+W x|Teil 1, correo personal (unas 80 palabras): cuenta a un amigo tu fiesta, explica por qué algo salió especialmente bien y propón un encuentro.
+W x|Teil 2, foro (unas 80 palabras): «¿Deberían ser gratis los transportes públicos?» Da tu opinión.
+W x|Teil 3, correo formal (unas 40 palabras): no puedes ir a la cita con tu profesora. Discúlpate y pide otra fecha.
+S Teil 1: Gemeinsam planen|Wir sind Prüfungspartner und planen eine Abschiedsparty: Ort, Zeit, Essen, Geschenk. Mache Vorschläge und reagiere auf meine.|Also, unsere Kursleiterin geht weg. Wollen wir ihr eine Abschiedsparty organisieren?
+S Teil 2 und 3: Präsentation|Du bist Prüferin. Ich präsentiere ein Thema mit Erfahrung, Situation im Heimatland, Vor- und Nachteilen. Danach stellst du eine Frage und gibst Rückmeldung.|Guten Tag. Bitte stellen Sie Ihr Thema vor. Worüber möchten Sie sprechen?
