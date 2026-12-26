@@ -16,5 +16,5 @@ Verbos: `content/9-verbos.txt` (datos) y `verbos.js` (conjugador). Traducciones 
 
 - `metas/app.js`: pantallas y acciones. `metas/sync.js`: datos, sincronización, lectura de fotos con Gemini y clima. `metas/ui.js`: hojas, desplegables, calendario y gestos. `metas/idioma.js`: alemán de la interfaz.
 - Los datos van a `metas.json` y `fotos/` en `deutsch-datos`, nunca a este repositorio. Usa el acceso y la clave que ya guardó Mein Deutsch en cada dispositivo.
-- Al cambiar archivos, sube el número de `C` en `sw.js`.
+- Al cambiar archivos, sube el número de `C` en `sw.js` y el de `WEBV` en `pull.js` (deben ser iguales).
 - Clima: Open-Meteo. Iconos: Lucide (ISC).
