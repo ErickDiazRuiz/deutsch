@@ -6,7 +6,7 @@ function sheet(id,title,html,o={}){$('#'+id)?.remove();if(id!=='pk')$('#toast')?
  const el=$('#'+id),sh=el.firstElementChild;if(o.at&&wideUI()){const z=zoom()/100,r=o.at.getBoundingClientRect(),w=Math.max(260,r.width/z),h=Math.min(380,sh.offsetHeight),H=innerHeight/z,b=r.bottom/z;sh.style.cssText=`left:${Math.max(12,Math.min(r.left/z,innerWidth/z-w-12))}px;width:${w}px;top:${b+h+18>H&&r.top/z>h+18?r.top/z-h-6:Math.max(12,Math.min(b+6,H-h-12))}px;max-height:380px`}
  el.addEventListener('click',e=>{if(e.target===el||e.target.closest('[data-x]'))ask(id)});dragSheet(id,sh);tr(el);hist();return el}
 function shut(id){const el=$('#'+id);if(!el)return;el.removeAttribute('id');el.inert=true;el.querySelectorAll('[id]').forEach(x=>x.removeAttribute('id'));el.classList.add('out');setTimeout(()=>el.remove(),180);if(id==='pk')$('#dlg')?.classList.remove('bh');if(id==='apps')document.querySelectorAll('[data-a=apps]').forEach(b=>b.setAttribute('aria-expanded',false));hist()}
-const topSheet=()=>['pk','dlg','apps','quick','zb'].find(i=>$('#'+i));
+const topSheet=()=>['pk','dlg','apps','quick','mas','zb'].find(i=>$('#'+i));
 /* Cerrar sin guardar: si ya escribiste algo, pregunta dentro de la misma hoja */
 function ask(id){if(id!=='dlg')return shut(id);if(!F?.dirty)return close();if($('#dsc'))return;$('#dlg form').insertAdjacentHTML('beforeend',`<div id="dsc" role="alert"><b>Tienes cambios sin guardar</b><div class="act"><button type="button" class="bad" data-a="close">Descartar</button><button type="button" data-a="keep">Seguir editando</button></div></div>`);tr($('#dsc'));$('#dsc').scrollIntoView({block:'end'});$('#dsc [data-a=keep]').focus()}
 
