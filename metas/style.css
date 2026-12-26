@@ -72,6 +72,7 @@ html{scroll-padding:76px 0 90px}h1:focus{outline:none}.skip{position:fixed;left:
 .wait{display:flex;flex-direction:column;align-items:center;gap:16px;padding:56px 20px;text-align:center}.spin{width:38px;height:38px;border-radius:50%;border:4px solid var(--s3);border-top-color:var(--acc);animation:sp 1s linear infinite}@keyframes sp{to{transform:rotate(1turn)}}
 .nv{display:flex;align-items:center;gap:4px;margin:0 0 12px -10px}.nv b{font:600 1.05rem/1.2 var(--disp);min-width:9.5em;text-align:center}.nv b::first-letter{text-transform:uppercase}
 .mh{color:var(--mut);font-size:.92rem;padding:16px 0 4px}.mh::first-letter{text-transform:uppercase}.mh:first-child{padding-top:0}
+.mh.tn{display:flex;justify-content:space-between;gap:12px;color:var(--tx);font-size:1rem}.mh.tn::first-letter{text-transform:none}
 .lk{background:none;padding:0 4px;min-height:32px;color:var(--acc);font-size:inherit;text-decoration:underline;text-underline-offset:3px}.lk:hover{background:none}
 .three{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}.card>h2 .btn{min-height:36px;padding:.3rem .9rem;font-size:.88rem}.card>h2 .ico{width:36px;padding:0}
 .ck{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--line);flex:none}.ck.y{background:var(--ok);color:#10210f;box-shadow:none}.ck .i{width:16px;height:16px;stroke-width:3}
