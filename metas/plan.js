@@ -75,7 +75,7 @@ const MA={
  cook(id){prStart([{r:id,n:porN(rec(id))}])},
  prepS(){PD=null;const s=new Set();sheet('pej','Preparar varias',`<div class="ops" id="prs">${S.rec.map(r=>`<button type="button" class="op" data-a="prP" data-v="${r.id}" aria-pressed="false"><span class="t"><b>${esc(r.n)}</b><span class="s">${r.min} min</span></span><span class="ck"></span></button>`).join('')}</div><div class="fa gfa"><button class="pri" data-a="prG">${I('flame')} Preparar</button></div>`)},
  prP(id){const b=$(`#prs [data-v="${id}"]`),on=b.getAttribute('aria-pressed')!=='true',c=b.querySelector('.ck');b.setAttribute('aria-pressed',on);c.className='ck '+(on?'y':'');c.innerHTML=on?I('check'):''},
- prG(){const l=[...document.querySelectorAll('#prs [aria-pressed=true]')].map(b=>rec(b.dataset.v));prStart(l.map(r=>({r:r.id,n:Math.max(...l.map(x=>x.por))})))},
+ prG(){const l=[...document.querySelectorAll('#prs [aria-pressed=true]')].map(b=>rec(b.dataset.v));prStart(l.map(r=>({r:r.id,n:1})))},
  prN(v){const[r,d]=v.split('|'),m=Math.max(...PRP.l.map(x=>x.n));PRP.l.forEach(x=>{if(r==='*')x.n=Math.max(1,Math.min(30,m+ +d));else if(x.r===r)x.n=Math.max(1,Math.min(30,x.n+ +d))});prS();render()},
  prD(v){const[r,d]=v.split('|');PRP.done[r]=Math.max(0,Math.min(stepsOf(rec(r)).length,(PRP.done[r]||0)+ +d));if(+d>0&&PRP.tm[r]){delete PRP.tm[r];prApp()}prS();render()},
  prT(v){const[r,m]=v.split('|');if(+m){beepOn();PRP.tm[r]=Date.now()+m*6e4}else delete PRP.tm[r];prS();prApp();render()},
