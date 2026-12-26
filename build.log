@@ -1,0 +1,7 @@
+Herramientas: /usr/local/lib/android/sdk/build-tools/37.0.0 · Plataforma: /usr/local/lib/android/sdk/platforms/android-36/android.jar
+Note: src/de/erickdiaz/meindeutsch/MainActivity.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+-rw-r--r-- 1 runner runner 42079 Dec 26 11:25 b/mein-deutsch.apk

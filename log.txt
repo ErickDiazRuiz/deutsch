@@ -1,0 +1,6 @@
+--------- beginning of main
+12-26 11:27:11.923  4304  4349 W chromium: [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-26 11:27:12.087  4304  4350 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/de.erickdiaz.meindeutsch/cache/WebView/Default/HTTP Cache/Code Cache/js: No such file or directory (2)
+12-26 11:27:12.087  4304  4350 E chromium: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-26 11:27:12.087  4304  4351 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/de.erickdiaz.meindeutsch/cache/WebView/Default/HTTP Cache/Code Cache/wasm: No such file or directory (2)
+12-26 11:27:12.087  4304  4351 E chromium: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk

@@ -1,0 +1,11 @@
+  [28] provider ProviderId{user:0, app:10192, cmp:ComponentInfo{de.erickdiaz.meindeutsch/de.erickdiaz.meindeutsch.Widget}}
+    min=(64001x28161)   minResize=(46081x25601) updatePeriodMillis=1800000 resizeMode=3 widgetCategory=1 autoAdvanceViewId=-1 initialLayout=#7f040000 initialKeyguardLayout=#0   zombie=false
+ 
+Widgets:
+--
+    provider=ProviderId{user:0, app:10192, cmp:ComponentInfo{de.erickdiaz.meindeutsch/de.erickdiaz.meindeutsch.Widget}}
+    host.callbacks=com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy@2cd4694
+    views=android.widget.RemoteViews@760553d
+ 
+--
+  [0] user=0 package=de.erickdiaz.meindeutsch

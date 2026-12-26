@@ -1,0 +1,179 @@
++ sudo chmod 666 /dev/kvm
++ ls -la /dev/kvm
+crw-rw-rw- 1 root kvm 10, 232 Dec 26 11:24 /dev/kvm
++++ find /usr/local/lib/android/sdk/cmdline-tools -name sdkmanager
++++ sort -V
++++ tail -1
+++ dirname /usr/local/lib/android/sdk/cmdline-tools/latest/bin/sdkmanager
++ SM=/usr/local/lib/android/sdk/cmdline-tools/latest/bin
++ IMG='system-images;android-34;google_apis;x86_64'
++ set +o pipefail
++ yes
++ /usr/local/lib/android/sdk/cmdline-tools/latest/bin/sdkmanager 'system-images;android-34;google_apis;x86_64' emulator platform-tools
++ tail -2
+Loading package information...                                                  Loading local repository...                                                     [                                       ] 3% Loading local repository...        [                                       ] 3% Fetch remote repository...         [=                                      ] 3% Fetch remote repository...         [=                                      ] 4% Fetch remote repository...         [=                                      ] 5% Fetch remote repository...         [==                                     ] 5% Fetch remote repository...         [==                                     ] 6% Fetch remote repository...         [==                                     ] 7% Fetch remote repository...         [==                                     ] 7% Computing updates...               [===                                    ] 8% Computing updates...               [===                                    ] 10% Computing updates...              [===                                    ] 10% Installing Android Emulator       [===                                    ] 10% Downloading emulator-linux_x64-169[====                                   ] 10% Downloading emulator-linux_x64-169[====                                   ] 11% Downloading emulator-linux_x64-169[====                                   ] 12% Downloading emulator-linux_x64-169[=====                                  ] 13% Downloading emulator-linux_x64-169[=====                                  ] 14% Downloading emulator-linux_x64-169[=====                                  ] 15% Downloading emulator-linux_x64-169[======                                 ] 15% Downloading emulator-linux_x64-169[======                                 ] 16% Downloading emulator-linux_x64-169[======                                 ] 17% Downloading emulator-linux_x64-169[=======                                ] 18% Downloading emulator-linux_x64-169[=======                                ] 19% Downloading emulator-linux_x64-169[=======                                ] 20% Downloading emulator-linux_x64-169[========                               ] 20% Downloading emulator-linux_x64-169[========                               ] 21% Downloading emulator-linux_x64-169[========                               ] 21% Unzipping...                      [========                               ] 21% Unzipping... emulator/            [========                               ] 21% Unzipping... emulator/resources/  [========                               ] 21% Unzipping... emulator/qsn         [========                               ] 21% Unzipping... emulator/emulator    [========                               ] 21% Unzipping... emulator/netsimd     [========                               ] 22% Unzipping... emulator/netsimd     [========                               ] 22% Unzipping... emulator/bin64/      [========                               ] 22% Unzipping... emulator/qemu/       [========                               ] 22% Unzipping... emulator/NOTICE.txt  [========                               ] 22% Unzipping... emulator/crashpad_han[========                               ] 22% Unzipping... emulator/source.prope[========                               ] 22% Unzipping... emulator/nimble_bridg[========                               ] 22% Unzipping... emulator/LICENSE     [========                               ] 22% Unzipping... emulator/lib/        [========                               ] 22% Unzipping... emulator/qemu-img    [========                               ] 22% Unzipping... emulator/include/    [========                               ] 22% Unzipping... emulator/NOTICE.csv  [========                               ] 22% Unzipping... emulator/lib64/      [========                               ] 22% Unzipping... emulator/emulator-che[========                               ] 22% Unzipping... emulator/crashreport [========                               ] 22% Unzipping... emulator/mksdcard    [========                               ] 22% Unzipping... emulator/resources/To[========                               ] 22% Unzipping... emulator/resources/de[========                               ] 22% Unzipping... emulator/resources/To[========                               ] 22% Unzipping... emulator/resources/de[========                               ] 22% Unzipping... emulator/resources/To[========                               ] 22% Unzipping... emulator/resources/ma[========                               ] 22% Unzipping... emulator/resources/de[========                               ] 22% Unzipping... emulator/resources/sk[========                               ] 22% Unzipping... emulator/resources/de[========                               ] 22% Unzipping... emulator/resources/ma[========                               ] 22% Unzipping... emulator/resources/po[========                               ] 22% Unzipping... emulator/resources/ma[=========                              ] 23% Unzipping... emulator/resources/ma[=========                              ] 23% Unzipping... emulator/resources/sk[=========                              ] 23% Unzipping... emulator/resources/ma[=========                              ] 23% Unzipping... emulator/bin64/e2fsck[=========                              ] 23% Unzipping... emulator/bin64/fsck.e[=========                              ] 23% Unzipping... emulator/bin64/tune2f[=========                              ] 23% Unzipping... emulator/bin64/resize[=========                              ] 23% Unzipping... emulator/bin64/mkfs.e[=========                              ] 23% Unzipping... emulator/qemu/linux-x[=========                              ] 24% Unzipping... emulator/qemu/linux-x[=========                              ] 25% Unzipping... emulator/qemu/linux-x[==========                             ] 25% Unzipping... emulator/qemu/linux-x[==========                             ] 26% Unzipping... emulator/qemu/linux-x[==========                             ] 26% Unzipping... emulator/lib/emulator[==========                             ] 26% Unzipping... emulator/lib/rtc_serv[==========                             ] 26% Unzipping... emulator/lib/advanced[==========                             ] 26% Unzipping... emulator/lib/cmake/  [==========                             ] 26% Unzipping... emulator/lib/emulator[==========                             ] 26% Unzipping... emulator/lib/control_[==========                             ] 26% Unzipping... emulator/lib/emulated[==========                             ] 26% Unzipping... emulator/lib/rtc_serv[==========                             ] 26% Unzipping... emulator/lib/emu-orig[==========                             ] 26% Unzipping... emulator/lib/hardware[==========                             ] 26% Unzipping... emulator/lib/pkgconfi[==========                             ] 26% Unzipping... emulator/lib/pc-bios/[==========                             ] 26% Unzipping... emulator/lib/snapshot[==========                             ] 26% Unzipping... emulator/lib/adb_serv[==========                             ] 26% Unzipping... emulator/lib/hostapd.[==========                             ] 26% Unzipping... emulator/lib/grpc_end[==========                             ] 26% Unzipping... emulator/lib/ca-bundl[==========                             ] 26% Unzipping... emulator/lib/ui_contr[==========                             ] 26% Unzipping... emulator/lib/snapshot[==========                             ] 26% Unzipping... emulator/lib/ice_conf[==========                             ] 26% Unzipping... emulator/lib/libflatb[==========                             ] 26% Unzipping... emulator/lib/emulator[==========                             ] 26% Unzipping... emulator/lib/waterfal[==========                             ] 26% Unzipping... emulator/lib/emulated[==========                             ] 26% Unzipping... emulator/lib/cmake/flyes: standard output: Broken pipe
+[==========                             ] 26% Unzipping... emulator/lib/pkgconfi[==========                             ] 26% Unzipping... emulator/lib/pc-bios/[==========                             ] 26% Unzipping... emulator/include/flat[==========                             ] 26% Unzipping... emulator/lib64/libgli[==========                             ] 26% Unzipping... emulator/lib64/libpro[==========                             ] 26% Unzipping... emulator/lib64/qt/   [==========                             ] 26% Unzipping... emulator/lib64/liband[==========                             ] 26% Unzipping... emulator/lib64/libgfx[==========                             ] 26% Unzipping... emulator/lib64/gles_l[==========                             ] 26% Unzipping... emulator/lib64/liband[==========                             ] 26% Unzipping... emulator/lib64/vulkan[==========                             ] 26% Unzipping... emulator/lib64/gles_s[==========                             ] 26% Unzipping... emulator/lib64/libemu[==========                             ] 26% Unzipping... emulator/lib64/libpro[==========                             ] 26% Unzipping... emulator/lib64/liband[==========                             ] 26% Unzipping... emulator/lib64/libtcm[==========                             ] 26% Unzipping... emulator/lib64/libima[==========                             ] 26% Unzipping... emulator/lib64/libc++[==========                             ] 26% Unzipping... emulator/lib64/liband[==========                             ] 26% Unzipping... emulator/lib64/libabs[==========                             ] 26% Unzipping... emulator/lib64/gles_a[==========                             ] 26% Unzipping... emulator/lib64/libsha[==========                             ] 26% Unzipping... emulator/lib64/libc++[==========                             ] 26% Unzipping... emulator/lib64/qt/res[==========                             ] 26% Unzipping... emulator/lib64/qt/lib[==========                             ] 26% Unzipping... emulator/lib64/qt/tra[==========                             ] 26% Unzipping... emulator/lib64/qt/plu[==========                             ] 26% Unzipping... emulator/lib64/qt/res[==========                             ] 27% Unzipping... emulator/lib64/qt/res[==========                             ] 27% Unzipping... emulator/lib64/qt/lib[===========                            ] 28% Unzipping... emulator/lib64/qt/lib[===========                            ] 29% Unzipping... emulator/lib64/qt/lib[===========                            ] 30% Unzipping... emulator/lib64/qt/lib[============                           ] 30% Unzipping... emulator/lib64/qt/lib[============                           ] 30% Unzipping... emulator/lib64/qt/tra[============                           ] 30% Unzipping... emulator/lib64/qt/plu[============                           ] 30% Unzipping... emulator/lib64/gles_l[============                           ] 31% Unzipping... emulator/lib64/gles_l[============                           ] 31% Unzipping... emulator/lib64/vulkan[============                           ] 32% Unzipping... emulator/lib64/vulkan[============                           ] 32% Unzipping... emulator/lib64/gles_s[============                           ] 32% Unzipping... emulator/lib64/gles_a[=============                          ] 33% Unzipping... emulator/lib64/gles_a[=====================                  ] 55% Unzipping... emulator/lib64/gles_a[=====================                  ] 55% Installing Google APIs Intel x86_6[=====================                  ] 55% Downloading x86_64-34_r14.zip... e[======================                 ] 55% Downloading x86_64-34_r14.zip... e[======================                 ] 56% Downloading x86_64-34_r14.zip... e[======================                 ] 57% Downloading x86_64-34_r14.zip... e[=======================                ] 58% Downloading x86_64-34_r14.zip... e[=======================                ] 59% Downloading x86_64-34_r14.zip... e[=======================                ] 60% Downloading x86_64-34_r14.zip... e[========================               ] 60% Downloading x86_64-34_r14.zip... e[========================               ] 61% Downloading x86_64-34_r14.zip... e[========================               ] 62% Downloading x86_64-34_r14.zip... e[=========================              ] 63% Downloading x86_64-34_r14.zip... e[=========================              ] 64% Downloading x86_64-34_r14.zip... e[=========================              ] 65% Downloading x86_64-34_r14.zip... e[==========================             ] 65% Downloading x86_64-34_r14.zip... e[==========================             ] 66% Downloading x86_64-34_r14.zip... e[==========================             ] 66% Unzipping... emulator/lib64/gles_a[==========================             ] 66% Unzipping... x86_64/NOTICE.txt    [==========================             ] 66% Unzipping... x86_64/VerifiedBootPa[==========================             ] 66% Unzipping... x86_64/advancedFeatur[==========================             ] 66% Unzipping... x86_64/build.prop    [==========================             ] 66% Unzipping... x86_64/encryptionkey.[==========================             ] 66% Unzipping... x86_64/kernel-ranchu [==========================             ] 66% Unzipping... x86_64/ramdisk.img   [==========================             ] 66% Unzipping... x86_64/source.propert[==========================             ] 66% Unzipping... x86_64/system.img    [==========================             ] 67% Unzipping... x86_64/system.img    [===========================            ] 68% Unzipping... x86_64/system.img    [===========================            ] 69% Unzipping... x86_64/system.img    [===========================            ] 70% Unzipping... x86_64/system.img    [============================           ] 70% Unzipping... x86_64/system.img    [============================           ] 71% Unzipping... x86_64/system.img    [============================           ] 72% Unzipping... x86_64/system.img    [=============================          ] 73% Unzipping... x86_64/system.img    [=============================          ] 74% Unzipping... x86_64/system.img    [=============================          ] 75% Unzipping... x86_64/system.img    [==============================         ] 75% Unzipping... x86_64/system.img    [==============================         ] 76% Unzipping... x86_64/system.img    [==============================         ] 77% Unzipping... x86_64/system.img    [==============================         ] 77% Unzipping... x86_64/userdata.img  [==============================         ] 77% Unzipping... x86_64/vendor.img    [==============================         ] 77% Unzipping... x86_64/data/local.pro[==============================         ] 77% Unzipping... x86_64/data/misc/Gold[==============================         ] 77% Unzipping... x86_64/data/misc/apns[==============================         ] 77% Unzipping... x86_64/data/misc/emul[==============================         ] 77% Unzipping... x86_64/data/misc/gcec[==============================         ] 77% Unzipping... x86_64/data/misc/mode[==============================         ] 77% Unzipping... x86_64/data/misc/pixe[==============================         ] 78% Unzipping... x86_64/data/misc/pixe[=======================================] 100% Unzipping... x86_64/data/misc/pix
+
++ export ANDROID_AVD_HOME=/home/runner/.android/avd
++ ANDROID_AVD_HOME=/home/runner/.android/avd
++ mkdir -p /home/runner/.android/avd
++ echo no
++ /usr/local/lib/android/sdk/cmdline-tools/latest/bin/avdmanager create avd -f -n p -k 'system-images;android-34;google_apis;x86_64' -d pixel_6
+Loading local repository...                                                     [=========                              ] 25% Loading local repository...       Auto-selecting single ABI x86_64
++ export PATH=/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/local/lib/android/sdk/platform-tools
++ PATH=/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/local/lib/android/sdk/platform-tools
++ timeout 420 adb wait-for-device
++ nohup /usr/local/lib/android/sdk/emulator/emulator -avd p -no-window -no-audio -no-boot-anim -no-snapshot -memory 3072 -gpu swiftshader_indirect
+* daemon not running; starting now at tcp:5037
+* daemon started successfully
++ timeout 420 adb shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
++ sleep 20
++ ./android/prueba.sh
++ mkdir -p cap
++ A=de.erickdiaz.meindeutsch
++ adb install -r android/b/mein-deutsch.apk
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 777 ms
++ adb logcat -c
++ adb shell am start -W -n de.erickdiaz.meindeutsch/.MainActivity
+Starting: Intent { cmp=de.erickdiaz.meindeutsch/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: de.erickdiaz.meindeutsch/.MainActivity
+TotalTime: 2147
+WaitTime: 2150
+Complete
++ sleep 35
++ adb exec-out screencap -p
++ adb shell am start -W -n de.erickdiaz.meindeutsch/.MainActivity --es ruta ajustes
+Starting: Intent { cmp=de.erickdiaz.meindeutsch/.MainActivity (has extras) }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Status: ok
+LaunchState: UNKNOWN (0)
+Activity: de.erickdiaz.meindeutsch/.MainActivity
+TotalTime: 0
+WaitTime: 22
+Complete
++ sleep 8
++ adb exec-out screencap -p
++ adb shell input keyevent KEYCODE_BACK
++ sleep 2
++ adb shell am start -W -n de.erickdiaz.meindeutsch/.MainActivity --es ruta gram/satz2
+Starting: Intent { cmp=de.erickdiaz.meindeutsch/.MainActivity (has extras) }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Status: ok
+LaunchState: UNKNOWN (0)
+Activity: de.erickdiaz.meindeutsch/.MainActivity
+TotalTime: 0
+WaitTime: 6
+Complete
++ sleep 6
++ adb exec-out screencap -p
++ adb shell am start -W -a android.intent.action.VIEW -d meindeutsch://vincular/AAAAAAAAAAAAAAAAAAAAAA.BBBBBBBBBBBBBBBB.CCCCCCCCCCCCCCCCCCCCCCCC
+Starting: Intent { act=android.intent.action.VIEW dat=meindeutsch://vincular/... }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Status: ok
+LaunchState: UNKNOWN (0)
+Activity: de.erickdiaz.meindeutsch/.MainActivity
+TotalTime: 0
+WaitTime: 3
+Complete
++ sleep 6
++ adb exec-out screencap -p
++ adb shell am start -W -n de.erickdiaz.meindeutsch/.MainActivity -a de.erickdiaz.meindeutsch.PONER_WIDGET
+Starting: Intent { act=de.erickdiaz.meindeutsch.PONER_WIDGET cmp=de.erickdiaz.meindeutsch/.MainActivity }
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Status: ok
+LaunchState: UNKNOWN (0)
+Activity: de.erickdiaz.meindeutsch/.MainActivity
+TotalTime: 0
+WaitTime: 3
+Complete
++ sleep 5
++ adb exec-out screencap -p
+++ tocar 'Add to home screen' 'Add automatically' Add
+++ adb shell uiautomator dump /sdcard/u.xml
+++ adb pull /sdcard/u.xml cap/u.xml
+/sdcard/u.xml: 1 file pulled, 0 skipped. 15.4 MB/s (11770 bytes in 0.001s)
+++ python3 - 'Add to home screen' 'Add automatically' Add
++ XY='831 2253'
++ echo 'botón: 831 2253'
+botón: 831 2253
++ '[' -n '831 2253' ']'
++ adb shell input tap 831 2253
++ sleep 5
++ adb shell input keyevent KEYCODE_HOME
++ sleep 4
++ adb exec-out screencap -p
+++ tocar 'Otra palabra'
+++ adb shell uiautomator dump /sdcard/u.xml
+++ adb pull /sdcard/u.xml cap/u.xml
+/sdcard/u.xml: 1 file pulled, 0 skipped. 18.8 MB/s (13892 bytes in 0.001s)
+++ python3 - 'Otra palabra'
++ XY='939 458'
++ '[' -n '939 458' ']'
++ adb shell input tap 939 458
++ sleep 3
++ adb exec-out screencap -p
+++ tocar Practicar
+++ adb shell uiautomator dump /sdcard/u.xml
+++ adb pull /sdcard/u.xml cap/u.xml
+/sdcard/u.xml: 1 file pulled, 0 skipped. 16.3 MB/s (13884 bytes in 0.001s)
+++ python3 - Practicar
++ XY='844 724'
++ '[' -n '844 724' ']'
++ adb shell input tap 844 724
++ sleep 8
++ adb exec-out screencap -p
++ adb root
+restarting adbd as root
++ sleep 4
++ adb shell cat /data/data/de.erickdiaz.meindeutsch/shared_prefs/datos.xml
++ head -c 900
++ adb shell appwidget grantbind --package de.erickdiaz.meindeutsch --user 0
++ adb shell dumpsys appwidget
++ grep -i -A3 meindeutsch
++ head -20
++ adb shell pm grant de.erickdiaz.meindeutsch android.permission.POST_NOTIFICATIONS
++ adb shell am broadcast -n de.erickdiaz.meindeutsch/.Reminder -a de.erickdiaz.meindeutsch.AVISO
+Broadcasting: Intent { act=de.erickdiaz.meindeutsch.AVISO flg=0x400000 cmp=de.erickdiaz.meindeutsch/.Reminder }
+Broadcast completed: result=0
++ sleep 3
++ adb shell cmd statusbar expand-notifications
++ sleep 3
++ adb exec-out screencap -p
++ adb shell cmd statusbar collapse
++ adb shell input keyevent KEYCODE_HOME
++ sleep 2
++ adb shell am broadcast -n de.erickdiaz.meindeutsch/.Rest -a de.erickdiaz.meindeutsch.DESCANSO_PRUEBA
+Broadcasting: Intent { act=de.erickdiaz.meindeutsch.DESCANSO_PRUEBA flg=0x400000 cmp=de.erickdiaz.meindeutsch/.Rest }
+Broadcast completed: result=0
++ sleep 2
++ adb shell dumpsys alarm
++ grep -B2 -A6 de.erickdiaz.meindeutsch.DESCANSO
++ head -24
++ adb shell input keyevent KEYCODE_SLEEP
++ date +%T
++ sleep 18
++ adb shell dumpsys power
++ grep mWakefulness=
++ adb shell dumpsys notification --noredact
++ grep -A40 'pkg=de.erickdiaz.meindeutsch.*id=2'
++ grep -E 'id=2|channel=|android.title|android.text|importance|when='
++ head -12
++ adb shell dumpsys vibrator_manager
++ grep -i de.erickdiaz.meindeutsch
++ tail -3
++ adb shell input keyevent KEYCODE_WAKEUP
++ sleep 3
++ adb exec-out screencap -p
++ adb shell pidof de.erickdiaz.meindeutsch
++ adb logcat -d -s AndroidRuntime:E chromium:E chromium:I
++ tail -60
++ exit 0
++ adb emu kill
+OK: killing emulator, bye bye
+OK
