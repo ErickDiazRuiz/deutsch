@@ -49,9 +49,13 @@ const trNew=(id,i)=>{TR={id,i,f:hoy(),t0:Date.now(),sk:[],e:''};const l=trL();TR
 const setsT=n=>doneT(n).flatMap(x=>Array.from({length:Math.round(x.s)||1},()=>({kg:x.kg,r:x.r})));
 const setW=(n,l)=>{const g=[],o=doneT(n);l.forEach(x=>{const a=g.at(-1);a&&a.kg===x.kg&&a.r===x.r?a.s++:g.push({...x,s:1})});g.forEach((x,i)=>o[i]?Object.assign(o[i],x):S.ses.push({id:uid(),e:n,f:hoy(),...x}));const z=o.slice(g.length);S.ses=S.ses.filter(x=>!z.includes(x))};
 const prevS=n=>{const l=S.ses.filter(x=>x.e===n&&x.f<hoy()),f=l.reduce((a,x)=>x.f>a?x.f:a,'');return l.filter(x=>x.f===f)},setTx=l=>l.map(sTxt).join(' + ');
-const trT=n=>TR.tg?.[n]||ejBy(n).s||sum(prevS(n),x=>x.s)||3;
+const trT=n=>TR.tg?.[n]||ejBy(n).d?.length||ejBy(n).s||sum(prevS(n),x=>x.s)||3;
 const trPt=(n,on)=>{TR.pt=(TR.pt||[]).filter(x=>x!==n);if(on)TR.pt.push(n)};
-const trV=()=>{const e=ejBy(TR.e),u=setsT(TR.e).at(-1)||prevS(TR.e)[0];return TR.v?.e===TR.e?TR.v:{kg:u?u.kg:e.kg??0,r:u?u.r:parseInt(e.r)||''}};
+/* Valores por defecto: lo último que marcaste como hecho, serie por serie (e.d). La próxima vez se cargan solos */
+const setDef=(n,l)=>{const e=S.eje.find(x=>x.n===n);if(!e||!l.length)return;e.d=l.map(x=>({kg:x.kg,r:x.r}));e.s=l.length;if(l[0].kg||e.kg!==undefined)e.kg=l[0].kg;if(/^\d*$/.test(String(e.r??'').trim()))e.r=String(l[0].r)};
+const defS=n=>{const e=ejBy(n);return e.d?.length?e.d:prevS(n).flatMap(x=>Array.from({length:Math.round(x.s)||1},()=>({kg:x.kg,r:x.r})))};
+/* Si hoy vas cambiando el peso o las repeticiones, manda lo de hoy; si no, se sigue lo de la última vez */
+const trV=()=>{const n=TR.e;if(TR.v?.e===n)return TR.v;const e=ejBy(n),st=setsT(n),d=defS(n),k=st.length,a=st.at(-1),b=d[k-1],q=k?(b&&d[k]&&a.kg===b.kg&&a.r===b.r?d[k]:a):d[0];return{kg:q?q.kg:e.kg??0,r:q?q.r:parseInt(e.r)||''}};
 const goR=(t,i)=>dias(t)[i].ej.some(n=>doneT(n).length)?`<button data-a="gReset" data-v="${t.id}|${i}">${I('undo-2')} Reiniciar</button>`:'';
 const trF=(k,l,st,v)=>`<div class="gst"><label for="g-${k}">${l}</label><span class="st"><button type="button" data-st="-${st}" aria-label="Menos">${I('minus')}</button><input id="g-${k}" data-gv="${k}" inputmode="decimal" autocomplete="off" value="${esc(String(v??'').replace('.',','))}"><button type="button" data-st="${st}" aria-label="Más">${I('plus')}</button></span></div>`;
 GR['gym-entrenar']=id=>{const t=S.rut.find(x=>x.id===id);if(!t)return GR['gym-rutinas']();if(!TR||TR.id!==id||TR.f!==hoy()||!dias(t)[TR.i])trNew(id,dayI(t));const l=trL();if(!l.length)return GR['gym-rutina'](id);if(TR.e&&!l.includes(TR.e))TR.e=l.find(n=>!exDone(n))||'';
@@ -65,7 +69,7 @@ const gMut=(id,m,f)=>change(m,()=>{const t=S.rut.find(x=>x.id===id);t.d=dias(t).
 const rdUrl=b=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=()=>no(r.error);r.readAsDataURL(b)});
 const GA={
  rut(id){if(id){location.hash='gym-armar-'+id;return}form('Nueva rutina',[Tx('n','Nombre'),['nd','Días','sel',[1,2,3,4,5,6,7]]],{nd:3},v=>{const n=uid();change('Rutina guardada',()=>S.rut.push({id:n,n:v.n,ej:[],d:Array.from({length:+v.nd},()=>({n:'',ej:[],w:[]}))}));location.hash='gym-armar-'+n})},
- gTrain(v){const[id,i]=v.split('|');GD[id]=+i;if(!trOn(id,+i))trNew(id,+i);location.hash='gym-entrenar-'+id},
+ gTrain(v){const[id,i]=v.split('|');GD[id]=+i;if(!trOn(id,+i))trNew(id,+i);const h='gym-entrenar-'+id;if(location.hash==='#'+h)render();else location.hash=h},
  gIr(i){const n=trL()[i];if(!n)return;TR.e=n;TR.v=null;TR.sk=TR.sk.filter(x=>x!==n);trS();render();scrollTo(0,0)},
  gSkip(){const n=TR.e;if(doneT(n).length)trPt(n);else TR.sk.push(n);const nx=trNext();if(doneT(n).length&&nx&&TR.f===hoy()&&RE>Date.now()&&RK==='s')rest(S.aj.restE,'e');TR.e=nx;TR.v=null;if(!nx){TR.t1=Date.now();rest(0)}trS();render();scrollTo(0,0)},
  gPop(){const n=TR.e,l=setsT(n);l.pop();trPt(n,l.length>0);TR.v=null;rest(0);setW(n,l);trS();save();render()},
@@ -75,7 +79,7 @@ const GA={
  gRest(){TR.sk=[];TR.v=null;TR.e=trL().find(n=>!exDone(n))||'';trS();render();scrollTo(0,0)},
  gR(x){const i=$('#g-r');i.value=x;i.dispatchEvent(new Event('input',{bubbles:true}))},
  gHecho(){const q=k=>{const i=$('#g-'+k);return i?num(i.value||'0'):0},kg=q('kg'),r=q('r'),bad=(m,k)=>{$('#ge').textContent=T1(m);$('#g-'+k).focus()};if(!isFinite(kg)||kg<0)return bad('Escribe un peso válido.','kg');if(!(r>0))return bad(ejBy(TR.e).u==='s'?'Pon cuántos segundos aguantaste.':'Pon cuántas repeticiones hiciste.','r');
-  const n=TR.e,l=[...setsT(n),{kg,r}],fin=l.length>=trT(n),nx=fin?trNext():n;TR.sk=TR.sk.filter(x=>x!==n);setW(n,l);trPt(n,!fin);EX=n;TR.v=fin?null:{e:n,kg:String(kg),r:String(r)};TR.e=nx;if(!nx)TR.t1=Date.now();trS();document.activeElement?.blur?.();save();if(fin){const p=doneT(n).find(isPR);if(p)setTimeout(()=>toast(`Récord en ${n}: ${nf(p.kg)} kg × ${p.r}`),60)}
+  const n=TR.e,l=[...setsT(n),{kg,r}],fin=l.length>=trT(n),nx=fin?trNext():n;TR.sk=TR.sk.filter(x=>x!==n);setW(n,l);trPt(n,!fin);EX=n;TR.v=null;if(fin)setDef(n,l);TR.e=nx;if(!nx)TR.t1=Date.now();trS();document.activeElement?.blur?.();save();if(fin){const p=doneT(n).find(isPR);if(p)setTimeout(()=>toast(`Récord en ${n}: ${nf(p.kg)} kg × ${p.r}`),60)}
   if(!nx)rest(0);else rest(fin?S.aj.restE:S.aj.rest,fin?'e':'s');render();if(fin)scrollTo(0,0)},
  gGo(v){const[id,i]=v.split('|');GD[id]=+i;location.hash='gym-rutina-'+id},gDay(v){const[id,i]=v.split('|');GD[id]=+i;render()},
  gDup(id){const n=uid();change('Rutina duplicada',()=>{const t=JSON.parse(JSON.stringify(S.rut.find(x=>x.id===id)));S.rut.push({...t,id:n,n:t.n+' (2)'})});location.hash='gym-armar-'+n},
@@ -91,6 +95,7 @@ const GA={
  eje(id){const o=S.eje.find(x=>x.id===id),em=Object.entries(gMu);form(o?'Editar ejercicio':'Nuevo ejercicio',[Tx('n','Nombre'),Tx('es','Nombre en español (opcional)',1),['foto','GIF o foto (opcional)','file',null,1],['m','Tipo','sel',Object.entries(gTy)],['g1','Músculo principal','sel',em],['g2','Músculo secundario','sel',[['','Ninguno'],...em],1],['eq','Equipo','sel',Object.entries(gEq)],N('kg','Peso en kg (opcional)',1),N('s','Series (opcional)',1),Tx('r','Repeticiones o segundos, por ejemplo 8–10',1),['u','Se mide en','sel',[['','Repeticiones'],['s','Segundos']],1]],o?{...o,g1:o.g[0],g2:o.g[1]||''}:{m:'push',g1:'pecho',eq:'mancuernas'},async v=>{
    if(S.eje.some(x=>x.n===v.n&&x.id!==id))return'Ya tienes un ejercicio con ese nombre';let gf=o?.gif;const f=$('#f-foto').files[0];if(f)try{gf=await gifPut(f)}catch(e){return'No pude guardar la imagen en este dispositivo'}
    const n={n:v.n,es:v.es,m:v.m,g:[...new Set([v.g1,v.g2,...(o?.g.slice(2)||[])].filter(Boolean))],eq:v.eq,r:v.r,u:v.u,...(v.kg!==''?{kg:v.kg}:{}),...(v.s!==''?{s:v.s}:{}),...(gf?{gif:gf}:{})};
+   if(o?.d&&o.kg===n.kg&&o.s===n.s&&(o.r||'')===(n.r||''))n.d=o.d;else if(parseInt(n.r))n.d=Array.from({length:Math.min(20,n.s||3)},()=>({kg:n.kg||0,r:parseInt(n.r)}));
    change('Ejercicio guardado',()=>{if(!o){S.eje.push({id:uid(),...n});return}const i=S.eje.findIndex(x=>x.id===id),old=S.eje[i].n;S.eje[i]={id,...n};if(old!==n.n){const q=l=>l.map(x=>x===old?n.n:x);S.ses.forEach(x=>{if(x.e===old)x.e=n.n});S.rut.forEach(t=>{t.ej=q(t.ej||[]);t.d?.forEach(d=>d.ej=q(d.ej))})}})},
   o&&(()=>{change('Ejercicio borrado',()=>{S.eje=S.eje.filter(x=>x.id!==id);S.rut.forEach(t=>{t.ej=(t.ej||[]).filter(x=>x!==o.n);t.d?.forEach(d=>d.ej=d.ej.filter(x=>x!==o.n))})});location.hash='gym-ejercicios'}))},
  gImp(){sheet('pej','Traer los GIF de Notion',`<ol class="gol"><li>Abre tu página Workout de Notion en la computadora.</li><li>Toca ••• arriba a la derecha y luego Exportar.</li><li>Elige Markdown y CSV, con todo el contenido, y descarga el ZIP.</li><li>Elige aquí ese ZIP. No lo descomprimas.</li></ol><p class="s">Cada GIF se une a su ejercicio y se guarda en tu repositorio privado.</p><p id="gmsg" role="status"></p><div class="act"><label class="btn pri" for="gzip" style="color:var(--on);font-size:1rem">Elegir archivo</label><input id="gzip" type="file" multiple accept=".zip,application/zip,application/x-zip-compressed,image/gif" style="position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0"></div>`)}};
