@@ -40,6 +40,7 @@ public class MainActivity extends Activity {
   static final String BASE = "https://erickdiazruiz.github.io/deutsch/";
   private static final String PIN = "de.erickdiaz.meindeutsch.PONER_WIDGET";
   private static final int MIC = 1, NOTIF = 2, PICK = 3, SAVE = 4;
+  static volatile boolean visible;
   private WebView web;
   private TextToSpeech tts;
   private boolean ttsReady;
@@ -124,7 +125,8 @@ public class MainActivity extends Activity {
   @Override protected void onSaveInstanceState(Bundle o) { super.onSaveInstanceState(o); web.saveState(o); }
   @Override public void onBackPressed() { if (web.canGoBack()) web.goBack(); else super.onBackPressed(); }
   @Override protected void onPause() { super.onPause(); if (tts != null) tts.stop(); }
-  @Override protected void onStop() { super.onStop(); Widget.refresh(this); }
+  @Override protected void onStart() { super.onStart(); visible = true; Rest.clear(this); }
+  @Override protected void onStop() { super.onStop(); visible = false; Widget.refresh(this); }
   @Override protected void onDestroy() { if (tts != null) tts.shutdown(); if (rec != null) rec.destroy(); web.destroy(); super.onDestroy(); }
 
   private void pin() {
@@ -211,6 +213,15 @@ public class MainActivity extends Activity {
     /** La web avisa si hay una versión más nueva. */
     @JavascriptInterface public int version() {
       try { return getPackageManager().getPackageInfo(getPackageName(), 0).versionCode; } catch (Exception e) { return 0; }
+    }
+    /** Aviso de fin del descanso; con ms = 0 se anula. */
+    @JavascriptInterface public void rest(double ms, String text, boolean sound) {
+      Rest.set(MainActivity.this, (long) ms, text, sound);
+      SharedPreferences p = Data.prefs(MainActivity.this);
+      if (ms > 0 && Build.VERSION.SDK_INT >= 33 && !p.getBoolean("pidio", false)) runOnUiThread(() -> {
+        p.edit().putBoolean("pidio", true).apply();
+        if (checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, NOTIF);
+      });
     }
     @JavascriptInterface public void pinWidget() { runOnUiThread(MainActivity.this::pin); }
     @JavascriptInterface public String reminder() {

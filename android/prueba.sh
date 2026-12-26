@@ -26,5 +26,11 @@ adb shell dumpsys appwidget | grep -i -A3 meindeutsch | head -20 > cap/widget.tx
 adb shell pm grant $A android.permission.POST_NOTIFICATIONS
 adb shell am broadcast -n $A/.Reminder -a de.erickdiaz.meindeutsch.AVISO; sleep 3
 adb shell cmd statusbar expand-notifications; sleep 3; adb exec-out screencap -p > cap/5-aviso.png
+adb shell cmd statusbar collapse; adb shell input keyevent KEYCODE_HOME; sleep 2
+adb shell am broadcast -n $A/.Rest -a $A.DESCANSO_PRUEBA; sleep 2; adb shell dumpsys alarm | grep -B2 -A6 "$A.DESCANSO" | head -24 > cap/alarma.txt
+adb shell input keyevent KEYCODE_SLEEP; date +%T >> cap/alarma.txt; sleep 18; adb shell dumpsys power | grep mWakefulness= >> cap/alarma.txt
+adb shell dumpsys notification --noredact | grep -A40 "pkg=$A.*id=2" | grep -E "id=2|channel=|android.title|android.text|importance|when=" | head -12 >> cap/alarma.txt
+adb shell dumpsys vibrator_manager | grep -i $A | tail -3 >> cap/alarma.txt
+adb shell input keyevent KEYCODE_WAKEUP; sleep 3; adb exec-out screencap -p > cap/10-descanso.png
 adb shell pidof $A > cap/vivo.txt; adb logcat -d -s AndroidRuntime:E chromium:E chromium:I | tail -60 > cap/log.txt
 exit 0
