@@ -208,6 +208,10 @@ public class MainActivity extends Activity {
       Data.prefs(MainActivity.this).edit().putString("resumen", json).apply();
       Widget.refresh(MainActivity.this);
     }
+    /** La web avisa si hay una versión más nueva. */
+    @JavascriptInterface public int version() {
+      try { return getPackageManager().getPackageInfo(getPackageName(), 0).versionCode; } catch (Exception e) { return 0; }
+    }
     @JavascriptInterface public void pinWidget() { runOnUiThread(MainActivity.this::pin); }
     @JavascriptInterface public String reminder() {
       SharedPreferences p = Data.prefs(MainActivity.this);
