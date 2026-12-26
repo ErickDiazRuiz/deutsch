@@ -1,5 +1,5 @@
 /* Deslizar hacia abajo para actualizar: sincroniza tus datos y, si hay una versión nueva de la web, la carga. Lo usan el curso y Metas. */
-(()=>{const WEBV='deutsch-29'; // igual que C en sw.js
+(()=>{const WEBV='deutsch-30'; // igual que C en sw.js
 let y0=0,x0=0,d=0,on=false,run=false,el;const LIM=72,de=()=>document.documentElement.lang==='de',W=(e,a)=>de()?a:e,base=new URL('.',document.currentScript.src).href;
 const arrow='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.3M20 4v7h-7"/></svg>';
 const box=()=>{if(!el){el=document.createElement('div');el.id='ptr';el.setAttribute('role','status');document.body.append(el)}return el};
