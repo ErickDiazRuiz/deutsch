@@ -7,7 +7,7 @@ const KEY=DEMO?'metas2027.v1':'metas.v1',PEND='metas.pend',cfg=k=>LS.get('deutsc
 const APP=window.MeinDeutschApp||null;
 const LISTS=['ing','ingF','gas','fij','deu','fut','avi','pro','rec','dia','men','pes','rut','ses','cor','cur','rop','eje'],KEYS=['aj','plan','comp','app'];
 const blank=()=>({v:1,aj:{},plan:{},comp:[],app:{},t:{},x:{},...Object.fromEntries(LISTS.map(l=>[l,[]]))});
-const fill=s=>{const b=blank();for(const k in b)s[k]??=b[k];for(const[k,v]of Object.entries({saldo:0,pres:0,kcal:0,prot:0,peso:0,km:0,gd:0,rest:90}))s.aj[k]??=v;return s};
+const fill=s=>{const b=blank();for(const k in b)s[k]??=b[k];for(const[k,v]of Object.entries({saldo:0,pres:0,kcal:0,prot:0,peso:0,km:0,gd:0,rest:90,restE:120}))s.aj[k]??=v;return s};
 
 /* Cada registro lleva la hora de su último cambio; al juntar dos dispositivos gana el más reciente */
 let SNAP={};
