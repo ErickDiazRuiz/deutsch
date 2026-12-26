@@ -1,4 +1,4 @@
-const C='deutsch-18',F=['./','index.html','style.css','data.js','verbos.js','sync.js','icons.svg','qrcode.js','fonts/inter-latin-wght-normal.woff2','app.js','manifest.webmanifest','icon-192.png','icon-512.png',...['','index.html','style.css','sync.js','idioma.js','ui.js','app.js','iconos.svg','manifest.webmanifest','icon-192.png','icon-512.png'].map(f=>'metas/'+f)];
+const C='deutsch-19',F=['./','index.html','style.css','data.js','verbos.js','sync.js','icons.svg','qrcode.js','fonts/inter-latin-wght-normal.woff2','app.js','manifest.webmanifest','icon-192.png','icon-512.png',...['','index.html','style.css','sync.js','idioma.js','ui.js','gym.js','app.js','iconos.svg','manifest.webmanifest','icon-192.png','icon-512.png'].map(f=>'metas/'+f)];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F))));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;
 e.respondWith(fetch(e.request).then(r=>{const k=r.clone();caches.open(C).then(c=>c.put(e.request,k));return r}).catch(()=>caches.match(e.request)))});

@@ -5,7 +5,7 @@ let DEMO=!WEB;try{if(WEB&&sessionStorage.getItem('metas.demo'))DEMO=true}catch(e
 const LS={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
 const KEY=DEMO?'metas2027.v1':'metas.v1',PEND='metas.pend',cfg=k=>LS.get('deutsch.'+k)||'';
 const APP=window.MeinDeutschApp||null;
-const LISTS=['ing','ingF','gas','fij','deu','fut','avi','pro','rec','dia','men','pes','rut','ses','cor','cur','rop'],KEYS=['aj','plan','comp','app'];
+const LISTS=['ing','ingF','gas','fij','deu','fut','avi','pro','rec','dia','men','pes','rut','ses','cor','cur','rop','eje'],KEYS=['aj','plan','comp','app'];
 const blank=()=>({v:1,aj:{},plan:{},comp:[],app:{},t:{},x:{},...Object.fromEntries(LISTS.map(l=>[l,[]]))});
 const fill=s=>{const b=blank();for(const k in b)s[k]??=b[k];for(const[k,v]of Object.entries({saldo:0,pres:0,kcal:0,prot:0,peso:0,km:0,gd:0,rest:90}))s.aj[k]??=v;return s};
 
@@ -45,10 +45,16 @@ if(WEB&&!DEMO){addEventListener('online',syncNow);document.addEventListener('vis
 const idb=()=>new Promise((ok,no)=>{const r=indexedDB.open('metas',1);r.onupgradeneeded=()=>{r.result.createObjectStore('f');r.result.createObjectStore('up')};r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const dbDo=async(st,md,f)=>{const d=await idb();try{return await new Promise((ok,no)=>{const q=f(d.transaction(st,md).objectStore(st));q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)})}finally{d.close()}};
 async function fotoPut(url){if(DEMO)return url;const id='foto-'+uid()+uid();await dbDo('f','readwrite',s=>s.put(url,id));await dbDo('up','readwrite',s=>s.put(1,id));return id}
-async function fotosUp(){let ks;try{ks=await dbDo('up','readonly',s=>s.getAllKeys())}catch(e){return}for(const id of ks){const u=await dbDo('f','readonly',s=>s.get(id));if(u){const r=await gh('/contents/fotos/'+id+'.jpg',{method:'PUT',body:JSON.stringify({message:'Foto',content:u.split(',')[1]})});if(!r.ok&&r.status!==422)throw ghErr(r)}await dbDo('up','readwrite',s=>s.delete(id))}}
+async function fotosUp(){let ks;try{ks=await dbDo('up','readonly',s=>s.getAllKeys())}catch(e){return}for(const id of ks){const u=await dbDo('f','readonly',s=>s.get(id));if(u){const r=await gh('/contents/fotos/'+id+fExt(id),{method:'PUT',body:JSON.stringify({message:'Foto',content:u.split(',')[1]})});if(!r.ok&&r.status!==422)throw ghErr(r)}await dbDo('up','readwrite',s=>s.delete(id));if(ver!==saved)return;await new Promise(r=>setTimeout(r,300))}}
+/* Los GIF de ejercicios usan el mismo camino que las fotos */
+const fExt=id=>id.startsWith('gif-')?'.gif':'.jpg';
 const fotoC={};
-async function fotoGet(id){if(fotoC[id])return fotoC[id];let u;try{u=await dbDo('f','readonly',s=>s.get(id))}catch(e){}if(!u&&cfg('gh')){const f=await ghFile('fotos/'+id+'.jpg');if(f){u='data:image/jpeg;base64,'+f.b64;dbDo('f','readwrite',s=>s.put(u,id)).catch(()=>{})}}return fotoC[id]=u||''}
-const fotosIn=root=>root.querySelectorAll('img[data-foto]').forEach(async i=>{try{const u=await fotoGet(i.dataset.foto);if(u)i.src=u}catch(e){}});
+async function fotoGet(id){if(fotoC[id])return fotoC[id];let u;try{u=await dbDo('f','readonly',s=>s.get(id))}catch(e){}if(!u&&cfg('gh')){const f=await ghFile('fotos/'+id+fExt(id));if(f){u=(id.startsWith('gif-')?'data:image/gif;base64,':'data:image/jpeg;base64,')+f.b64;dbDo('f','readwrite',s=>s.put(u,id)).catch(()=>{})}}return fotoC[id]=u||''}
+const fotoIn=async i=>{try{const u=await fotoGet(i.dataset.foto);if(!u)return;i.onload=()=>{i.onload=null;if(i.closest('.gf'))darkGif(i)};i.src=u}catch(e){}};
+/* Los GIF se cargan al acercarse a la pantalla. Si tienen fondo blanco, se muestran en negativo para que no deslumbren */
+const gIO=new IntersectionObserver(l=>l.forEach(x=>{if(x.isIntersecting){gIO.unobserve(x.target);fotoIn(x.target)}}),{rootMargin:'300px'});
+function darkGif(i){try{const c=document.createElement('canvas'),n=c.width=c.height=20,g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,n,n);g.drawImage(i,0,0,n,n);const d=g.getImageData(0,0,n,n).data,p=k=>d[k*4]+d[k*4+1]+d[k*4+2]>690;if([0,n-1,n*(n-1),n*n-1].filter(p).length>=3)i.classList.add('inv')}catch(e){}i.classList.add('on')}
+const fotosIn=root=>root.querySelectorAll('img[data-foto]').forEach(i=>i.closest('.gf')?gIO.observe(i):fotoIn(i));
 
 /* Gemini lee boletas y capturas con la clave que ya está guardada en este dispositivo */
 async function gemini(system,text,imgs){const key=cfg('key');if(!key)throw new Error('Falta tu clave de Gemini. Ponla una vez en los ajustes de Mein Deutsch.');
