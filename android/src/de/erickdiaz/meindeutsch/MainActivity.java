@@ -6,6 +6,7 @@ import android.appwidget.AppWidgetManager;
 import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.ComponentName;
+import android.content.ContentValues;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
@@ -14,6 +15,7 @@ import android.graphics.Color;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
+import android.provider.MediaStore;
 import android.speech.RecognitionListener;
 import android.speech.RecognizerIntent;
 import android.speech.SpeechRecognizer;
@@ -46,6 +48,7 @@ public class MainActivity extends Activity {
   private SpeechRecognizer rec;
   private ValueCallback<Uri[]> picker;
   private String toSave;
+  private Uri shot;
 
   @Override protected void onCreate(Bundle b) {
     super.onCreate(b);
@@ -74,7 +77,20 @@ public class MainActivity extends Activity {
       @Override public boolean onShowFileChooser(WebView v, ValueCallback<Uri[]> cb, FileChooserParams p) {
         if (picker != null) picker.onReceiveValue(null);
         picker = cb;
-        try { startActivityForResult(new Intent(Intent.ACTION_GET_CONTENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*"), PICK); }
+        boolean image = p.getAcceptTypes() != null && p.getAcceptTypes().length > 0 && p.getAcceptTypes()[0].startsWith("image/");
+        Intent get = new Intent(Intent.ACTION_GET_CONTENT).addCategory(Intent.CATEGORY_OPENABLE).setType(image ? "image/*" : "*/*")
+            .putExtra(Intent.EXTRA_ALLOW_MULTIPLE, p.getMode() == FileChooserParams.MODE_OPEN_MULTIPLE);
+        if (image && Build.VERSION.SDK_INT >= 29) try { // la foto nueva queda en la galería; no hace falta permiso
+          ContentValues cv = new ContentValues();
+          cv.put(MediaStore.Images.Media.DISPLAY_NAME, "metas-" + System.currentTimeMillis() + ".jpg");
+          cv.put(MediaStore.Images.Media.MIME_TYPE, "image/jpeg");
+          shot = getContentResolver().insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, cv);
+          Intent cam = new Intent(MediaStore.ACTION_IMAGE_CAPTURE).putExtra(MediaStore.EXTRA_OUTPUT, shot)
+              .addFlags(Intent.FLAG_GRANT_WRITE_URI_PERMISSION | Intent.FLAG_GRANT_READ_URI_PERMISSION);
+          cam.setClipData(ClipData.newRawUri("", shot));
+          get = Intent.createChooser(get, "Foto").putExtra(Intent.EXTRA_INITIAL_INTENTS, new Intent[]{cam});
+        } catch (Exception e) { shot = null; }
+        try { startActivityForResult(get, PICK); }
         catch (Exception e) { picker = null; return false; }
         return true;
       }
@@ -95,7 +111,7 @@ public class MainActivity extends Activity {
       if ("meindeutsch".equals(i.getData().getScheme()) && p != null && p.matches("[A-Za-z0-9_.-]{20,2000}")) return BASE + "#/vincular/" + p;
     }
     String r = i == null ? null : i.getStringExtra("ruta");
-    return BASE + (r != null && r.matches("[a-z0-9/]{1,60}") ? "#/" + r : "");
+    return BASE + (r != null && r.matches("metas/#[a-z0-9-]{1,40}") ? r : r != null && r.matches("[a-z0-9/]{1,60}") ? "#/" + r : "");
   }
 
   @Override protected void onNewIntent(Intent i) {
@@ -163,7 +179,15 @@ public class MainActivity extends Activity {
 
   @Override protected void onActivityResult(int code, int res, Intent d) {
     Uri u = res == RESULT_OK && d != null ? d.getData() : null;
-    if (code == PICK && picker != null) { picker.onReceiveValue(u == null ? null : new Uri[]{u}); picker = null; }
+    if (code == PICK) {
+      ClipData cd = res == RESULT_OK && d != null ? d.getClipData() : null;
+      Uri[] got = null;
+      if (cd != null && cd.getItemCount() > 0 && !(shot != null && shot.equals(cd.getItemAt(0).getUri()))) { got = new Uri[cd.getItemCount()]; for (int i = 0; i < got.length; i++) got[i] = cd.getItemAt(i).getUri(); }
+      else if (u != null) got = new Uri[]{u};
+      else if (res == RESULT_OK && shot != null) { got = new Uri[]{shot}; shot = null; }
+      if (shot != null) { try { getContentResolver().delete(shot, null, null); } catch (Exception e) { } shot = null; }
+      if (picker != null) { picker.onReceiveValue(got); picker = null; }
+    }
     if (code == SAVE && u != null && toSave != null) try (OutputStream o = getContentResolver().openOutputStream(u)) { o.write(toSave.getBytes(StandardCharsets.UTF_8)); } catch (Exception e) { }
     if (code == SAVE) toSave = null;
   }
