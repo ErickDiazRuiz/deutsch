@@ -5,7 +5,7 @@ let DEMO=!WEB;try{if(WEB&&sessionStorage.getItem('metas.demo'))DEMO=true}catch(e
 const LS={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
 const KEY=DEMO?'metas2027.v1':'metas.v1',PEND='metas.pend',cfg=k=>LS.get('deutsch.'+k)||'';
 const APP=window.MeinDeutschApp||null;
-const LISTS=['ing','ingF','gas','fij','deu','fut','avi','pro','rec','dia','men','pes','rut','ses','cor','cur','rop','eje','coc','lst','prg','prx'],KEYS=['aj','plan','comp','app'];
+const LISTS=['ing','ingF','gas','fij','deu','fut','avi','pro','rec','dia','men','pes','rut','ses','cor','cur','rop','eje','coc','lst','prg','prx','val'],KEYS=['aj','plan','comp','app'];
 const blank=()=>({v:1,aj:{},plan:{},comp:[],app:{},t:{},x:{},...Object.fromEntries(LISTS.map(l=>[l,[]]))});
 const fill=s=>{const b=blank();for(const k in b)s[k]??=b[k];for(const[k,v]of Object.entries({saldo:0,pres:0,kcal:0,prot:0,peso:0,km:0,gd:0,rest:90,restE:120}))s.aj[k]??=v;return s};
 
