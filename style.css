@@ -117,3 +117,7 @@ input:not([type=checkbox]),textarea,select{border:0;border-radius:14px;min-heigh
 @media(max-width:759px){.ov{background:rgba(0,0,0,.66)}.sh{inset:auto 0 0;width:100%;max-width:none;max-height:calc(92dvh/var(--z));border-radius:28px 28px 0 0;padding:0 14px calc(18px + env(safe-area-inset-bottom));box-shadow:none;animation:up .26s cubic-bezier(.2,.85,.25,1)}.shh{padding:26px 4px 10px}.shh h2{font-size:1.35rem}.shh u{display:block;position:absolute;top:10px;left:50%;width:40px;height:5px;margin-left:-20px;border-radius:3px;background:var(--mut);opacity:.5}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 #mas .ln{min-height:54px;font-size:1.05rem;border-radius:14px}#mas .sy{padding:14px 12px 0;margin:8px 0 0;border-top:1px solid var(--line)}
+/* Selector de apps en el celular: se despliega hacia abajo desde su botón */
+@media(max-width:759px){.ov.tl{background:rgba(0,0,0,.45);place-items:start}.ov.tl .sh{position:absolute;inset:56px auto auto 8px;width:min(300px,calc(100% - 16px));max-height:calc(100dvh/var(--z) - 72px - env(safe-area-inset-bottom));border-radius:22px;padding:8px;box-shadow:0 0 0 1px var(--line),0 18px 50px rgba(0,0,0,.65);transform-origin:28px 0;animation:dd .16s cubic-bezier(.2,.8,.3,1)}.ov.tl.out .sh{animation:none}.ov.tl .shh{display:none}.ov.tl .op{min-height:52px;padding:5px 8px;gap:12px}.ov.tl .op.on{background:var(--s2)}}
+@keyframes dd{from{opacity:0;transform:scale(.94) translateY(-8px)}}
+@media(max-width:759px){.ov.tl .op i{width:38px;height:38px}}

@@ -16,7 +16,7 @@ function hist(){document.documentElement.classList.toggle('lock',!!$('#dlg')||!!
 addEventListener('popstate',()=>{if(skip){skip=false;return}const t=topSheet();if(t){ask(t);hist()}});
 
 /* Arrastrar hacia abajo para cerrar */
-function dragSheet(id,sh){let y0=null,x0,t0,d=0,on=false;
+function dragSheet(id,sh){if(id==='apps')return;let y0=null,x0,t0,d=0,on=false;
  sh.addEventListener('touchstart',e=>{if(wideUI()||e.touches.length>1||e.target.closest('input[type=range]'))return;const free=e.target.closest('.shh')||sh.scrollTop<=0;if(!free)return;y0=e.touches[0].clientY;x0=e.touches[0].clientX;t0=Date.now();d=0;on=false},{passive:true});
  sh.addEventListener('touchmove',e=>{if(y0===null)return;const y=e.touches[0].clientY-y0,x=e.touches[0].clientX-x0;if(!on){if(y<-6||Math.abs(x)>Math.abs(y)+6){y0=null;return}if(y<8)return;on=true;sh.style.transition='none';sh.style.animation='none'}d=Math.max(0,y-8);if(e.cancelable)e.preventDefault();sh.style.transform=`translateY(${d}px)`},{passive:false});
  const end=()=>{if(y0===null)return;y0=null;if(!on)return;sh.style.transition='';if(d>120||d>40&&d/(Date.now()-t0)>.5){if(id==='dlg'&&F?.dirty)sh.style.transform='';else{sh.style.transform='translateY(100%)';buzz()}ask(id)}else sh.style.transform=''};
