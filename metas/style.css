@@ -147,3 +147,4 @@ main[data-v=rc] .card>.row,main[data-v=rc] #gl>.row{flex-direction:column;align-
 #rest .rt{display:grid;min-width:5.6em}#rest .rt .s{font-size:.78rem;line-height:1.2;white-space:nowrap}#rest.fin b{font-size:1.05rem;color:var(--acc)}#rest.fin .rt .s,#rest.fin [data-a=rp]{display:none}
 @media(max-width:759px){.ic.hero{height:calc(30dvh/var(--z));min-height:200px}#rest{padding:6px 6px 6px 14px;gap:10px}}
 .top:has(+.gsg){flex-wrap:nowrap}.top:has(+.gsg) h1{flex:1;font-size:clamp(1.3rem,1.1rem + 1vw,1.9rem)}.top:has(+.gsg) .btn{flex:none}@media(max-height:700px){.ic.hero{min-height:150px}}
+.gph{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 0 4px}.gph .lk{flex:none;font-size:.88rem;min-height:36px;padding:0}
