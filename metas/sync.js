@@ -54,7 +54,7 @@ const fotoIn=async i=>{try{const u=await fotoGet(i.dataset.foto);if(!u)return;i.
 /* Los GIF se cargan al acercarse a la pantalla. Si tienen fondo blanco, se muestran en negativo para que no deslumbren */
 const gIO=new IntersectionObserver(l=>l.forEach(x=>{if(x.isIntersecting){gIO.unobserve(x.target);fotoIn(x.target)}}),{rootMargin:'300px'});
 function darkGif(i){try{const c=document.createElement('canvas'),n=c.width=c.height=20,g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,n,n);g.drawImage(i,0,0,n,n);const d=g.getImageData(0,0,n,n).data,p=k=>d[k*4]+d[k*4+1]+d[k*4+2]>690;if([0,n-1,n*(n-1),n*n-1].filter(p).length>=3)i.classList.add('inv')}catch(e){}i.classList.add('on')}
-const fotosIn=root=>root.querySelectorAll('img[data-foto]').forEach(i=>i.closest('.gf')?gIO.observe(i):fotoIn(i));
+const fotosIn=root=>root.querySelectorAll('img[data-foto]').forEach(i=>gIO.observe(i));
 
 /* Gemini lee boletas y capturas con la clave que ya está guardada en este dispositivo */
 async function gemini(system,text,imgs){const key=cfg('key');if(!key)throw new Error('Falta tu clave de Gemini. Ponla una vez en los ajustes de Mein Deutsch.');

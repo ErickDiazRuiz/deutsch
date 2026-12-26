@@ -1,6 +1,6 @@
 // Vistas: cada lista se puede ver como lista o como cartas. La elección se guarda en tu cuenta, por página.
 // l3/c3: con imágenes (lista, cartas, grandes). l2/c2: sin imágenes. La letra es la vista inicial.
-const VP={'gym-ejercicios':'c3','gym-rutinas':'c3','gym-rutina':'l3','ropa-armario':'c3','comida-recetas':'c2','comida-productos':'c2','estudios':'c2','estudios-fechas':'l2','dinero-movimientos':'l2','dinero-fijos':'l2','dinero-deudas':'l2','dinero-futuros':'l2','peso-registros':'l2','correr-carreras':'l2','gym-historial':'l2'};
+const VP={'gym-ejercicios':'c3','gym-rutinas':'c3','gym-rutina':'l3','ropa-armario':'c3','comida-recetas':'c3','comida-productos':'c2','estudios':'c2','estudios-fechas':'l2','dinero-movimientos':'l2','dinero-fijos':'l2','dinero-deudas':'l2','dinero-futuros':'l2','peso-registros':'l2','correr-carreras':'l2','gym-historial':'l2'};
 const VT={l:['list','Lista'],c:['layout-grid','Cartas'],g:['image','Grandes']},vOps=k=>VP[k][1]==='3'?['l','c','g']:['l','c'];
 const view=k=>{const v=(S.app[k.split('-')[0]]?.v||{})[k];return vOps(k).includes(v)?v:VP[k][0]};
 Object.assign(DX,{'Vista':'Ansicht','Cambiar vista':'Ansicht wechseln','Lista':'Liste','Cartas':'Karten','Grandes':'Groß'});
