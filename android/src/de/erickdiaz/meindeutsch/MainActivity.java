@@ -2,6 +2,7 @@ package de.erickdiaz.meindeutsch;
 
 import android.Manifest;
 import android.app.Activity;
+import android.app.NotificationManager;
 import android.appwidget.AppWidgetManager;
 import android.content.ClipData;
 import android.content.ClipboardManager;
@@ -16,6 +17,7 @@ import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.provider.MediaStore;
+import android.provider.Settings;
 import android.speech.RecognitionListener;
 import android.speech.RecognizerIntent;
 import android.speech.SpeechRecognizer;
@@ -103,6 +105,7 @@ public class MainActivity extends Activity {
     });
     if (b == null || web.restoreState(b) == null) web.loadUrl(target(getIntent()));
     Reminder.schedule(this);
+    Peso.schedule(this);
   }
 
   /** Solo se aceptan rutas propias y enlaces de acceso con el formato esperado. */
@@ -177,6 +180,7 @@ public class MainActivity extends Activity {
 
   @Override public void onRequestPermissionsResult(int code, String[] p, int[] g) {
     boolean ok = g.length > 0 && g[0] == PackageManager.PERMISSION_GRANTED;
+    if (code == NOTIF) web.evaluateJavascript("if(typeof render==='function'&&/peso-ajustes/.test(location.hash))render()", null);
     if (code == MIC) { if (ok) startListening(); else result("error", "permiso"); }
   }
 
@@ -228,9 +232,23 @@ public class MainActivity extends Activity {
     @JavascriptInterface public void pinMetas() { runOnUiThread(() -> pin(Metas.class)); }
     /** Resumen de los próximos días para el widget de Metas. */
     @JavascriptInterface public void metas(String json) {
-      Data.prefs(MainActivity.this).edit().putString("metas", json).apply();
+      Data.prefs(MainActivity.this).edit().putString("metas", json).commit();
       Metas.refresh(MainActivity.this);
+      Peso.schedule(MainActivity.this);
     }
+    @JavascriptInterface public boolean avisosOk() { return getSystemService(NotificationManager.class).areNotificationsEnabled(); }
+    /** Pide permiso para avisar; si ya se negó antes, abre los ajustes del teléfono. */
+    @JavascriptInterface public void avisar() {
+      runOnUiThread(() -> {
+        if (getSystemService(NotificationManager.class).areNotificationsEnabled()) return;
+        SharedPreferences p = Data.prefs(MainActivity.this);
+        if (Build.VERSION.SDK_INT >= 33 && (!p.getBoolean("pidioPeso", false) || shouldShowRequestPermissionRationale(Manifest.permission.POST_NOTIFICATIONS))) {
+          p.edit().putBoolean("pidioPeso", true).apply();
+          requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, NOTIF);
+        } else startActivity(new Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, getPackageName()));
+      });
+    }
+    @JavascriptInterface public void avisoPrueba(String t, String s) { Peso.show(MainActivity.this, t, s); }
     @JavascriptInterface public String reminder() {
       SharedPreferences p = Data.prefs(MainActivity.this);
       return "{\"on\":" + p.getBoolean("aviso", false) + ",\"time\":\"" + p.getString("hora", "19:00") + "\"}";

@@ -39,6 +39,7 @@ public class Reminder extends BroadcastReceiver {
       Metas.refresh(c);
     }
     schedule(c);
+    Peso.schedule(c);
   }
 
   private static void show(Context c, Data d) {

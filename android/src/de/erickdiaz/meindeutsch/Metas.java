@@ -37,6 +37,7 @@ public class Metas extends AppWidgetProvider {
       case "footprints": return R.drawable.i_correr;
       case "shopping-cart": return R.drawable.i_compras;
       case "credit-card": return R.drawable.i_deuda;
+      case "scale": return R.drawable.i_peso;
       case "bell": return R.drawable.i_aviso;
       case "graduation-cap": return R.drawable.i_estudios;
       case "calendar-days": return R.drawable.i_fecha;
