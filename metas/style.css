@@ -185,3 +185,9 @@ main[data-v=rc] .card>.row,main[data-v=rc] #gl>.row{flex-direction:column;align-
 .mpl.cp td[rowspan="1"] button span:only-child{-webkit-line-clamp:2}
 #pkl{min-height:min(40dvh,320px);margin-top:8px}
 [data-cg] .mh.tn{padding-top:16px}
+
+.mg .ck1{background:color-mix(in srgb,var(--warn) 26%,var(--s1))}.mg .ck1:hover{background:color-mix(in srgb,var(--warn) 36%,var(--s1))}.mg b{position:relative}.mg .ck1 b{color:var(--warn)}.mg b .i{position:absolute;left:calc(100% + 1px);top:2px;width:12px;height:12px;color:var(--warn)}
+.ckl{display:flex;align-items:center;gap:8px;margin-top:12px}.ckl i{display:grid;place-items:center;width:26px;height:26px;border-radius:8px;background:color-mix(in srgb,var(--warn) 26%,var(--s1));color:var(--warn)}.ckl .i{width:14px;height:14px}
+.ckb{display:flex;align-items:center;gap:10px;padding:10px 12px;margin:8px 0 2px;border-radius:14px;background:color-mix(in srgb,var(--warn) 18%,var(--s1))}.ckb .i{color:var(--warn);flex:none}
+.mpl tbody th.ck1{background:color-mix(in srgb,var(--warn) 26%,var(--s1));border-radius:8px}.mpl tbody th.ck1 b{color:var(--warn)}
+@media(min-width:1100px){.mg b{align-self:flex-start}.mg b .i{left:calc(100% + 5px);top:3px;width:14px;height:14px}}
