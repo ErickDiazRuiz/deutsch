@@ -16,3 +16,8 @@ ER['comida-receta']=id=>{const r=rec(id);let h=rBase(id);if(!r)return ER['comida
  return h+(r.nt||l?`<section class="card" style="margin-top:14px">${r.nt?`<p>${esc(r.nt)}</p>`:''}${l}</section>`:'')};
 const EA={rTy(k){RF=k;document.querySelectorAll('[data-a=rTy]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===k));rDraw()}};
 document.addEventListener('input',e=>{if(e.target.id==='rq'){RQ=e.target.value;rDraw()}});
+/* Producto: dv días que dura fresco (vacío = no se malogra), cp cuánto trae la compra típica, fr 1 = se puede congelar. ph = se malogra. Receta: mo momento (d desayuno, a almuerzo, g acompañamiento) */
+const ph=p=>p&&!p.ba&&p.dv>0&&p.dv<21;
+const FRUT=r=>r.tp==='bowl'&&!r.ing.some(([p])=>/pollo|\bres\b|cerdo|pavo|frijol|carne|arroz/i.test(prod(p)?.n||''));
+const moOf=r=>r.mo||(r.tp==='desayuno'||FRUT(r)?'d':r.tp==='carne'||r.tp==='bowl'||r.tp==='ensalada'&&rMac(r).p>=20?'a':r.tp==='guarnicion'||r.tp==='ensalada'?'g':'');
+Object.assign(DX,{'Días':'Tage','Desayuno y almuerzo':'Frühstück und Mittagessen','ya tienes':'hast du schon','días':'Tage','día':'Tag','Solo lo que se malogra':'Nur Verderbliches','Todos los productos':'Alle Produkte','Producto':'Produkt','Días que dura fresco (vacío: no se malogra)':'Haltbar in Tagen (leer: verdirbt nicht)','Momento del día':'Tageszeit','automático':'automatisch','porción':'Portion','porciones':'Portionen','con':'mit'});
