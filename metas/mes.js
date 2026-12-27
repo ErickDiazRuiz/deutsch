@@ -8,8 +8,8 @@ const sN=r=>{const n=T1(r.n),s=sN0(n);return s!==n&&S.rec.some(x=>x!==r&&(T1(x.n
 const sB=(n,j)=>MV.cp&&j===2?n.replace(/^(Pan con|Brot mit) (.)/,(m,a,b)=>b.toUpperCase()):n;
 const hue=t=>{let h=7;for(const c of t)h=(h*31+c.charCodeAt(0))>>>0;return h*137%360};
 const mvL=(f,j)=>(planAt(f,j)?.l||[]).filter(x=>MV.b||!x.r||rec(x.r).tp!=='bebida'||j===3),mvK=l=>l.map(x=>iKey(x)+'*'+(x.c||1)).sort().join('+');
-/* Junta los días seguidos que llevan lo mismo */
-const mvB=(ds,j)=>{const o=[];ds.forEach((f,i)=>{const l=mvL(f,j),k=mvK(l),p=o.at(-1);p&&k&&p.k===k?p.n++:o.push({i,n:1,l,k})});return o};
+/* Junta los días seguidos que llevan la misma comida; si solo cambia la bebida, el bloque no se corta y muestra cada una */
+const dkI=x=>!!x.r&&rec(x.r).tp==='bebida',mvB=(ds,j)=>{const o=[];ds.forEach((f,i)=>{const l=mvL(f,j),c=l.filter(x=>!dkI(x)),k=mvK(c.length?c:l),p=o.at(-1);if(p&&k&&p.k===k){p.n++;l.forEach(x=>{if(!p.l.some(y=>iKey(y)===iKey(x)))p.l.push(x)})}else o.push({i,n:1,l:[...l],k})});return o};
 const mvMain=l=>(l.find(x=>x.r&&['carne','bowl'].includes(rec(x.r).tp))||l[0]);
 const has1=(x,p)=>!!x.r&&rec(x.r).ing.some(i=>i[0]===p);
 const mvUse=ds=>{const m=new Map();ds.forEach(f=>plan4(f).forEach(([j,y])=>y?.l.forEach(x=>{if(x.r)needs(rec(x.r),x.c||1).forEach(([p,g])=>{if(!prod(p))return;const u=m.get(p)||{g:0,d:new Map()};u.g+=g;if(!u.d.has(f))u.d.set(f,j);m.set(p,u)})})));return[...m].sort((a,b)=>prod(a[0]).n.localeCompare(prod(b[0]).n))};
