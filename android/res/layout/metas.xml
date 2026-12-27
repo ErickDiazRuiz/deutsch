@@ -1,0 +1,32 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/raiz" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/caja2">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="42dp" android:orientation="horizontal" android:gravity="center_vertical">
+      <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+        <TextView android:id="@+id/fecha" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Metas" android:textColor="#eceae4" android:textSize="20sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" android:includeFontPadding="false"/>
+        <TextView android:id="@+id/sub" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="" android:textColor="#a3a7a5" android:textSize="13sp" android:maxLines="1" android:ellipsize="end" android:includeFontPadding="false"/>
+      </LinearLayout>
+      <TextView android:id="@+id/cuenta" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:textColor="#93bd97" android:textSize="16sp" android:textStyle="bold"/>
+    </LinearLayout>
+    <ProgressBar android:id="@+id/avance" style="@android:style/Widget.ProgressBar.Horizontal" android:layout_width="match_parent" android:layout_height="6dp" android:layout_marginTop="8dp" android:layout_marginBottom="4dp" android:max="100" android:progress="0" android:progressDrawable="@drawable/avance"/>
+    <LinearLayout android:id="@+id/filas" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical">
+    </LinearLayout>
+    <LinearLayout android:id="@+id/botones" android:layout_width="match_parent" android:layout_height="44dp" android:layout_marginTop="8dp" android:orientation="horizontal">
+      <FrameLayout android:id="@+id/b1" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:contentDescription="Boleta">
+        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/ficha" android:scaleType="fitXY" android:tint="#93bd97" android:contentDescription="@null"/>
+        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:padding="11dp" android:src="@drawable/i_boleta" android:contentDescription="@null"/>
+      </FrameLayout>
+      <FrameLayout android:id="@+id/b2" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:layout_marginLeft="8dp" android:contentDescription="Comida">
+        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/ficha" android:scaleType="fitXY" android:tint="#dd9c86" android:contentDescription="@null"/>
+        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:padding="11dp" android:src="@drawable/i_comida" android:contentDescription="@null"/>
+      </FrameLayout>
+      <FrameLayout android:id="@+id/b3" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:layout_marginLeft="8dp" android:contentDescription="Gym">
+        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/ficha" android:scaleType="fitXY" android:tint="#d8b46e" android:contentDescription="@null"/>
+        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:padding="11dp" android:src="@drawable/i_gym" android:contentDescription="@null"/>
+      </FrameLayout>
+      <FrameLayout android:id="@+id/b4" android:layout_width="0dp" android:layout_weight="1" android:layout_height="44dp" android:layout_marginLeft="8dp" android:contentDescription="Correr">
+        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/ficha" android:scaleType="fitXY" android:tint="#77b7b4" android:contentDescription="@null"/>
+        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:padding="11dp" android:src="@drawable/i_correr" android:contentDescription="@null"/>
+      </FrameLayout>
+    </LinearLayout>
+  </LinearLayout>
+</FrameLayout>

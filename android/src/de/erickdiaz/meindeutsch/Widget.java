@@ -35,7 +35,7 @@ public class Widget extends AppWidgetProvider {
     try { return Color.parseColor(d.j.optString(k, def)); } catch (Exception e) { return Color.parseColor(def); }
   }
 
-  private static PendingIntent open(Context c, String route, int code) {
+  static PendingIntent open(Context c, String route, int code) {
     Intent i = new Intent(c, MainActivity.class).setAction("ruta." + route).putExtra("ruta", route).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
     return PendingIntent.getActivity(c, code, i, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
   }
@@ -63,7 +63,7 @@ public class Widget extends AppWidgetProvider {
     v.setTextViewText(R.id.irtexto, d.t("Practicar", "Üben"));
     v.setOnClickPendingIntent(R.id.ir, open(c, "sesion", 1));
     v.setOnClickPendingIntent(R.id.palabra, open(c, "tarjetas", 2));
-    v.setOnClickPendingIntent(R.id.raiz, open(c, "", 3));
+    v.setOnClickPendingIntent(R.id.raiz, open(c, "curso", 3));
     v.setOnClickPendingIntent(R.id.otra, PendingIntent.getBroadcast(c, 4, new Intent(c, Widget.class).setAction(NEXT), PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE));
     return v;
   }

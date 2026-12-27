@@ -35,7 +35,7 @@ import java.util.ArrayList;
 import java.util.Locale;
 import org.json.JSONObject;
 
-/** Contenedor: el curso es la web; aquí solo vive lo que el navegador embebido no ofrece. */
+/** Contenedor: Metas y el curso son la web; aquí solo vive lo que el navegador embebido no ofrece. */
 public class MainActivity extends Activity {
   static final String BASE = "https://erickdiazruiz.github.io/deutsch/";
   private static final String PIN = "de.erickdiaz.meindeutsch.PONER_WIDGET";
@@ -71,7 +71,7 @@ public class MainActivity extends Activity {
         return true;
       }
       @Override public void onReceivedError(WebView v, WebResourceRequest r, WebResourceError e) {
-        if (r.isForMainFrame()) v.loadDataWithBaseURL(null, "<meta name=viewport content='width=device-width'><body style='background:#0d121b;color:#eceae4;font:18px sans-serif;display:grid;place-content:center;height:90vh;text-align:center;padding:24px'><p>No hay conexión. Conéctate a internet para abrir el curso por primera vez.</p><p><a style='color:#8fa9d8' href='" + BASE + "'>Probar otra vez</a></p>", "text/html", "utf-8", null);
+        if (r.isForMainFrame()) v.loadDataWithBaseURL(null, "<meta name=viewport content='width=device-width'><body style='background:#000;color:#eceae4;font:18px sans-serif;display:grid;place-content:center;height:90vh;text-align:center;padding:24px'><p>No hay conexión. Conéctate a internet para abrir la app por primera vez.</p><p><a style='color:#8fa9d8' href='" + BASE + "metas/'>Probar otra vez</a></p>", "text/html", "utf-8", null);
       }
     });
     web.setWebChromeClient(new WebChromeClient() {
@@ -112,12 +112,13 @@ public class MainActivity extends Activity {
       if ("meindeutsch".equals(i.getData().getScheme()) && p != null && p.matches("[A-Za-z0-9_.-]{20,2000}")) return BASE + "#/vincular/" + p;
     }
     String r = i == null ? null : i.getStringExtra("ruta");
-    return BASE + (r != null && r.matches("metas/#[a-z0-9-]{1,40}") ? r : r != null && r.matches("[a-z0-9/]{1,60}") ? "#/" + r : "");
+    if ("curso".equals(r)) return BASE + "#/";
+    return BASE + (r != null && r.matches("metas/#[a-zA-Z0-9-]{1,60}") ? r : r != null && r.matches("[a-z0-9/]{1,60}") ? "#/" + r : "metas/"); // sin ruta: el resumen
   }
 
   @Override protected void onNewIntent(Intent i) {
     super.onNewIntent(i);
-    if (PIN.equals(i.getAction())) { pin(); return; }
+    if (PIN.equals(i.getAction())) { pin(i.getBooleanExtra("metas", false) ? Metas.class : Widget.class); return; }
     String r = i.getStringExtra("ruta");
     if ((r != null && !r.isEmpty()) || i.getData() != null) web.loadUrl(target(i));
   }
@@ -126,12 +127,12 @@ public class MainActivity extends Activity {
   @Override public void onBackPressed() { if (web.canGoBack()) web.goBack(); else super.onBackPressed(); }
   @Override protected void onPause() { super.onPause(); if (tts != null) tts.stop(); }
   @Override protected void onStart() { super.onStart(); visible = true; Rest.clear(this); }
-  @Override protected void onStop() { super.onStop(); visible = false; Widget.refresh(this); }
+  @Override protected void onStop() { super.onStop(); visible = false; Widget.refresh(this); Metas.refresh(this); }
   @Override protected void onDestroy() { if (tts != null) tts.shutdown(); if (rec != null) rec.destroy(); web.destroy(); super.onDestroy(); }
 
-  private void pin() {
+  private void pin(Class<?> w) {
     AppWidgetManager m = getSystemService(AppWidgetManager.class);
-    if (m.isRequestPinAppWidgetSupported()) m.requestPinAppWidget(new ComponentName(this, Widget.class), null, null);
+    if (m.isRequestPinAppWidgetSupported()) m.requestPinAppWidget(new ComponentName(this, w), null, null);
     else Toast.makeText(this, "Mantén pulsada la pantalla de inicio y elige Widgets", Toast.LENGTH_LONG).show();
   }
 
@@ -223,7 +224,13 @@ public class MainActivity extends Activity {
         if (checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, NOTIF);
       });
     }
-    @JavascriptInterface public void pinWidget() { runOnUiThread(MainActivity.this::pin); }
+    @JavascriptInterface public void pinWidget() { runOnUiThread(() -> pin(Widget.class)); }
+    @JavascriptInterface public void pinMetas() { runOnUiThread(() -> pin(Metas.class)); }
+    /** Resumen de los próximos días para el widget de Metas. */
+    @JavascriptInterface public void metas(String json) {
+      Data.prefs(MainActivity.this).edit().putString("metas", json).apply();
+      Metas.refresh(MainActivity.this);
+    }
     @JavascriptInterface public String reminder() {
       SharedPreferences p = Data.prefs(MainActivity.this);
       return "{\"on\":" + p.getBoolean("aviso", false) + ",\"time\":\"" + p.getString("hora", "19:00") + "\"}";

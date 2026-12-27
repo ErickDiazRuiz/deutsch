@@ -4,7 +4,7 @@ set -x; mkdir -p cap; A=de.erickdiaz.meindeutsch
 adb install -r android/b/mein-deutsch.apk || exit 1
 adb logcat -c; adb shell am start -W -n $A/.MainActivity; sleep 35; adb exec-out screencap -p > cap/1-inicio.png
 adb shell am start -W -n $A/.MainActivity --es ruta ajustes; sleep 8; adb exec-out screencap -p > cap/2-ajustes.png
-adb shell input keyevent KEYCODE_BACK; sleep 2; adb shell am start -W -n $A/.MainActivity --es ruta gram/satz2; sleep 6; adb exec-out screencap -p > cap/3-gramatica.png
+adb shell input keyevent KEYCODE_BACK; sleep 2; adb shell am start -W -n $A/.MainActivity --es ruta gram/satz2; sleep 12; adb exec-out screencap -p > cap/3-gramatica.png
 adb shell am start -W -a android.intent.action.VIEW -d "meindeutsch://vincular/AAAAAAAAAAAAAAAAAAAAAA.BBBBBBBBBBBBBBBB.CCCCCCCCCCCCCCCCCCCCCCCC"; sleep 6; adb exec-out screencap -p > cap/4-vincular.png
 adb shell am start -W -n $A/.MainActivity -a $A.PONER_WIDGET; sleep 5; adb exec-out screencap -p > cap/6-poner.png
 tocar() { adb shell uiautomator dump /sdcard/u.xml >/dev/null; adb pull /sdcard/u.xml cap/u.xml >/dev/null; python3 - "$@" <<'PY'
@@ -20,6 +20,22 @@ adb shell input keyevent KEYCODE_HOME; sleep 4; adb exec-out screencap -p > cap/
 XY=$(tocar "Otra palabra"); [ -n "$XY" ] && adb shell input tap $XY; sleep 3; adb exec-out screencap -p > cap/8-otra.png
 XY=$(tocar "Practicar"); [ -n "$XY" ] && adb shell input tap $XY; sleep 8; adb exec-out screencap -p > cap/9-practicar.png
 adb root; sleep 4
+# Widget del resumen con un día inventado
+adb shell am start -W -n $A/.MainActivity -a $A.PONER_WIDGET --ez metas true; sleep 5; adb exec-out screencap -p > cap/11-poner-metas.png
+XY=$(tocar "Add to home screen" "Add automatically" "Add"); [ -n "$XY" ] && adb shell input tap $XY; sleep 5
+adb shell am force-stop $A; F=/data/data/$A/shared_prefs/datos.xml; H=$(adb shell date +%F | tr -d '\r'); adb pull $F d.xml
+python3 - "$H" <<'PY'
+import sys,json,re
+from xml.sax.saxutils import escape
+it=[["utensils","#dd9c86","Desayuno","Bowl de avena · 380 kcal","comida",1],["utensils","#dd9c86","Almuerzo","Pollo al horno con papas y ensalada · 620 kcal","comida",0],["utensils","#dd9c86","Cena","Pan con palta y huevo + Café con leche · 340 kcal","comida",0],["dumbbell","#d8b46e","Gym","Piernas · 0 / 6","gym",0],["footprints","#77b7b4","Correr","8 km, En ruta","correr",0],["shopping-cart","#dd9c86","Haz las compras","18 productos","comida-compras",0]]
+j=json.dumps({"lang":"es","days":[{"d":sys.argv[1],"s":"380 de 1.540 kcal","it":it}]},ensure_ascii=False)
+s=re.sub(r'\s*<string name="metas">.*?</string>','',open('d.xml').read(),flags=re.S)
+open('d.xml','w').write(s.replace('</map>','    <string name="metas">'+escape(j,{'"':'&quot;'})+'</string>\n</map>'))
+PY
+U=$(adb shell stat -c %u:%g $F | tr -d '\r'); adb push d.xml $F; adb shell chown $U $F; adb shell chmod 660 $F; adb shell restorecon $F
+adb shell am broadcast -n $A/.Reminder -a $A.AVISO; sleep 3; adb shell input keyevent KEYCODE_HOME; sleep 3
+for i in 1 2 3; do adb exec-out screencap -p > cap/12-metas-$i.png; adb shell input swipe 900 1200 150 1200 250; sleep 3; done
+XY=$(tocar "Gym"); echo "gym: $XY"; [ -n "$XY" ] && adb shell input tap $XY && sleep 15; adb exec-out screencap -p > cap/13-gym.png
 adb shell cat /data/data/$A/shared_prefs/datos.xml | head -c 900 > cap/resumen.txt
 adb shell appwidget grantbind --package $A --user 0
 adb shell dumpsys appwidget | grep -i -A3 meindeutsch | head -20 > cap/widget.txt

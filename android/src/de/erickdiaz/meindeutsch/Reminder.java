@@ -36,6 +36,7 @@ public class Reminder extends BroadcastReceiver {
       Data d = new Data(c);
       if (!d.practicedToday()) show(c, d);
       Widget.refresh(c);
+      Metas.refresh(c);
     }
     schedule(c);
   }

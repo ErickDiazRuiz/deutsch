@@ -18,7 +18,11 @@
       <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
       <intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="meindeutsch" android:host="vincular"/></intent-filter>
     </activity>
-    <receiver android:name=".Widget" android:exported="true" android:label="@string/app">
+    <receiver android:name=".Metas" android:exported="true" android:label="@string/w_metas">
+      <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
+      <meta-data android:name="android.appwidget.provider" android:resource="@xml/metas"/>
+    </receiver>
+    <receiver android:name=".Widget" android:exported="true" android:label="@string/w_aleman">
       <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter>
       <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget"/>
     </receiver>

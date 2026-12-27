@@ -1,7 +1,10 @@
 <resources>
-  <string name="app">Mein Deutsch</string>
+  <string name="app">Metas</string>
+  <string name="w_metas">Resumen del día</string>
+  <string name="w_aleman">Palabra del día en alemán</string>
+  <string name="metas_desc">Lo pendiente de hoy, tus calorías y accesos rápidos</string>
   <string name="widget_desc">Racha, palabra del día y tarjetas pendientes</string>
-  <color name="oro">#d8b46e</color>
-  <color name="fondo">#0d121b</color>
+  <color name="negro">#000000</color>
+  <color name="fondo">#000000</color>
   <style name="App" parent="android:Theme.Material.NoActionBar"><item name="android:windowBackground">@color/fondo</item><item name="android:statusBarColor">@color/fondo</item><item name="android:navigationBarColor">@color/fondo</item><item name="android:colorAccent">#8fa9d8</item></style>
 </resources>

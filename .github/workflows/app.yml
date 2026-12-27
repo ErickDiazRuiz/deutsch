@@ -32,7 +32,7 @@ jobs:
           ./android/prueba.sh; adb emu kill || true
       - name: Publicar
         env: {GH_TOKEN: '${{ github.token }}'}
-        run: gh release create "app-${{ github.run_number }}" android/b/mein-deutsch.apk --title "Mein Deutsch 1.${{ github.run_number }}" --notes "App para Android." --latest
+        run: gh release create "app-${{ github.run_number }}" android/b/mein-deutsch.apk --title "Metas 1.${{ github.run_number }}" --notes "App para Android." --latest
       - name: Guardar resultado de la prueba
         if: always()
         run: |
