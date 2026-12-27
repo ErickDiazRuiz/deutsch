@@ -145,7 +145,9 @@ R['dinero-calendario']=()=>{const l=pays(3),ms=[...new Set(l.map(x=>ym(x.f)))];r
 const hit=(q,t)=>{const x=nz(t);return nz(q).split(' ').every(w=>x.includes(w))};
 const nz=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 const bi=s=>{s=nz(s).replace(/ /g,'');const o=[];for(let i=0;i<s.length-1;i++)o.push(s.slice(i,i+2));return o},dice=(a,b)=>{const x=bi(a),y=bi(b);if(!x.length||!y.length)return 0;const z=[...y];let n=0;x.forEach(k=>{const i=z.indexOf(k);if(i>=0){n++;z.splice(i,1)}});return 2*n/(x.length+y.length)};
-function match(raw){const k=S.pro.find(p=>p.alias.some(a=>nz(a)===nz(raw)));if(k)return{k:'known',p:k.id};let b=0,w;S.pro.forEach(p=>[p.n,...p.alias].forEach(a=>{const d=dice(a,raw);if(d>b){b=d;w=p}}));return b>=.55?{k:'near',p:w.id}:{k:'new',p:'+'}}
+/* 1.º una línea ya vinculada; 2.º lo que eligió Gemini entre tus productos (g); 3.º parecido (min, más exigente si Gemini no vio ninguno) con el nombre español, el alemán o los de boleta */
+const deN=p=>p.de?[...new Set([p.de,...p.de.split(/[,(\/)]| oder /)].map(x=>x.trim()).filter(x=>nz(x).length>3))]:[];
+function match(raw,g,min=.55){const k=S.pro.find(p=>p.alias.some(a=>nz(a)===nz(raw)));if(k)return{k:'known',p:k.id};if(g)return{k:'near',p:g.id};let b=0,w;S.pro.forEach(p=>[p.n,...deN(p),...p.alias].forEach(a=>{const d=dice(a,raw);if(d>b){b=d;w=p}}));return b>=min?{k:'near',p:w.id}:{k:'new',p:'+'}}
 const BOL=[[[ 'H-MILCH 1,5%',2,2.10],['SKYR NATUR 500G',1,1.49],['HAEHNCHENBRUSTFIL.',1,5.49],['HAFERFLOCKEN',1,.79],['PAPRIKA ROT',1,1.79],['KAFFEEBOHNEN 1KG',1,9.99],['SPUELMITTEL',1,.95],['PFAND',1,.25],['RABATT',1,-.5]],[['H-MILCH 1,5%',1,1.05],['SKYR NATUR 500G',1,1.49],['PAPRIKA ROT',1,1.79],['BANANEN',1,1.32],['EIER FREILAND 10ER',1,2.99],['TOMATEN RISPE',1,1.99],['PFAND RUECKGABE',1,-1.5]]];
 const ES={'PAPRIKA ROT':['Pimiento rojo','Comida'],'KAFFEEBOHNEN 1KG':['Café en grano','Comida'],SPUELMITTEL:['Lavavajillas','Hogar'],'TOMATEN RISPE':['Tomate','Comida']};
 let B=null,photo=[],avId='',LD='';
