@@ -186,8 +186,10 @@ main[data-v=rc] .card>.row,main[data-v=rc] #gl>.row{flex-direction:column;align-
 #pkl{min-height:min(40dvh,320px);margin-top:8px}
 [data-cg] .mh.tn{padding-top:16px}
 
-.mg .ck1{background:color-mix(in srgb,var(--warn) 26%,var(--s1))}.mg .ck1:hover{background:color-mix(in srgb,var(--warn) 36%,var(--s1))}.mg b{position:relative}.mg .ck1 b{color:var(--warn)}.mg b .i{position:absolute;left:calc(100% + 1px);top:2px;width:12px;height:12px;color:var(--warn)}
-.ckl{display:flex;align-items:center;gap:8px;margin-top:12px}.ckl i{display:grid;place-items:center;width:26px;height:26px;border-radius:8px;background:color-mix(in srgb,var(--warn) 26%,var(--s1));color:var(--warn)}.ckl .i{width:14px;height:14px}
-.ckb{display:flex;align-items:center;gap:10px;padding:10px 12px;margin:8px 0 2px;border-radius:14px;background:color-mix(in srgb,var(--warn) 18%,var(--s1))}.ckb .i{color:var(--warn);flex:none}
-.mpl tbody th.ck1{background:color-mix(in srgb,var(--warn) 26%,var(--s1));border-radius:8px}.mpl tbody th.ck1 b{color:var(--warn)}
-@media(min-width:1100px){.mg b{align-self:flex-start}.mg b .i{left:calc(100% + 5px);top:3px;width:14px;height:14px}}
+.fl,.ct{display:inline-grid;place-items:center;font-style:normal;flex:none}.fl{color:var(--warn)}.ct{color:#8fb5c4}.fl .i,.ct .i{width:16px;height:16px}
+.dic{display:flex;gap:4px;height:13px;justify-content:center}.dic .i{width:13px;height:13px}
+button.ckl{display:flex;flex-wrap:wrap;gap:4px 16px;width:100%;margin-top:12px;padding:10px 14px;justify-content:flex-start;font-weight:500;font-size:.88rem;color:var(--mut);background:var(--s2);border-radius:14px}.ckl span{display:flex;align-items:center;gap:7px}.ckl>.i{margin-left:auto;width:16px;height:16px}.gph.ckh{display:flex;align-items:center;justify-content:flex-start;gap:8px}
+.ckb{display:flex;align-items:center;gap:10px;padding:10px 12px;margin:8px 0 2px;border-radius:14px;background:var(--s2);color:var(--tx);text-decoration:none}.ckb>span{flex:1}
+.mpl tbody th b{position:relative}.mpl th b .ct{position:absolute;left:calc(50% + 7px);top:0}.mpl th .ct .i{width:9px;height:9px}.mpl td{position:relative}.mpl td .fl{vertical-align:-1px}.mpl td .fl .i{width:11px;height:11px}
+@media(min-width:1100px){.mg button{position:relative}.dic{position:absolute;right:9px;top:12px}.dic .i{width:14px;height:14px}.dic{height:14px}}
+@media(min-width:900px){.mpl th b .ct{left:calc(50% + 10px)}.mpl th .ct .i{width:12px;height:12px}}
