@@ -128,7 +128,7 @@ let PK=null;const pkL=()=>{const w=nz(PK.q).split(' ').filter(Boolean),l=S.pro.f
 const pkO=(t,on,nw)=>{PK={q:'',on,nw};const e=sheet('pej',t,`<input class="srch" data-kq="1" placeholder="Buscar producto" aria-label="Buscar producto" autocomplete="off" autocapitalize="none"><div id="pkl"></div>`);pkL();$('#pej .srch').focus();return e};
 const DA={
  /* Ficha: opciones de compra en una línea cada una. Lo demás se edita aparte */
- pro(id){const p=id&&prod(id);if(!p)return A.proE();back=back||document.activeElement;OE='n';tr(sheet('dlg',esc(p.n),`${p.de?`<p class="s" style="margin:0 4px 10px">${esc(p.de)}</p>`:''}<div id="opb"></div>`));opUI(id)},
+ pro(id){const p=id&&prod(id);if(!p)return A.proE();if(SPN==='comida-compras'&&!$('#dlg')){spGo(SPN,id);return}back=back||document.activeElement;OE='n';tr(sheet('dlg',esc(p.n),`${p.de?`<p class="s" style="margin:0 4px 10px">${esc(p.de)}</p>`:''}<div id="opb"></div>`));opUI(id)},
  opE(v){const[id,i]=v.split('|');OE=i;opUI(id);const e=$('#opi');if(i!=='n'&&e){e.focus();e.scrollIntoView({block:'center'})}},
  opG(id){const p=prod(id),n=OE==='n',o=n?null:opL(p)[+OE],x=opX($('#opi').value,n?p.pack:0),b=opBad(x);if(b){$('#opx').textContent=T1(b);return}
   const k=opK(p,x),pr=o?[...o.pr]:[];if(x.p!==null&&x.p!==pr.at(-1)?.p)pr.push({f:hoy(),p:x.p});if(x.me&&!p.pack&&!p.me)p.me=x.me;const c=opL(p)[0];
