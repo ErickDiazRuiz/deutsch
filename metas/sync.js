@@ -7,7 +7,9 @@ const KEY=DEMO?'metas2027.v1':'metas.v1',PEND='metas.pend',cfg=k=>LS.get('deutsc
 const APP=window.MeinDeutschApp||null;
 const LISTS=['ing','ingF','gas','fij','deu','fut','avi','pro','rec','dia','men','pes','rut','ses','cor','cur','rop','eje','coc','lst','prg','prx','val'],KEYS=['aj','plan','comp','app'];
 const blank=()=>({v:1,aj:{},plan:{},comp:[],app:{},t:{},x:{},...Object.fromEntries(LISTS.map(l=>[l,[]]))});
-const fill=s=>{const b=blank();for(const k in b)s[k]??=b[k];for(const[k,v]of Object.entries({saldo:0,pres:0,kcal:0,prot:0,peso:0,km:0,gd:0,rest:90,restE:120}))s.aj[k]??=v;s.pro.forEach(p=>{if(p.cm){p.op??=Object.entries(p.cm).map(([t,[e,q]])=>({t,m:'',q,pr:[{f:'2026-12-26',p:e}]}));delete p.cm}if(p.st>0&&!p.es){p.es='h';p.cb=['2026-12-27',p.st,'']}});return s};
+/* Cuotas mensuales: [{f fecha, m importe, p pagada el, g gasto, no nota}] */
+const mkCu=(t,n,f,c)=>{const o=[],[y,m,d]=f.split('-').map(Number);c=c||Math.round(t/n*100)/100;for(let i=0;i<n;i++){const k=new Date(y,m-1+i,1,12),z=new Date(k.getFullYear(),k.getMonth()+1,0).getDate();k.setDate(Math.min(d,z));o.push({f:k.toLocaleDateString('sv'),m:i<n-1?c:Math.round((t-c*(n-1))*100)/100})}return o};
+const fill=s=>{const b=blank();for(const k in b)s[k]??=b[k];for(const[k,v]of Object.entries({saldo:0,pres:0,kcal:0,prot:0,peso:0,km:0,gd:0,rest:90,restE:120}))s.aj[k]??=v;s.deu.forEach(d=>{if(!d.cu){const r=Math.max(0,d.total-d.pag),n=Math.ceil(r/(d.cuota||r||1)-1e-9),w=new Date(),f=new Date(w.getFullYear(),w.getMonth()+((d.mes||[]).includes(w.toLocaleDateString('sv').slice(0,7))?1:0),1,12).toLocaleDateString('sv').slice(0,8)+String(Math.min(d.dia||1,28)).padStart(2,'0');d.cu=[...(d.pag?[{f:f.slice(0,8)+'01',m:d.pag,p:f}]:[]),...(n?mkCu(r,n,f,d.cuota):[])];['total','pag','cuota','dia','mes'].forEach(k=>delete d[k])}});s.pro.forEach(p=>{if(p.cm){p.op??=Object.entries(p.cm).map(([t,[e,q]])=>({t,m:'',q,pr:[{f:'2026-12-26',p:e}]}));delete p.cm}if(p.st>0&&!p.es){p.es='h';p.cb=['2026-12-27',p.st,'']}});return s};
 
 /* Cada registro lleva la hora de su último cambio; al juntar dos dispositivos gana el más reciente */
 let SNAP={};
