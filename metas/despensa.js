@@ -20,7 +20,10 @@ const pluN=(w,n)=>n===1?w:/[aeiouáéó]$/.test(w)?w+'s':w.replace(/ón$/,'on')+
 const fu=(g,p)=>{if(!p?.uw||!p.un||p.me==='u')return'';const n=Math.round(g/p.uw*2)/2;return n>=.5?`${nf(n,1)} ${esc(lang==='de'&&UDE[p.un]?UDE[p.un][n<=1?0:1]:pluN(p.un,n<=1?1:n))}`:''};
 const oldB=c=>-dif(c.f),bat=ref=>S.coc.filter(c=>c.left>0&&(!ref||c.ref===ref)&&rec(c.ref)).sort((a,b)=>a.f<b.f?-1:1),batN=ref=>sum(bat(ref),c=>c.left);
 const ageT=c=>{const d=oldB(c);return c.fz?`<span class="mut">${T1('congelada')}</span>`:d>4?`<span class="bad">${T1('más de 4 días')}</span>`:d>=3?`<span class="warn">${T1('cómela pronto')}</span>`:''};
-const cooked=()=>{const l=bat();return l.length?`<section class="card"><h2>Comida preparada</h2>${l.map(c=>`<div class="row">${av('utensils')}<div class="t"><div>${esc(rec(c.ref).n)}</div><div class="s">${nf(c.left,1)} ${T1(c.left===1?'porción':'porciones')} · ${fd(c.f)} ${ageT(c)}</div></div><button data-a="cocE" data-v="${c.id}">Comer una</button>${ed('coc',c.id)}</div>`).join('')}</section>`:''};
+Object.assign(DX,{'Deshacer lo preparado hoy':'Heute Gekochtes zurücknehmen','Preparación deshecha':'Zubereitung zurückgenommen'});
+/* Quitar una tanda quita también lo que se comió de ella */
+const cocX=q=>{const s=new Set(S.coc.filter(q).map(c=>c.id));S.coc=S.coc.filter(c=>!s.has(c.id));S.dia=S.dia.filter(x=>!s.has(x.b))};
+const cooked=()=>{const l=bat(),h=S.coc.some(c=>c.f===hoy());return l.length||h?`<section class="card"><h2>Comida preparada</h2>${l.map(c=>`<div class="row">${av('utensils')}<div class="t"><div>${esc(rec(c.ref).n)}</div><div class="s">${nf(c.left,1)} ${T1(c.left===1?'porción':'porciones')} · ${fd(c.f)} ${ageT(c)}</div></div><button data-a="cocE" data-v="${c.id}">Comer una</button>${ed('coc',c.id)}</div>`).join('')}${h?`<div class="act"><button data-a="cocU">${I('undo-2')} ${T1('Deshacer lo preparado hoy')}</button></div>`:''}</section>`:''};
 /* Comer descuenta: una receta sale de la tanda más antigua; un alimento fuera del plan corrige la pista. Quitarlo lo devuelve */
 function take(x){delete x.b;delete x.bd;delete x.d;if(x.t==='r'){const c=bat(x.ref)[0];if(c){x.b=c.id;x.bd=Math.min(c.left,x.c);c.left=r2(c.left-x.bd)}}else if(x.t==='p'&&x.pl==null){const p=prod(x.ref);if(p?.cb){x.d=r2(Math.min(p.cb[1],x.c));p.cb=[p.cb[0],r2(p.cb[1]-x.d),p.cb[2]]}}return x}
 function untake(x){if(!x)return;const c=x.b&&S.coc.find(y=>y.id===x.b);if(c)c.left=r2(c.left+x.bd);const p=x.d&&prod(x.ref);if(p?.cb)p.cb=[p.cb[0],r2(p.cb[1]+x.d),p.cb[2]]}
@@ -136,7 +139,8 @@ const DA={
   if(o?OE==='0':!c.t&&!c.m&&!c.pr.length)Object.assign(p,{tn:k.t,ma:k.m,pack:k.q||(x.sq&&n?p.pack:0),precios:pr});else{p.op??=[];const y={...k,pr};o?p.op[OE-1]=y:p.op.push(y)}opA(p);OE='n';save();render();opUI(id)},
  opQ(id){const i=+OE;close();change('Borrado',()=>{const p=prod(id);if(!i)opSw(p,1);p.op.splice(i?i-1:0,1);opA(p)})},
  por(v){const[id,d]=v.split('|'),r=rec(id);RP[id]=Math.max(1,Math.min(30,Math.round(porN(r))+ +d));render()},porS(v){const[id,n]=v.split('|');RP[id]=+n;render()},
- coc(id){const c=S.coc.find(x=>x.id===id);form(rec(c.ref)?.n||'Comida preparada',[Sp('left','Porciones que quedan',1),['fz','Dónde está','sel',[[0,'Refrigerador'],[1,'Congelador']]]],{left:c.left,fz:c.fz?1:0},v=>change('Cambios guardados',()=>Object.assign(S.coc.find(x=>x.id===id),{left:v.left,fz:+v.fz})),()=>change('Borrado',()=>S.coc=S.coc.filter(x=>x.id!==id)))},
+ coc(id){const c=S.coc.find(x=>x.id===id);form(rec(c.ref)?.n||'Comida preparada',[Sp('left','Porciones que quedan',1),['fz','Dónde está','sel',[[0,'Refrigerador'],[1,'Congelador']]]],{left:c.left,fz:c.fz?1:0},v=>change('Cambios guardados',()=>Object.assign(S.coc.find(x=>x.id===id),{left:v.left,fz:+v.fz})),()=>change('Borrado',()=>cocX(x=>x.id===id)))},
+ cocU(){change('Preparación deshecha',()=>cocX(c=>c.f===hoy()))},
  cocE(id){const c=S.coc.find(x=>x.id===id),n=Math.min(1,c.left);change('Comida registrada',()=>{const b=S.coc.find(x=>x.id===id);b.left=r2(b.left-n);S.dia.push({id:uid(),f:HH==='comida'?cd():hoy(),t:'r',ref:c.ref,c:n,b:id,bd:n})})},
  lackL(id){const r=rec(id),l=lack(r,porN(r));change('Añadido a Compras',()=>l.forEach(([p,g])=>{const o=S.lst.find(x=>x.p===p);o?o.g=Math.max(o.g,g):S.lst.push({id:uid(),p,g})}))},
  pkS(id){const f=PK.on;shut('pej');f(id)},pkN(){const f=PK.nw,q=PK.q.trim();shut('pej');f(q)},
