@@ -1,0 +1,18 @@
+  [28] provider ProviderId{user:0, app:10192, cmp:ComponentInfo{de.erickdiaz.meindeutsch/de.erickdiaz.meindeutsch.Metas}}
+    min=(64001x46081)   minResize=(46081x28161) updatePeriodMillis=1800000 resizeMode=3 widgetCategory=1 autoAdvanceViewId=-1 initialLayout=#7f040001 initialKeyguardLayout=#0   zombie=false
+  [29] provider ProviderId{user:0, app:10192, cmp:ComponentInfo{de.erickdiaz.meindeutsch/de.erickdiaz.meindeutsch.Widget}}
+    min=(64001x28161)   minResize=(46081x25601) updatePeriodMillis=1800000 resizeMode=3 widgetCategory=1 autoAdvanceViewId=-1 initialLayout=#7f040003 initialKeyguardLayout=#0   zombie=false
+ 
+Widgets:
+--
+    provider=ProviderId{user:0, app:10192, cmp:ComponentInfo{de.erickdiaz.meindeutsch/de.erickdiaz.meindeutsch.Widget}}
+    host.callbacks=com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy@5f5c269
+    views=android.widget.RemoteViews@115f4ee
+  [1] id=3
+--
+    provider=ProviderId{user:0, app:10192, cmp:ComponentInfo{de.erickdiaz.meindeutsch/de.erickdiaz.meindeutsch.Metas}}
+    host.callbacks=com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy@5f5c269
+    views=android.widget.RemoteViews@50dfd8f
+ 
+--
+  [0] user=0 package=de.erickdiaz.meindeutsch

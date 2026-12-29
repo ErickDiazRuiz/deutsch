@@ -1,0 +1,10 @@
+2026-12-29T19:10 2026-12-30T21:07
+Tue Dec 29 19:10:05 UTC 2026
+      tag=*walarm*:de.erickdiaz.meindeutsch.NOCHE
+      type=RTC_WAKEUP origWhen=2026-12-30 21:07:00.000 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x5
+      policyWhenElapsed: requester=+1d1h56m54s472ms app_standby=-5s497ms device_idle=-- battery_saver=-5s497ms tare=-5s497ms
+      whenElapsed=+1d1h56m54s472ms maxWhenElapsed=+1d1h56m54s472ms
+    NotificationRecord(0x0d4f65ab: pkg=de.erickdiaz.meindeutsch user=UserHandle{0} id=4 tag=null importance=4 key=0|de.erickdiaz.meindeutsch|4|null|10192: Notification(channel=noche shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x10 color=0xffdd9c86 category=reminder vis=PRIVATE))
+                android.title=String (Deja listo para mañana)
+                android.text=String (Desayuno, Bowl choco avena: remoja la avena con la leche.
+                android.bigText=String (Desayuno, Bowl choco avena: remoja la avena con la leche.
