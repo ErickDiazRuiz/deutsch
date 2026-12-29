@@ -43,7 +43,7 @@ public class Avisos extends BroadcastReceiver {
       if (t == 0) continue;
       if (j.optString("a").startsWith(today)) keep = true;
       if (t > now) { if (next == 0 || t < next) next = t; }
-      else if (t > last && now - t < LATE) {
+      else if (t > last && now - t < LATE && c.getSystemService(NotificationManager.class).areNotificationsEnabled()) {
         Data.prefs(c).edit().putLong("nv", t).commit();
         show(c, j.optString("t"), j.optString("s"), j.optString("r", "metas/#comida"));
         last = t;

@@ -23,7 +23,7 @@ adb root; sleep 4
 # Widget del resumen con un día inventado
 adb shell am start -W -n $A/.MainActivity -a $A.PONER_WIDGET --ez metas true; sleep 5; adb exec-out screencap -p > cap/11-poner-metas.png
 XY=$(tocar "Add to home screen" "Add automatically" "Add"); [ -n "$XY" ] && adb shell input tap $XY; sleep 5
-adb shell am force-stop $A; F=/data/data/$A/shared_prefs/datos.xml; H=$(adb shell date +%F | tr -d '\r'); N1=$(adb shell 'date -d @$(($(date +%s)-60)) +%FT%H:%M' | tr -d '\r'); N2=$(adb shell 'date -d @$(($(date +%s)+93600)) +%FT%H:%M' | tr -d '\r'); adb pull $F d.xml
+adb shell am force-stop $A; F=/data/data/$A/shared_prefs/datos.xml; H=$(adb shell date +%F | tr -d '\r'); N1=$(adb shell 'date -d @$(($(date +%s)+180)) +%FT%H:%M' | tr -d '\r'); N2=$(adb shell 'date -d @$(($(date +%s)+93600)) +%FT%H:%M' | tr -d '\r'); adb pull $F d.xml
 python3 - "$H" "$N1" "$N2" <<'PY'
 import sys,json,re
 from xml.sax.saxutils import escape
@@ -38,7 +38,9 @@ for i in 1 2 3; do adb exec-out screencap -p > cap/12-metas-$i.png; adb shell in
 adb shell pm grant $A android.permission.POST_NOTIFICATIONS; adb shell am broadcast -n $A/.Peso -a $A.PESO; sleep 3
 { adb shell date; adb shell dumpsys alarm | grep -A8 "$A.PESO" | head -24; adb shell dumpsys notification --noredact | grep -A40 "pkg=$A.*id=3" | grep -E "id=3|android.title|android.text|importance" | head; } > cap/peso.txt
 adb shell cmd statusbar expand-notifications; sleep 3; adb exec-out screencap -p > cap/14-peso.png
-{ echo "$N1 $N2"; adb shell dumpsys alarm | grep -A8 "$A.NOCHE" | head -12; adb shell dumpsys notification --noredact | grep -A40 "pkg=$A.*id=4" | grep -E "id=4|android.title|android.text|android.bigText|importance" | head; } > cap/noche.txt
+for i in $(seq 1 24); do adb shell dumpsys notification --noredact | grep -q "pkg=$A.*id=4" && break; sleep 10; done
+adb shell cmd statusbar collapse; sleep 1; adb shell cmd statusbar expand-notifications; sleep 3; adb exec-out screencap -p > cap/16-noche.png
+{ echo "$N1 $N2"; adb shell date; adb shell dumpsys alarm | grep -A3 "$A.NOCHE" | head -4; adb shell dumpsys notification --noredact | grep -A60 "pkg=$A.*id=4" | grep -E "id=4|android.title=|android.text=|android.bigText" | head -5; } > cap/noche.txt
 XY=$(tocar "Toca pesarte"); [ -n "$XY" ] && adb shell input tap $XY; sleep 25; adb exec-out screencap -p > cap/15-peso-abre.png
 adb shell input keyevent KEYCODE_HOME; sleep 3; XY=$(tocar "Gym"); echo "gym: $XY"; [ -n "$XY" ] && adb shell input tap $XY && sleep 15; adb exec-out screencap -p > cap/13-gym.png
 adb shell cat /data/data/$A/shared_prefs/datos.xml | head -c 900 > cap/resumen.txt
