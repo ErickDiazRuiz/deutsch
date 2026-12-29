@@ -31,7 +31,7 @@ const nvH=()=>S.aj.vh&&S.aj.vh!=='no'?S.aj.vh:'21:00',nvOn=()=>S.aj.vh!=='no',dd
  /* El almuerzo se cocina una vez para varios días seguidos: solo cuenta el primero, con todas las porciones */
  nvB=(f,j,y)=>j!==1||ckW().includes(wdOf(f))||!planAt(dNx(f,-1),1)?.l.some(z=>z.r===y.r),
  nvC=(f,j,y)=>{if(j!==1)return y.c||1;let c=0;for(let n=0;n<14;n++){const d=dNx(f,n),x=planAt(d,1)?.l.find(z=>z.r===y.r);if(!x||n&&ckW().includes(wdOf(d)))break;c+=x.c||1}return c},
- nvL=t=>plan4(t).flatMap(([j,x])=>(x?.l||[]).filter(y=>y.r&&!eaten(t,j,y)&&nvB(t,j,y)).map(y=>({j,r:rec(y.r),c:nvC(t,j,y)}))),
+ nvL=(t,cv=covM())=>plan4(t).flatMap(([j,x])=>(x?.l||[]).filter(y=>y.r&&!eaten(t,j,y)&&!cv.has(t+'|'+j+'|'+y.r)&&nvB(t,j,y)).map(y=>({j,r:rec(y.r),c:nvC(t,j,y)}))),
  /* Carne que se cocina el día t y se compró demasiados días antes para guardarla fresca */
  nvZ=t=>{let a=t;for(let n=0;n<7&&!byD(a);n++)a=dNx(a,-1);const m=new Map();nvL(t).forEach(({r,c})=>needs(r,c).forEach(([p,g])=>{const q=prod(p);if(q?.cg&&ddN(a,t)>(q.dv||0))m.set(p,(m.get(p)||0)+g)}));return[...m].map(([p,g])=>`${fq(g,prod(p))} ${T1('de')} ${prod(p).n}`)},
  noche=f=>{const t=dNx(f,1),o=[],z=nvZ(t);if(z.length)o.push(`${T1('Pasa del congelador al refrigerador')}: ${z.join(', ')}`);nvL(t).forEach(({j,r})=>{if(r.an&&!(j===1&&byD(t)&&r.ing.some(i=>prod(i[0])?.cg)))o.push(`${T1(ML[j])}, ${r.n}: ${r.an}`)});
