@@ -23,12 +23,12 @@ adb root; sleep 4
 # Widget del resumen con un día inventado
 adb shell am start -W -n $A/.MainActivity -a $A.PONER_WIDGET --ez metas true; sleep 5; adb exec-out screencap -p > cap/11-poner-metas.png
 XY=$(tocar "Add to home screen" "Add automatically" "Add"); [ -n "$XY" ] && adb shell input tap $XY; sleep 5
-adb shell am force-stop $A; F=/data/data/$A/shared_prefs/datos.xml; H=$(adb shell date +%F | tr -d '\r'); adb pull $F d.xml
-python3 - "$H" <<'PY'
+adb shell am force-stop $A; F=/data/data/$A/shared_prefs/datos.xml; H=$(adb shell date +%F | tr -d '\r'); N1=$(adb shell 'date -d @$(($(date +%s)-60)) +%FT%H:%M' | tr -d '\r'); N2=$(adb shell 'date -d @$(($(date +%s)+93600)) +%FT%H:%M' | tr -d '\r'); adb pull $F d.xml
+python3 - "$H" "$N1" "$N2" <<'PY'
 import sys,json,re
 from xml.sax.saxutils import escape
 it=[["scale","#b39cd4","Pésate","Toca hoy · 06:45","peso-registrar",0],["utensils","#dd9c86","Desayuno","Bowl de avena · 380 kcal","comida",1],["utensils","#dd9c86","Almuerzo","Pollo al horno con papas y ensalada · 620 kcal","comida",0],["utensils","#dd9c86","Cena","Pan con palta y huevo + Café con leche · 340 kcal","comida",0],["dumbbell","#d8b46e","Gym","Piernas · 0 / 6","gym",0],["footprints","#77b7b4","Correr","8 km, En ruta","correr",0],["shopping-cart","#dd9c86","Haz las compras","18 productos","comida-compras",0]]
-j=json.dumps({"lang":"es","av":{"w":[1,4],"h":"06:45","u":"2026-01-01","t":"Toca pesarte","s":"Toca para registrar tu peso."},"days":[{"d":sys.argv[1],"s":"380 de 1.540 kcal","it":it}]},ensure_ascii=False)
+j=json.dumps({"lang":"es","av":{"w":[1,4],"h":"06:45","u":"2026-01-01","t":"Toca pesarte","s":"Toca para registrar tu peso."},"nv":[{"a":a,"t":"Deja listo para mañana","s":"Desayuno, Bowl choco avena: remoja la avena con la leche.\nPasa del congelador al refrigerador: 500 g de Pechuga de pollo","r":"metas/#comida"} for a in sys.argv[2:4]],"days":[{"d":sys.argv[1],"s":"380 de 1.540 kcal","it":it}]},ensure_ascii=False)
 s=re.sub(r'\s*<string name="metas">.*?</string>','',open('d.xml').read(),flags=re.S)
 open('d.xml','w').write(s.replace('</map>','    <string name="metas">'+escape(j,{'"':'&quot;'})+'</string>\n</map>'))
 PY
@@ -38,6 +38,7 @@ for i in 1 2 3; do adb exec-out screencap -p > cap/12-metas-$i.png; adb shell in
 adb shell pm grant $A android.permission.POST_NOTIFICATIONS; adb shell am broadcast -n $A/.Peso -a $A.PESO; sleep 3
 { adb shell date; adb shell dumpsys alarm | grep -A8 "$A.PESO" | head -24; adb shell dumpsys notification --noredact | grep -A40 "pkg=$A.*id=3" | grep -E "id=3|android.title|android.text|importance" | head; } > cap/peso.txt
 adb shell cmd statusbar expand-notifications; sleep 3; adb exec-out screencap -p > cap/14-peso.png
+{ echo "$N1 $N2"; adb shell dumpsys alarm | grep -A8 "$A.NOCHE" | head -12; adb shell dumpsys notification --noredact | grep -A40 "pkg=$A.*id=4" | grep -E "id=4|android.title|android.text|android.bigText|importance" | head; } > cap/noche.txt
 XY=$(tocar "Toca pesarte"); [ -n "$XY" ] && adb shell input tap $XY; sleep 25; adb exec-out screencap -p > cap/15-peso-abre.png
 adb shell input keyevent KEYCODE_HOME; sleep 3; XY=$(tocar "Gym"); echo "gym: $XY"; [ -n "$XY" ] && adb shell input tap $XY && sleep 15; adb exec-out screencap -p > cap/13-gym.png
 adb shell cat /data/data/$A/shared_prefs/datos.xml | head -c 900 > cap/resumen.txt

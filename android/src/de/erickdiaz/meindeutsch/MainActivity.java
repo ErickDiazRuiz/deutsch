@@ -235,6 +235,7 @@ public class MainActivity extends Activity {
       Data.prefs(MainActivity.this).edit().putString("metas", json).commit();
       Metas.refresh(MainActivity.this);
       Peso.schedule(MainActivity.this);
+      Avisos.schedule(MainActivity.this);
     }
     @JavascriptInterface public boolean avisosOk() { return getSystemService(NotificationManager.class).areNotificationsEnabled(); }
     /** Pide permiso para avisar; si ya se negó antes, abre los ajustes del teléfono. */
@@ -249,6 +250,7 @@ public class MainActivity extends Activity {
       });
     }
     @JavascriptInterface public void avisoPrueba(String t, String s) { Peso.show(MainActivity.this, t, s); }
+    @JavascriptInterface public void avisoNoche(String t, String s) { Avisos.show(MainActivity.this, t, s, "metas/#comida"); }
     @JavascriptInterface public String reminder() {
       SharedPreferences p = Data.prefs(MainActivity.this);
       return "{\"on\":" + p.getBoolean("aviso", false) + ",\"time\":\"" + p.getString("hora", "19:00") + "\"}";

@@ -40,6 +40,7 @@ public class Reminder extends BroadcastReceiver {
     }
     schedule(c);
     Peso.schedule(c);
+    Avisos.schedule(c);
   }
 
   private static void show(Context c, Data d) {

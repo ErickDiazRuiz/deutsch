@@ -31,5 +31,6 @@
     </receiver>
     <receiver android:name=".Rest" android:exported="false"/>
     <receiver android:name=".Peso" android:exported="false"/>
+    <receiver android:name=".Avisos" android:exported="false"/>
   </application>
 </manifest>
