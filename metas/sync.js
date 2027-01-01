@@ -20,6 +20,8 @@ function merge(a,b){const r=blank(),mx=(p,q)=>{const o={...p};for(const k in q)i
  for(const k of KEYS){const p=a.t['$'+k]||0,q=b.t['$'+k]||0;r[k]=q>p?b[k]:a[k]}
  const lim=Date.now()-180*864e5;for(const k in r.x)if(r.x[k]<lim)delete r.x[k];return fill(r)}
 
+/* SIM=1: el Planificador está probando cambios; nada se guarda ni se sube hasta aceptar */
+let SIM=0;
 const sync={state:'off',msg:''};let ver=0,saved=0,timer=0,busy=null,lastSha=null,pushed=0;
 const setSync=(st,msg='')=>{const c=sync.state!==st||sync.msg!==msg;sync.state=st;sync.msg=msg;if(c)onSync()};
 const repo=()=>cfg('repo')||'ErickDiazRuiz/deutsch-datos';
@@ -28,8 +30,8 @@ const gh=(p,o={})=>fetch('https://api.github.com/repos/'+repo()+p,{...o,cache:'n
 const ghErr=r=>new Error(r.status===429||r.status===403&&(r.headers.get('retry-after')||r.headers.get('x-ratelimit-remaining')==='0')?'GitHub pide esperar un poco. Se reintenta solo.':{401:'El acceso caducó. Renuévalo en los ajustes de Mein Deutsch.',403:'El acceso no permite guardar. Revísalo en los ajustes de Mein Deutsch.',404:'No encuentro tu repositorio privado.'}[r.status]||'GitHub respondió '+r.status);
 async function ghFile(name){const r=await gh('/contents/'+name);if(r.status===404)return null;if(!r.ok)throw ghErr(r);const j=await r.json();if(j.content)return{sha:j.sha,b64:j.content.replace(/\s/g,'')};const q=await gh('/git/blobs/'+j.sha);if(!q.ok)throw ghErr(q);return{sha:j.sha,b64:(await q.json()).content.replace(/\s/g,'')}}
 function hold(){const ok=LS.set(KEY,JSON.stringify(S));if(ver!==saved)LS.set(PEND,'1');if(!ok)toast('No queda espacio en este navegador')}
-function save(){if(!stamp(S))return;if(DEMO){LS.set(KEY,JSON.stringify(S));return}ver++;hold();if(!cfg('gh'))return setSync('off');setSync('pending');clearTimeout(timer);timer=setTimeout(syncNow,Math.max(1200,pushed+8000-Date.now()))}
-function syncNow(){if(DEMO)return Promise.resolve();if(!cfg('gh')){setSync('off');return Promise.resolve()}if(busy)return busy;clearTimeout(timer);busy=doSync().finally(()=>{busy=null;if(sync.state==='ok'&&ver!==saved)timer=setTimeout(syncNow,3000)});return busy}
+function save(){if(SIM||!stamp(S))return;if(DEMO){LS.set(KEY,JSON.stringify(S));return}ver++;hold();if(!cfg('gh'))return setSync('off');setSync('pending');clearTimeout(timer);timer=setTimeout(syncNow,Math.max(1200,pushed+8000-Date.now()))}
+function syncNow(){if(DEMO||SIM)return Promise.resolve();if(!cfg('gh')){setSync('off');return Promise.resolve()}if(busy)return busy;clearTimeout(timer);busy=doSync().finally(()=>{busy=null;if(sync.state==='ok'&&ver!==saved)timer=setTimeout(syncNow,3000)});return busy}
 async function doSync(){if(ver!==saved||sync.state!=='ok')setSync('busy');try{
  if(cfg('repoOk')!=='1'){const r=await gh('');if(!r.ok)throw ghErr(r);if(!(await r.json()).private)throw new Error('Ese repositorio es público. Tus datos no se subirán.')}
  for(let n=0;n<4;n++){const f=await ghFile('metas.json');
