@@ -1,5 +1,5 @@
 /* Deslizar hacia abajo para actualizar: sincroniza tus datos y, si hay una versión nueva de la web, la carga. Lo usan el curso y Metas. */
-(()=>{const WEBV='deutsch-95'; // igual que C en sw.js
+(()=>{const WEBV='deutsch-96'; // igual que C en sw.js
 let y0=0,x0=0,d=0,on=false,run=false,el;const LIM=72,de=()=>document.documentElement.lang==='de',W=(e,a)=>de()?a:e,base=new URL('.',document.currentScript.src).href;
 const ring='<svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle class="bg" cx="12" cy="12" r="9"/><circle class="fg" cx="12" cy="12" r="9" pathLength="100" transform="rotate(-90 12 12)"/><path class="ck" pathLength="100" stroke-linejoin="round" d="m7.8 12.4 2.9 2.9 5.6-6"/></svg>';
 const box=()=>{if(!el){el=document.createElement('div');el.id='ptr';el.setAttribute('role','status');document.body.append(el)}return el};
@@ -13,6 +13,9 @@ async function refresh(){run=true;const b=box();b.style.transition='';b.style.tr
  if(nv&&typing()){nv=false;msg=W('Hay una versión nueva. Termina lo que escribes y desliza otra vez.','Neue Version da. Schreib erst fertig und zieh dann noch einmal.')}
  if(nv){try{await(await navigator.serviceWorker?.getRegistration())?.update()}catch(e){}location.reload();return}
  await new Promise(k=>setTimeout(k,Math.max(0,450-(Date.now()-t))));if(msg){b.className='msg';b.innerHTML=`<span>${msg}</span>`}else{b.className='done';b.querySelector('.sr').textContent=W('Actualizado','Aktualisiert')}setTimeout(()=>{hide();run=false},msg?2600:900)}
+/* Aviso de versión nueva: se mira al abrir, al volver a la app y cada 2 minutos. No recarga solo, para no cortar lo que estás haciendo */
+let nvb=null,nvt=0;const look=async()=>{if(nvb||document.hidden||!navigator.onLine||!/^https?:/.test(location.protocol)||Date.now()-nvt<15000)return;nvt=Date.now();if(!await fresh()||nvb)return;nvb=document.createElement('button');nvb.type='button';nvb.textContent=W('Hay una versión nueva · Actualizar','Neue Version · Aktualisieren');nvb.style.cssText='position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:95;min-height:48px;padding:0 20px;border:0;border-radius:24px;background:#dc9a82;color:#1a0f0b;font:600 15px Inter,system-ui,sans-serif;white-space:nowrap;box-shadow:0 8px 28px rgba(0,0,0,.6);cursor:pointer';nvb.onclick=async()=>{nvb.textContent=W('Actualizando…','Wird aktualisiert…');try{await Promise.race([Promise.all([syncNow(),navigator.serviceWorker?.getRegistration().then(r=>r?.update())]),new Promise(k=>setTimeout(k,5000))])}catch(e){}location.reload()};document.body.append(nvb)};
+setTimeout(look,4000);setInterval(look,120000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)look()});
 const stop=()=>{removeEventListener('touchmove',move);removeEventListener('touchend',end);removeEventListener('touchcancel',cancel)};
 const cancel=()=>{stop();if(on)hide();on=false};
 function move(e){const t=e.touches[0],y=t.clientY-y0,x=t.clientX-x0;if(e.touches.length>1||!on&&(y<-4||Math.abs(x)>Math.abs(y)&&Math.abs(x)>8||scrollY>0))return cancel();if(!on){if(y<12)return;on=true;box().innerHTML=ring}
