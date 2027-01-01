@@ -64,7 +64,7 @@ const slug=x=>x.toLowerCase().normalize('NFD').replace(/[^a-z]/g,'');
 const ap=k=>{const d=AP[k],o=S.app[k]||{};return{n:o.n||d.n,i:o.i||d.i,acc:ACC[o.acc]?o.acc:d.a,bg:BGS[o.bg]?o.bg:'negro'}},badge=k=>{const a=ap(k);return`<span class="ap" style="--c:${ACC[a.acc][1]}">${I(a.i)}</span>`};
 let undo=null,tt;
 function toast(m,prev){clearTimeout(tt);$('#toast')?.remove();document.body.insertAdjacentHTML('beforeend',`<div id="toast" role="status"><span>${esc(m)}</span>${prev?`<button data-a="undo">${I('undo-2')} Deshacer</button>`:'<span></span>'}</div>`);tr($('#toast'));undo=prev;tt=setTimeout(()=>$('#toast')?.remove(),5000)}
-function change(m,f){const p=JSON.stringify(S);f();save();render();toast(m,p)}
+function change(m,f){const p=JSON.stringify(S),h=$('#plf')?hS():null;f();if(h)hP(h);save();render();toast(m,p)}
 const goal=(v,t)=>v?t:'sin meta todavía',setGoal=(v,k)=>v?'':`<button data-a="aj" data-v="${k}" style="margin-top:10px">Poner meta</button>`;
 /* Pantalla vacía: qué es y qué hacer */
 const empty=(i,t,d,b)=>`<section class="card empty"><span class="ei">${I(i)}</span><h2>${t}</h2><p class="mut">${d}</p><div class="act">${b}</div></section>`;
@@ -339,7 +339,7 @@ ${GO[k]?`<section class="card w6"><h2>Metas <button data-a="aj" data-v="${k}">${
 const setDay=(id,v)=>{S.men=S.men.filter(x=>x.id!==id);S.men.push({id,f:id.slice(0,10),...v})};
 const N=(k,l,o)=>[k,l,'num',null,o],Am=()=>['m','Importe','amt'],Sp=(k,l,n)=>[k,l,'stp',n],Tx=(k,l,o)=>[k,l,'text',null,o],Dt=(k='f',l='Fecha')=>[k,l,'date'],Cs=()=>[['cat','Categoría','sel',Object.keys(CATS)],['sub','Subcategoría','sel',[]]];
 const unIn=g=>{const f=g?.ig&&S.ingF.find(x=>x.id===g.ig);if(f)f.mes=(f.mes||[]).filter(m=>m!==g.ik)},catMv=(a,b,s)=>{for(const l of['gas','fij','fut','pro'])S[l].forEach(x=>{if(x.cat===a){x.cat=b;if(s&&x.sub)x.sub=s}})};const day31=(fs)=>fs;let gv=null;
-const A={close,keep(){$('#dsc')?.remove()},rm(l,id){change('Borrado',()=>{if(l==='gas')unBill(S.gas.find(x=>x.id===id));if(l==='ing')unIn(S.ing.find(x=>x.id===id));S[l]=S[l].filter(x=>x.id!==id)})},undo(){if(undo){const{t,x,last}=S;S=Object.assign(JSON.parse(undo),{t,x,last});undo=null;save();$('#toast')?.remove();render()}},del(){const d=F.del;close();d()},
+const A={close,keep(){$('#dsc')?.remove()},rm(l,id){change('Borrado',()=>{if(l==='gas')unBill(S.gas.find(x=>x.id===id));if(l==='ing')unIn(S.ing.find(x=>x.id===id));S[l]=S[l].filter(x=>x.id!==id)})},undo(){if($('#plf')&&HU.length){undo=null;return A.flUn()}if(undo){const{t,x,last}=S;S=Object.assign(JSON.parse(undo),{t,x,last});undo=null;save();$('#toast')?.remove();render()}},del(){const d=F.del;close();d()},
  gas:crud('gas','gasto',o=>[...(o?[]:[['bm','Compra con varios productos','btn','bMan','shopping-cart']]),Am(),Tx('n','Concepto'),Dt(),...Cs()],()=>gv||{f:hoy(),cat:'Comida',sub:'Supermercado'},'Gasto guardado',()=>{if(gv?.av)S.avi=S.avi.filter(a=>a.id!==gv.av)}),
  ing:crud('ing','ingreso',()=>[Am(),Tx('n','Concepto'),Dt()],()=>({f:hoy()}),'Ingreso guardado'),
  fut(id){const o=S.fut.find(x=>x.id===id);form(o?'Editar pago único':'Nuevo pago único',[Am(),Tx('n','Concepto'),...tnF('Tienda (opcional)'),...Cs(),['f','Fecha de pago (vacía: todavía no lo decides)','date',null,1]],{cat:'Otros',sub:'Otro',...o},v=>tnBad(v)||change(o?'Cambios guardados':'Pago programado',()=>{const{tx,...n}=v;n.tn=tnS(v);o?Object.assign(S.fut.find(x=>x.id===id),n):S.fut.push({id:uid(),...n})}),o&&(()=>change('Borrado',()=>S.fut=S.fut.filter(x=>x.id!==id))));tnW()},
